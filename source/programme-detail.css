@@ -1,0 +1,110 @@
+/* The DITR prospectus: individual study guides only. No global/player overrides. */
+.programme-guide {
+  --guide-gutter: clamp(20px,4.45vw,86px);
+  --guide-text: #283645;
+  color: var(--ink);
+  min-width: 0;
+}
+.programme-guide .guide-cover {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: clamp(100px,9vw,155px) var(--guide-gutter) 24px;
+  color: white; background: linear-gradient(112deg,#063e93 0%,#0957b5 58%,#0d6adc 100%);
+}
+.guide-cover::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none; inset: 0;
+  background: repeating-radial-gradient(ellipse at 125% 115%, transparent 0 51px,rgba(255,255,255,.115) 52px,transparent 53px 83px);
+  mask-image: linear-gradient(to right,transparent 47%,#000);
+}
+.programme-guide .guide-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .65rem; }
+.guide-crumbs a { display: inline-flex; align-items: center; gap:.65rem; min-height:28px; font: 400 .79rem/1.45 var(--body); color:#eef5ff; }
+.guide-crumbs a + a::before { content:"/"; opacity:.65; }
+.guide-crumbs a:hover { text-decoration:underline; text-underline-offset:.2em; }
+.guide-cover-main { padding:clamp(26px,4.2vw,70px) 0 clamp(23px,3.1vw,52px); }
+.guide-meta { display:flex; align-items:center; gap:16px; font:400 10px/1.4 var(--mono); text-transform:uppercase; }
+.programme-guide .guide-cover h1 {
+  max-width:min(24ch,1200px); margin-top:clamp(15px,1.6vw,26px);
+  font:400 clamp(40px,5.55vw,93px)/.99 var(--display); text-transform:uppercase;
+  overflow-wrap:break-word; letter-spacing:-.053em; text-wrap:balance;
+}
+.guide-cover-base { display:flex; align-items:center; justify-content:space-between; gap:15px; padding-top:16px; border-top:1px solid #ffffff65; }
+.guide-cover-base > span { max-width:64ch; font:400 clamp(.92rem,1.2vw,1.15rem)/1.45 var(--body); }
+.guide-cover-base .study-entry,.guide-cover-base .study-entry .btn { margin:0; }
+.guide-cover-base .study-entry .btn { min-height:42px; background:#fff; color:var(--ink); white-space:nowrap; }
+.guide-cover-base .study-entry .btn:hover { background:#d9ecff; }
+.programme-guide .guide-index {
+  border-bottom:1px solid var(--rule); background:var(--pale); margin:0;
+  padding:9px var(--guide-gutter); display:flex; gap:clamp(18px,4vw,65px); align-items:center;
+}
+.guide-index > span,.guide-no { font:400 10px/1.5 var(--mono); text-transform:uppercase; letter-spacing:.045em; }
+.guide-index > span { white-space:nowrap; color:#455469; }
+.guide-index > div { display:flex; flex-wrap:wrap; gap:0 clamp(16px,2.1vw,35px); align-items:center; }
+.guide-index a { display:inline-flex; align-items:center; min-height:44px; font-size:.88rem; font-weight:500; }
+.guide-index a:hover,.guide-index a:focus-visible { text-decoration:underline; text-underline-offset:4px; color:#074d9c; }
+.programme-guide .guide-chapter {
+  border-bottom:1px solid var(--rule); padding:clamp(50px,5.45vw,96px) var(--guide-gutter);
+  display:grid; grid-template-columns:minmax(160px,.72fr) minmax(0,1.8fr);
+  align-items:start; gap:clamp(28px,6.7vw,128px); background:var(--paper);
+}
+.programme-guide .guide-tint { background:var(--pale); }
+.guide-heading { max-width:26rem; }
+.guide-no { display:inline-flex; align-items:center; gap:9px; color:#34516f; }
+.guide-no::before { content:""; width:7px; height:7px; background:var(--blue); }
+.guide-heading h2.display { font-size:clamp(31px,3.25vw,58px); line-height:1; margin:14px 0 0; letter-spacing:-.045em; text-wrap:balance; }
+.guide-content { min-width:0; max-width:64rem; }
+.guide-content > p,.guide-content > .research-content > p { max-width:72ch; margin:0 0 1.25rem; color:var(--guide-text); font-size:clamp(16px,1.18vw,19px); line-height:1.65; letter-spacing:-.013em; }
+.guide-content h3,.guide-content .research-content h3,.guide-content .reference-outline h3,.guide-content .entry-routes h3 { font:400 clamp(22px,2.08vw,34px)/1.14 var(--display); letter-spacing:-.025em; margin:1.8rem 0 .8rem; }
+.guide-content .course-facts,.guide-content .research-content,.guide-content .reference-outline,.guide-content .entry-routes { background:none; padding:0; border:0; border-radius:0; margin:0; max-width:none; }
+.guide-content > .course-facts > h3 { margin:1.6rem 0 1rem; }
+.guide-content .course-facts dl,.guide-content .research-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr)); gap:1.1rem 1.8rem; margin:0; max-width:none; }
+.guide-content dl>div { padding:.7rem 0 .15rem; min-width:0; border-top:1px solid #b1becc; }
+.guide-content dl dt { margin:0; font:400 .72rem/1.5 var(--mono); color:#3c5067; }
+.guide-content dl dd { margin:.45rem 0 0; font:400 1rem/1.55 var(--body); overflow-wrap:anywhere; color:var(--ink); }
+.guide-content .course-facts>small { color:#465a6b; display:block; max-width:72ch; font-size:.84rem; line-height:1.55; }
+.guide-content .research-content > .eyebrow { margin:0 0 1rem; }
+.guide-content .research-facts { margin:1.5rem 0; }
+.guide-content .guide-reference .research-facts { margin:0; }
+.guide-content .guide-reference-note { color:#45566b; margin:.45rem 0 0; max-width:76ch; font-size:.88rem; line-height:1.55; }
+.guide-content .research-list { margin:.35rem 0 1.3rem; }
+.guide-content .research-list li { padding:.65rem 0; }
+.guide-content .research-content .reference-caveat,.guide-content .reference-outline>p { font-size:.91rem; color:#42556c; line-height:1.55; }
+.guide-content .research-content h2 { font:400 clamp(24px,2.5vw,40px)/1.16 var(--display); letter-spacing:-.03em; max-width:32ch; margin:0 0 1rem; }
+.guide-content .source-note { margin:1rem 0 1.3rem; padding: .3rem 0 .3rem 1rem; border:0; border-left:2px solid #3772bc; }
+.guide-content .source-note strong { font-size:.94rem; display:block; }
+.guide-content .source-note p { font-size:.96rem; line-height:1.55; margin:.45rem 0 0; max-width:76ch; color:var(--guide-text); }
+.guide-content .source-note ul { margin:.5rem 0; padding-left:20px; }
+.guide-content .source-note a { text-decoration:underline; text-underline-offset:.16em; }
+.guide-content .research-sources { margin:0; padding:0; border-top:1px solid var(--rule); color:#283a4b; }
+.guide-content .research-sources summary { min-height:46px; padding:12px 0; font-size:.95rem; cursor:pointer; }
+.guide-content .research-sources ul,.guide-content .research-sources > p { margin:0 0 1rem; }
+.guide-content [data-programme-question] summary { font:400 clamp(19px,1.65vw,28px)/1.25 var(--display); padding:14px 0; }
+.guide-content .research-sources [data-course-historical] { margin: .5rem 0 1rem; }
+.guide-content .research-sources [data-course-historical] summary { font-size:.9rem; }
+.guide-content .faq { margin:1.2rem 0 0; }
+.guide-content .faq summary { padding:16px 0; font-size:clamp(20px,1.65vw,29px); }
+.guide-content .entry-routes h3:first-child,.guide-content .research-content>section:first-child>h3:first-child { margin-top:0; }
+.guide-content .entry-routes ul { margin:.5rem 0 1.5rem; }
+.guide-content .buttons { margin-top:1.5rem; gap:.6rem; }
+.guide-content .buttons .btn:not(.dark) { border:1px solid #aebac6; }
+.guide-content .source-art { padding:0; margin:2rem 0 0; max-width:28rem; }
+.guide-content .rows>a { grid-template-columns:2rem minmax(0,1fr) auto; min-height:60px; font:400 clamp(18px,1.65vw,28px)/1.2 var(--display); }
+@media (min-width:811px) {
+  .guide-heading { position:sticky; top:32px; }
+}
+@media (max-width:810px) {
+  .guide-cover::before { opacity:.68; }
+  .programme-guide .guide-chapter { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .guide-heading { max-width:none; display:flex; align-items:baseline; gap:14px; }
+  .guide-heading h2.display { margin:0; }
+  .guide-index>span { display:none; }
+  .guide-index>div { gap:0 18px; }
+}
+@media (max-width:530px) {
+  .programme-guide .guide-cover { padding-top:91px; padding-bottom:17px; }
+  .guide-cover-main { padding:23px 0; }
+  .guide-cover-base { align-items:flex-start; flex-direction:column; }
+  .programme-guide .guide-index { padding-block:6px; }
+  .guide-index>div { column-gap:16px; }
+  .guide-index a { font-size:.8rem; min-height:40px; }
+  .guide-content .course-facts dl,.guide-content .research-facts { grid-template-columns:1fr; }
+  .guide-content .buttons .btn { min-height:46px; }
+}

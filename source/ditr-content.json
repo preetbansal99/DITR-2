@@ -1,0 +1,2012 @@
+{
+  "institution": {
+    "name": "Delhi Institute of Technology & Research",
+    "shortName": "DITR India",
+    "locationLabel": "Delhi, India",
+    "sourceUrl": "https://ditrindia.com/",
+    "aboutSource": "https://ditrindia.com/component/about-us/",
+    "admissionsUrl": "https://ditrindia.com/apply-for-admission/",
+    "contactUrl": "https://ditrindia.com/contact-us/"
+  },
+  "categories": [
+    {
+      "title": "Nursing",
+      "slug": "nursing",
+      "summary": "From auxiliary nursing and midwifery through graduate and postgraduate nursing.",
+      "code": "NUR",
+      "courseRoutes": 5,
+      "subgroups": []
+    },
+    {
+      "title": "Paramedical",
+      "slug": "paramedical",
+      "summary": "Explore laboratory technology, optometry, radiography and allied-health study routes.",
+      "code": "PAR",
+      "courseRoutes": 20,
+      "subgroups": [
+        "Diploma",
+        "Bachelor",
+        "Master"
+      ]
+    },
+    {
+      "title": "Pharmacy",
+      "slug": "pharmacy",
+      "summary": "Compare the diploma and bachelor’s routes listed in the pharmacy catalogue.",
+      "code": "PHA",
+      "courseRoutes": 2,
+      "subgroups": []
+    },
+    {
+      "title": "Distance Courses",
+      "slug": "distance-courses",
+      "summary": "Browse undergraduate and postgraduate programmes across the arts, commerce and management.",
+      "code": "DIS",
+      "courseRoutes": 15,
+      "subgroups": [
+        "UG",
+        "PG"
+      ]
+    },
+    {
+      "title": "Other Courses",
+      "slug": "other-courses",
+      "summary": "Explore law, teacher education, engineering, management, fashion and interior design.",
+      "code": "OTH",
+      "courseRoutes": 27,
+      "subgroups": [
+        "Law",
+        "Education",
+        "Traditional",
+        "Management",
+        "Engineering"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "slug": "auxiliary-nursing-and-midwifery",
+      "title": "Auxiliary Nursing and Midwifery",
+      "category": "Nursing",
+      "categorySlug": "nursing",
+      "hierarchy": [
+        "Nursing",
+        "Auxiliary Nursing and Midwifery"
+      ],
+      "sourceUrl": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 1,
+      "topics": []
+    },
+    {
+      "slug": "gnm-general-nursing-and-midwifery",
+      "title": "GNM (General Nursing and Midwifery)",
+      "category": "Nursing",
+      "categorySlug": "nursing",
+      "hierarchy": [
+        "Nursing",
+        "GNM (General Nursing and Midwifery)"
+      ],
+      "sourceUrl": "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 2,
+      "topics": []
+    },
+    {
+      "slug": "b-sc-nursing",
+      "title": "B.Sc. Nursing",
+      "category": "Nursing",
+      "categorySlug": "nursing",
+      "hierarchy": [
+        "Nursing",
+        "B.Sc. Nursing"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-sc-nursing/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 3,
+      "topics": []
+    },
+    {
+      "slug": "m-sc-nursing",
+      "title": "M.Sc. Nursing",
+      "category": "Nursing",
+      "categorySlug": "nursing",
+      "hierarchy": [
+        "Nursing",
+        "M.Sc. Nursing"
+      ],
+      "sourceUrl": "https://ditrindia.com/m-sc-nursing/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 4,
+      "topics": []
+    },
+    {
+      "slug": "post-basic-b-sc-nursing",
+      "title": "Post Basic B.Sc. Nursing",
+      "category": "Nursing",
+      "categorySlug": "nursing",
+      "hierarchy": [
+        "Nursing",
+        "Post Basic B.Sc. Nursing"
+      ],
+      "sourceUrl": "https://ditrindia.com/post-basic-b-sc-nursing/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 5,
+      "topics": []
+    },
+    {
+      "slug": "diploma-in-medical-lab-technology",
+      "title": "Diploma in Medical Lab Technology",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Medical Lab Technology"
+      ],
+      "sourceUrl": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 6,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication for Professionals",
+            "Basic Anatomy & Physiology",
+            "Basic Biochemistry",
+            "Basic Pathology & Blood Banking",
+            "Basic Microbiology",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fundamentals of Computer Science",
+            "Human Anatomy & Physiology-I",
+            "Biochemistry-I",
+            "Pathology & Blood Banking",
+            "Microbiology-I",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Environmental & Bio Medical Waste Management",
+            "Human Anatomy & Physiology-II",
+            "Biochemistry-II",
+            "Pathology",
+            "Microbiology-II",
+            "Hospital Training-III"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "diploma-in-operation-theatre-technology",
+      "title": "Diploma In Operation Theatre Technology",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma In Operation Theatre Technology"
+      ],
+      "sourceUrl": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+      "sourceStatus": "no_readable_academic_blocks",
+      "archivedText": false,
+      "indexedExcerpt": false,
+      "order": 7,
+      "topics": []
+    },
+    {
+      "slug": "decg-diploma-in-ecg-technology",
+      "title": "DECG (Diploma in ECG Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DECG (Diploma in ECG Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 8,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication For Professionals",
+            "Basic Anatomy & Physiology",
+            "Basic Biochemistry",
+            "Basic Microbiology",
+            "Basic Clinical Cardiology",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fundamentals of Computer Science",
+            "Pharmacology",
+            "Human Anatomy & Physiology",
+            "Clinical Cardiology",
+            "Equipments & Machinery",
+            "E.C.G. Instrumentation & Maintenance- I",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Environmental & Bio Medical Waste Management",
+            "Pathology and Terminology",
+            "Electrocardiography & Technique",
+            "Electricity & Electrocardiogram",
+            "General Principles of Hospital Practice and Patient Care",
+            "E.C.G. Instrumentation & Maintenance -II",
+            "Hospital Training-III"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dot-diploma-in-ophthalmic-technology",
+      "title": "DOT (Diploma in Ophthalmic Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DOT (Diploma in Ophthalmic Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 9,
+      "topics": []
+    },
+    {
+      "slug": "diploma-in-radiography-technology",
+      "title": "Diploma in Radiography Technology",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Radiography Technology"
+      ],
+      "sourceUrl": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 10,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication For Professionals",
+            "Basic Anatomy & Physiology",
+            "Basic Biochemistry",
+            "Basic Microbiology",
+            "Basics of Radiation Physics",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fundamentals of Computer Science",
+            "Patient Care Relevant to Diagnostic Radiology",
+            "Radiation Physics and Modern Imaging Techniques-I",
+            "Radiography and Dark Room Techniques",
+            "Human Anatomy & Physiology",
+            "Radiographic and Dark Room Techniques",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Environmental & Bio Medical Waste Management",
+            "Radiation Physics and Modern Imaging Techniques-II",
+            "Quality Assurance in Diagnostic Radiology",
+            "Radiation Hazards, Prevention and Safety",
+            "General Principles of Hospital Practice and Patient Care",
+            "Hospital Training-III"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bmlt-bachelor-in-medical-lab-technology",
+      "title": "BMLT (Bachelor in Medical Lab Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BMLT (Bachelor in Medical Lab Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 11,
+      "topics": []
+    },
+    {
+      "slug": "boot-bachelor-of-optometry-and-ophthalmic-technology",
+      "title": "BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOOT (Bachelor of Optometry and Ophthalmic Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 12,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication For Professionals",
+            "Anatomy & Physiology",
+            "Basic Biochemistry, Pathology & Microbiology",
+            "Ocular Anatomy & Physiology",
+            "Ocular Pharmacology",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fundamentals of Computer Science",
+            "Physical & Geometric Optics",
+            "Ocular Disease",
+            "Dispensing Optics",
+            "Hospital Procedure",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Visual Optics",
+            "Orthoptics",
+            "Optometric Instruments & Clinical examinations of Visual System",
+            "Contact Lens & Low Vision Aids",
+            "Public Health & Community Ophthalmology",
+            "Hospital Training-III"
+          ]
+        },
+        {
+          "period": "YEAR IV",
+          "subjects": [
+            "Ophthalmic Case Studies",
+            "Optometry Reflective Report"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brt-bachelor-of-radiation-technology",
+      "title": "BRT (Bachelor of Radiation Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BRT (Bachelor of Radiation Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 13,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication For Professionals",
+            "Bio Statics and Hospital Management",
+            "Basics of Radiation Physics",
+            "Radiation Physics and Modern Imaging Techniques",
+            "Radiography and Dark Room Techniques",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fundamentals of Computer Sciences",
+            "Patient Care Relevant to Diagnostic Radiology",
+            "Quality Assurance in Diagnostic Radiology",
+            "Radiation Hazards ,Prevention and Safety",
+            "General Principles of Hospital Practice and Patient Care",
+            "Radiation Hazards, Prevention and Safety",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Applied Imaging Technology I & II",
+            "Advanced Diagnostic Techniques and Radiation Hazards",
+            "Ultrasound and Computerized Tomography",
+            "Image Production and Evaluation",
+            "Special Investigation Techniques",
+            "Advanced Diagnostic Techniques & Radiation Hazards",
+            "Hospital Training-III"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bot-bachelor-of-occupational-therapy",
+      "title": "BOT (Bachelor of Occupational Therapy)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOT (Bachelor of Occupational Therapy)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 14,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication For Professionals",
+            "Human Anatomy& Physiology",
+            "Biochemistry",
+            "Fundamentals of Occupational Therapy-I",
+            "Fundamentals of Occupational Therapy-II",
+            "Human Anatomy & Physiology",
+            "Hospital Training-I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Pharmacology",
+            "Pathology & Microbiology",
+            "Psychology",
+            "Ergotherapeutics-I",
+            "Ergotherapeutics-II",
+            "Hospital Training-II"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Medicine",
+            "Psychiatry",
+            "Work Physiology & Ergonomics",
+            "OT in Medical Conditions",
+            "OT in Surgical Conditions",
+            "Hospital Training-III"
+          ]
+        },
+        {
+          "period": "YEAR IV",
+          "subjects": [
+            "Advanced Occupational Therapy",
+            "Occupational Therapy in Orthopedic Conditions",
+            "Occupational Therapy in Neurological and Developmental Conditions",
+            "Occupational Therapy in Psychiatric Conditions",
+            "Community Based Occupational Therapy and Rehabilitation",
+            "Hospital Training-IV"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "b-sc-biotechnology",
+      "title": "B.Sc. (Biotechnology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Biotechnology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-sc-biotechnology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 15,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Introduction to Chemistry",
+            "Fundamentals of Biophysics",
+            "Elements of Genetics",
+            "Basic Microbiology",
+            "Introductory Cell Biology & Molecular Biology",
+            "Mathematics",
+            "Plant Tissue Culture Technology",
+            "Elementary Plant Biotechnology",
+            "Communication for Professionals"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Introduction to Industrial Biotechnology",
+            "Developmental Biology",
+            "Elements of Medical Biotechnology",
+            "Fundamentals of Bioinformatics",
+            "Genomic Analysis",
+            "Agriculture and Forest Biotechnology",
+            "Application of Biotechnology",
+            "Biotransformation and Biocatalyst",
+            "Metabolic Regulation"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Introduction to Bio-Statistics",
+            "Basic Pharmaceutical Biotechnology",
+            "Biotechnological Techniques",
+            "Environmental Biotechnology",
+            "Animal Biotechnology",
+            "Introduction to Genetic Engineering",
+            "Dairy and Food Technology",
+            "Biodiversity and Systemic",
+            "Waste Production Utilization Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "b-sc-microbiology",
+      "title": "B.Sc. (Microbiology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Microbiology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-sc-microbiology/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 16,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Introduction to Chemistry",
+            "Elements of Genetics",
+            "Introductory Microbiology",
+            "Introductory Cell Biology & Molecular Biology",
+            "Mathematics",
+            "Basics of Immunology",
+            "Biotransformation & Biocatalyst",
+            "Communication for Professionals"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Fermentation Technology",
+            "Introduction to Microbial Physiology",
+            "Introduction to Microbial Genetics",
+            "Basics of Food and Dairy Microbiology",
+            "Fundamentals of Bioinformatics",
+            "Introduction & Recent Techniques in Biotechnology",
+            "Environmental and Agriculture Microbiology",
+            "Introduction to Medical Parasitological and Mycology",
+            "Basics of Medical Bacteriology and Virology",
+            "Environmental and Agricultural Microbiology"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Clinical Microbiology",
+            "Basic Techniques in Microbiology",
+            "Bioresource Utilization and Bioremediation",
+            "Introduction to Virology",
+            "Biostatistics",
+            "Introduction to Mycology and Protista",
+            "Pharmaceutical Microbiology",
+            "Elements of Industrial Entrepreneurship"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "b-sc-biochemistry",
+      "title": "B.Sc. (Biochemistry)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "B.Sc. (Biochemistry)"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-sc-biochemistry/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 17,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Introduction to Chemistry",
+            "Basic Microbiology",
+            "Fundamentals of Biophysics",
+            "Introductory Cell Biology & Molecular Biology",
+            "Mathematics",
+            "Communication for Professionals",
+            "Elementary Human Physiology",
+            "Elements of Genetics"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Introductory Plant Biochemistry",
+            "Organic and Inorganic Chemistry",
+            "Clinical Biochemistry",
+            "Nutritional Biochemistry",
+            "Elementary Biochemistry",
+            "Biosensors",
+            "Biophysical and Biochemical Techniques",
+            "Basic Intermediary Metabolism"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Membrane Biochemistry",
+            "Industrial Biochemistry",
+            "Basics of Immunology",
+            "Introductory Bionanotechnology",
+            "Environmental Biochemistry",
+            "Introduction to Biostatics",
+            "Fundamentals of Bioinformatics",
+            "Enzymology for Beginners"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mmlt-master-in-medical-lab-technology",
+      "title": "MMLT (Master in Medical Lab. Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MMLT (Master in Medical Lab. Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 18,
+      "topics": []
+    },
+    {
+      "slug": "moot-master-of-optometry-and-ophthalmic-technology",
+      "title": "MOOT (Master of Optometry and Ophthalmic Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MOOT (Master of Optometry and Ophthalmic Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 19,
+      "topics": []
+    },
+    {
+      "slug": "mot-master-of-occupational-therapy",
+      "title": "MOT (Master of Occupational Therapy)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MOT (Master of Occupational Therapy)"
+      ],
+      "sourceUrl": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 20,
+      "topics": []
+    },
+    {
+      "slug": "master-of-occupational-therapy",
+      "title": "Master of Occupational Therapy",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "Master of Occupational Therapy"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-occupational-therapy/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": false,
+      "order": 21,
+      "topics": []
+    },
+    {
+      "slug": "mrt-master-of-radiation-technology",
+      "title": "MRT (Master of Radiation Technology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "MRT (Master of Radiation Technology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 22,
+      "topics": []
+    },
+    {
+      "slug": "m-sc-biotechnology",
+      "title": "M.Sc. (Biotechnology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Biotechnology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/m-sc-biotechnology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 23,
+      "topics": []
+    },
+    {
+      "slug": "m-sc-microbiology",
+      "title": "M.Sc. (Microbiology)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Microbiology)"
+      ],
+      "sourceUrl": "https://ditrindia.com/m-sc-microbiology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 24,
+      "topics": []
+    },
+    {
+      "slug": "m-sc-biochemistry",
+      "title": "M.Sc. (Biochemistry)",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Master",
+        "M.Sc. (Biochemistry)"
+      ],
+      "sourceUrl": "https://ditrindia.com/m-sc-biochemistry/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 25,
+      "topics": []
+    },
+    {
+      "slug": "d-pharma",
+      "title": "D.Pharm",
+      "category": "Pharmacy",
+      "categorySlug": "pharmacy",
+      "hierarchy": [
+        "Pharmacy",
+        "D.Pharm"
+      ],
+      "sourceUrl": "https://ditrindia.com/d-pharma/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 26,
+      "topics": []
+    },
+    {
+      "slug": "b-pharma",
+      "title": "B.Pharm",
+      "category": "Pharmacy",
+      "categorySlug": "pharmacy",
+      "hierarchy": [
+        "Pharmacy",
+        "B.Pharm"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-pharma/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 27,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-arts-ba",
+      "title": "Bachelor of Arts (BA)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Arts (BA)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-arts-ba/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 28,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-arts-in-journalism-and-mass-communication",
+      "title": "Bachelor of Arts in Journalism and Mass Communication",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Arts in Journalism and Mass Communication"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 29,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-library-and-information-science-blis",
+      "title": "Bachelor of Library and Information Science (BLIS)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Library and Information Science (BLIS)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 30,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-business-administration-bba",
+      "title": "Bachelor of Business Administration (BBA)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Business Administration (BBA)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 31,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-commerce-b-com",
+      "title": "Bachelor of Commerce (B.Com)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Commerce (B.Com)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 32,
+      "topics": []
+    },
+    {
+      "slug": "bachelor-of-commerce-honors",
+      "title": "Bachelor of Commerce (Honors)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "UG",
+        "Bachelor of Commerce (Honors)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-honors/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 33,
+      "topics": []
+    },
+    {
+      "slug": "master-of-business-administration",
+      "title": "Master of Business Administration",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-business-administration/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 34,
+      "topics": []
+    },
+    {
+      "slug": "master-of-arts-ma",
+      "title": "Master of Arts (MA)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts (MA)"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-arts-ma/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 35,
+      "topics": []
+    },
+    {
+      "slug": "master-of-library-and-information-science-mlis",
+      "title": "Master of Library and Information Science (MLIS)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Library and Information Science (MLIS)"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 36,
+      "topics": []
+    },
+    {
+      "slug": "master-of-arts-in-home-science",
+      "title": "Master of Arts in Home Science",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Home Science"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-home-science/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 37,
+      "topics": []
+    },
+    {
+      "slug": "ma-in-journalism-and-mass-communication",
+      "title": "MA in Journalism and Mass Communication",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "MA in Journalism and Mass Communication"
+      ],
+      "sourceUrl": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": false,
+      "order": 38,
+      "topics": []
+    },
+    {
+      "slug": "master-of-commerce-m-com",
+      "title": "Master of Commerce (M.Com)",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Commerce (M.Com)"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-commerce-m-com/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 39,
+      "topics": []
+    },
+    {
+      "slug": "master-of-arts-in-public-administration",
+      "title": "Master of Arts in Public Administration",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Public Administration"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-public-administration/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 40,
+      "topics": []
+    },
+    {
+      "slug": "master-of-arts-in-buddhist-studies",
+      "title": "Master of Arts in Buddhist Studies",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Buddhist Studies"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 41,
+      "topics": []
+    },
+    {
+      "slug": "master-of-arts-in-education",
+      "title": "Master of Arts in Education",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Arts in Education"
+      ],
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-education/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 42,
+      "topics": []
+    },
+    {
+      "slug": "llb",
+      "title": "LLB",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Law",
+        "LLB"
+      ],
+      "sourceUrl": "https://ditrindia.com/llb/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 43,
+      "topics": []
+    },
+    {
+      "slug": "ba-llb",
+      "title": "BA LLB",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Law",
+        "BA LLB"
+      ],
+      "sourceUrl": "https://ditrindia.com/ba-llb/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 44,
+      "topics": []
+    },
+    {
+      "slug": "b-ed-or-bachelor-of-education",
+      "title": "B.Ed or Bachelor of Education",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "B.Ed or Bachelor of Education"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 45,
+      "topics": []
+    },
+    {
+      "slug": "junior-basic-training-or-jbt",
+      "title": "Junior Basic Training or JBT",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "Junior Basic Training or JBT"
+      ],
+      "sourceUrl": "https://ditrindia.com/junior-basic-training-or-jbt/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 46,
+      "topics": []
+    },
+    {
+      "slug": "basic-training-certificate-btc",
+      "title": "Basic Training Certificate (BTC)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "Basic Training Certificate (BTC)"
+      ],
+      "sourceUrl": "https://ditrindia.com/basic-training-certificate-btc/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 47,
+      "topics": []
+    },
+    {
+      "slug": "diet",
+      "title": "DIET",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "DIET"
+      ],
+      "sourceUrl": "https://ditrindia.com/diet/",
+      "sourceStatus": "no_readable_academic_blocks",
+      "archivedText": false,
+      "indexedExcerpt": false,
+      "order": 48,
+      "topics": []
+    },
+    {
+      "slug": "d-el-ed",
+      "title": "D.El.Ed.",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Education",
+        "D.El.Ed."
+      ],
+      "sourceUrl": "https://ditrindia.com/d-el-ed/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 49,
+      "topics": []
+    },
+    {
+      "slug": "ba",
+      "title": "BA",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "UG",
+        "BA"
+      ],
+      "sourceUrl": "https://ditrindia.com/ba/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 50,
+      "topics": []
+    },
+    {
+      "slug": "b-com",
+      "title": "B.Com",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "UG",
+        "B.Com"
+      ],
+      "sourceUrl": "https://ditrindia.com/b-com/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 51,
+      "topics": []
+    },
+    {
+      "slug": "ma",
+      "title": "MA",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "PG",
+        "MA"
+      ],
+      "sourceUrl": "https://ditrindia.com/ma/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 52,
+      "topics": []
+    },
+    {
+      "slug": "m-com",
+      "title": "M.Com",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Traditional",
+        "PG",
+        "M.Com"
+      ],
+      "sourceUrl": "https://ditrindia.com/m-com/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 53,
+      "topics": []
+    },
+    {
+      "slug": "business-management",
+      "title": "Business Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management"
+      ],
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 54,
+      "topics": []
+    },
+    {
+      "slug": "hotel-management",
+      "title": "Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management"
+      ],
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 55,
+      "topics": []
+    },
+    {
+      "slug": "airline-hosipitality",
+      "title": "Airline & Hospitality",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Airline & Hospitality"
+      ],
+      "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 56,
+      "topics": []
+    },
+    {
+      "slug": "fire-safety-management",
+      "title": "Fire & Safety Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management"
+      ],
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 57,
+      "topics": []
+    },
+    {
+      "slug": "engineering",
+      "title": "Polytechnic & B.Tech",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech"
+      ],
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 58,
+      "topics": []
+    },
+    {
+      "slug": "information-techonology",
+      "title": "Information Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology"
+      ],
+      "sourceUrl": "https://ditrindia.com/information-techonology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 59,
+      "topics": []
+    },
+    {
+      "slug": "pgdca",
+      "title": "PGDCA",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "PGDCA"
+      ],
+      "sourceUrl": "https://ditrindia.com/pgdca/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 60,
+      "topics": []
+    },
+    {
+      "slug": "bca-bachelor-in-computer-applications",
+      "title": "BCA (Bachelor in Computer Applications)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "BCA (Bachelor in Computer Applications)"
+      ],
+      "sourceUrl": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 61,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Communication for Professionals",
+            "Mathematics",
+            "Programming in C",
+            "Digital Circuits & Systems",
+            "Relational Database Management Systems",
+            "Operating System"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Object Oriented Programming with C++",
+            "Computer Architecture & Organizations",
+            "Data Structures & Algorithms",
+            "System Analysis & Design",
+            "Internet Technology & Applications",
+            "Data Mining & Warehousing"
+          ]
+        },
+        {
+          "period": "YEAR III",
+          "subjects": [
+            "Data Communication & Computer Networks",
+            "Microsoft .NET Framework & C#",
+            "Management Information System",
+            "Web Programming with PHP",
+            "Information Security & Cyber Laws",
+            "Software Project Management",
+            "Project"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bsc-cs",
+      "title": "B.Sc CS",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "B.Sc CS"
+      ],
+      "sourceUrl": "https://ditrindia.com/bsc-cs/",
+      "sourceStatus": "captured",
+      "archivedText": true,
+      "indexedExcerpt": false,
+      "order": 62,
+      "topics": []
+    },
+    {
+      "slug": "mca",
+      "title": "MCA",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "MCA"
+      ],
+      "sourceUrl": "https://ditrindia.com/mca/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 63,
+      "topics": []
+    },
+    {
+      "slug": "msc-cs",
+      "title": "M.Sc Cs",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "M.Sc Cs"
+      ],
+      "sourceUrl": "https://ditrindia.com/msc-cs/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 64,
+      "topics": []
+    },
+    {
+      "slug": "pdjmc",
+      "title": "PDJMC",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "PDJMC"
+      ],
+      "sourceUrl": "https://ditrindia.com/pdjmc/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 65,
+      "topics": []
+    },
+    {
+      "slug": "pgdca-course",
+      "title": "PGDCA",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "PGDCA"
+      ],
+      "sourceUrl": "https://ditrindia.com/pgdca-course/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 66,
+      "topics": []
+    },
+    {
+      "slug": "mlisc",
+      "title": "MLISC",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "MLISC"
+      ],
+      "sourceUrl": "https://ditrindia.com/mlisc/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": false,
+      "order": 67,
+      "topics": []
+    },
+    {
+      "slug": "fashion-technology",
+      "title": "Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology"
+      ],
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 68,
+      "topics": []
+    },
+    {
+      "slug": "interior-designing",
+      "title": "Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing"
+      ],
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "no_snapshot",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 69,
+      "topics": []
+    }
+  ],
+  "journal": [
+    {
+      "slug": "why-choose-diet-courses-in-delhi-for-teacher-training",
+      "title": "Why Choose DIET Courses in Delhi for Teacher Training?",
+      "sourceUrl": "https://ditrindia.com/why-choose-diet-courses-in-delhi-for-teacher-training/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "12 Dec, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education",
+        "learning"
+      ]
+    },
+    {
+      "slug": "ma-courses-in-delhi-specialisations-eligibility-and-scope",
+      "title": "MA Courses in Delhi: Specialisations, Eligibility and Scope",
+      "sourceUrl": "https://ditrindia.com/ma-courses-in-delhi-specialisations-eligibility-and-scope/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "02 Dec, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "bcom-colleges-in-delhi-admission-fees-eligibility-career-opportunities",
+      "title": "BCom Colleges in Delhi: Admission, Fees, Eligibility & Career Opportunities",
+      "sourceUrl": "https://ditrindia.com/bcom-colleges-in-delhi-admission-fees-eligibility-career-opportunities/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "24 Nov, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education",
+        "learning"
+      ]
+    },
+    {
+      "slug": "ma-colleges-in-delhi-and-b-pharma-colleges-in-delhi-courses-admission-career-opportunities",
+      "title": "MA Colleges in Delhi and B Pharma Colleges in Delhi: Courses, Admission & Career Opportunities",
+      "sourceUrl": "https://ditrindia.com/ma-colleges-in-delhi-and-b-pharma-colleges-in-delhi-courses-admission-career-opportunities/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "19 Nov, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-10-good-mba-colleges-in-delhi-for-the-2026-2027-academic-year",
+      "title": "Top 10 Good MBA Colleges in Delhi for the 2026–2027 Academic Year",
+      "sourceUrl": "https://ditrindia.com/top-10-good-mba-colleges-in-delhi-for-the-2026-2027-academic-year/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "16 Sep, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-mca-colleges-in-delhi-ncr-a-complete-2026-guide",
+      "title": "Best MCA Colleges in Delhi NCR: A Complete 2026 Guide",
+      "sourceUrl": "https://ditrindia.com/best-mca-colleges-in-delhi-ncr-a-complete-2026-guide/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "08 Sep, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-law-entrance-exams-to-clear-for-llb-colleges-in-delhi",
+      "title": "Top Law Entrance Exams to Clear for LLB Colleges in Delhi",
+      "sourceUrl": "https://ditrindia.com/top-law-entrance-exams-to-clear-for-llb-colleges-in-delhi/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "04 Sep, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-ba-colleges-in-delhi-2026-a-complete-guide-to-courses-fees-admission",
+      "title": "Best BA Colleges in Delhi 2026: A Complete Guide to Courses, Fees & Admission",
+      "sourceUrl": "https://ditrindia.com/best-ba-colleges-in-delhi-2026-a-complete-guide-to-courses-fees-admission/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "22 Aug, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-d-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide",
+      "title": "Top D Pharma Colleges in Delhi NCR with Affordable Fees (2026 Guide)",
+      "sourceUrl": "https://ditrindia.com/top-d-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "18 Aug, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-b-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide",
+      "title": "Top B Pharma Colleges in Delhi NCR with Affordable Fees (2026 Guide)",
+      "sourceUrl": "https://ditrindia.com/top-b-pharma-colleges-in-delhi-ncr-with-affordable-fees-2026-guide/",
+      "sourceListing": "https://ditrindia.com/blog/",
+      "publishedLabel": "08 Aug, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-10-bcom-colleges-in-delhi-ncr-2026-fees-admission-placement-guide",
+      "title": "Top 10 BCom Colleges in Delhi NCR (2026): Fees, Admission & Placement Guide",
+      "sourceUrl": "https://ditrindia.com/top-10-bcom-colleges-in-delhi-ncr-2026-fees-admission-placement-guide/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "25 Jul, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-pharmacy-college-in-delhi-ncr-2026-your-complete-guide-to-b-pharma-d-pharma-admissions",
+      "title": "Top Pharmacy College in Delhi NCR 2026: Your Complete Guide to B Pharma & D Pharma Admissions",
+      "sourceUrl": "https://ditrindia.com/top-pharmacy-college-in-delhi-ncr-2026-your-complete-guide-to-b-pharma-d-pharma-admissions/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "18 Jul, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-mba-colleges-in-delhi-fees-admissions-2026-ranking-courses-placements",
+      "title": "Best MBA Colleges in Delhi: Fees, Admissions 2026, Ranking, Courses, Placements",
+      "sourceUrl": "https://ditrindia.com/best-mba-colleges-in-delhi-fees-admissions-2026-ranking-courses-placements/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "13 Jul, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-bsc-nursing-colleges-in-delhi-ncr-fees-seats-eligibility-2026-guide",
+      "title": "Top BSc Nursing Colleges in Delhi NCR: Fees, Seats & Eligibility (2026 Guide)",
+      "sourceUrl": "https://ditrindia.com/top-bsc-nursing-colleges-in-delhi-ncr-fees-seats-eligibility-2026-guide/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "06 Jul, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-b-ed-colleges-in-delhi-ncr",
+      "title": "Best B.Ed Colleges in Delhi NCR: Fees, Eligibility & Admission Guide (2026)",
+      "sourceUrl": "https://ditrindia.com/best-b-ed-colleges-in-delhi-ncr/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "27 Jun, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-b-com-college-in-delhi-ncr-2026-fees-placement-admission-guide",
+      "title": "Best B.Com College in Delhi NCR 2026: Fees, Placement & Admission Guide",
+      "sourceUrl": "https://ditrindia.com/best-b-com-college-in-delhi-ncr-2026-fees-placement-admission-guide/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "20 Jun, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-llb-colleges-in-delhi-that-can-shape-your-legal-career",
+      "title": "Top LLB Colleges in Delhi That Can Shape Your Legal Career",
+      "sourceUrl": "https://ditrindia.com/top-llb-colleges-in-delhi-that-can-shape-your-legal-career/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "15 Jun, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "what-should-you-look-for-when-comparing-mba-colleges-of-delhi",
+      "title": "What Should You Look for When Comparing MBA Colleges of Delhi?",
+      "sourceUrl": "https://ditrindia.com/what-should-you-look-for-when-comparing-mba-colleges-of-delhi/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "08 Jun, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "best-bsc-nursing-colleges-in-delhi-for-quality-healthcare-education",
+      "title": "Best BSc Nursing Colleges in Delhi for Quality Healthcare Education",
+      "sourceUrl": "https://ditrindia.com/best-bsc-nursing-colleges-in-delhi-for-quality-healthcare-education/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "25 May, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "slug": "top-anm-colleges-in-delhi-for-nursing-education-and-career-growth",
+      "title": "Top ANM Colleges in Delhi for Nursing Education and Career Growth",
+      "sourceUrl": "https://ditrindia.com/top-anm-colleges-in-delhi-for-nursing-education-and-career-growth/",
+      "sourceListing": "https://ditrindia.com/blog/page/2/",
+      "publishedLabel": "20 May, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "best-ma-colleges-in-delhi-for-admission-2026-apply-now",
+      "title": "Best MA Colleges in Delhi for Admission 2026 – Apply Now",
+      "sourceUrl": "https://ditrindia.com/best-ma-colleges-in-delhi-for-admission-2026-apply-now/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "09 May, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "admission-open-for-diet-courses-in-delhi-start-your-teaching-career",
+      "title": "Admission Open for DIET Courses in Delhi – Start Your Teaching Career",
+      "sourceUrl": "https://ditrindia.com/admission-open-for-diet-courses-in-delhi-start-your-teaching-career/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "28 Apr, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "gnm-colleges-in-delhi-admission-open-2026",
+      "title": "GNM Colleges in Delhi Admission Open 2026 – Apply Now to Top Institutes",
+      "sourceUrl": "https://ditrindia.com/gnm-colleges-in-delhi-admission-open-2026/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "28 Apr, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "top-good-mba-colleges-in-delhi-for-mba-aspirants",
+      "title": "Top Good MBA Colleges in Delhi for MBA Aspirants",
+      "sourceUrl": "https://ditrindia.com/top-good-mba-colleges-in-delhi-for-mba-aspirants/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "24 Apr, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "top-ranked-llb-colleges-in-delhi-everything-you-need-to-know-before-admission",
+      "title": "Top-Ranked LLB Colleges in Delhi: Everything You Need to Know Before Admission",
+      "sourceUrl": "https://ditrindia.com/top-ranked-llb-colleges-in-delhi-everything-you-need-to-know-before-admission/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "23 Apr, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "how-to-choose-the-right-msc-nursing-colleges-in-delhi-for-your-career",
+      "title": "How to Choose the Right MSc Nursing Colleges in Delhi for Your Career",
+      "sourceUrl": "https://ditrindia.com/how-to-choose-the-right-msc-nursing-colleges-in-delhi-for-your-career/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "13 Apr, 2026",
+      "savedBody": false,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "education",
+        "learning"
+      ]
+    },
+    {
+      "slug": "admission-open-2026-top-b-pharma-colleges-in-delhi-d-pharma-colleges-in-delhi",
+      "title": "Admission Open 2026: Top B Pharma Colleges in Delhi & D Pharma Colleges in Delhi",
+      "sourceUrl": "https://ditrindia.com/admission-open-2026-top-b-pharma-colleges-in-delhi-d-pharma-colleges-in-delhi/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "24 Mar, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "best-colleges-in-delhi-for-mca-top-institutes-for-quality-education-in-2026",
+      "title": "Best Colleges in Delhi for MCA: Top Institutes for Quality Education in 2026",
+      "sourceUrl": "https://ditrindia.com/best-colleges-in-delhi-for-mca-top-institutes-for-quality-education-in-2026/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "21 Mar, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "admission-open-2026-27-at-ditr-india-apply-now-for-career-focused-programs",
+      "title": "Admission Open 2026-27 at DITR INDIA: Apply Now for Career-Focused Programs",
+      "sourceUrl": "https://ditrindia.com/admission-open-2026-27-at-ditr-india-apply-now-for-career-focused-programs/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "21 Mar, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "slug": "best-colleges-in-delhi-how-to-choose-the-right-institute-for-your-future",
+      "title": "Best Colleges in Delhi: How to Choose the Right Institute for Your Future",
+      "sourceUrl": "https://ditrindia.com/best-colleges-in-delhi-how-to-choose-the-right-institute-for-your-future/",
+      "sourceListing": "https://ditrindia.com/blog/page/3/",
+      "publishedLabel": "17 Mar, 2026",
+      "savedBody": true,
+      "sourceType": "archive_listing_title",
+      "tags": [
+        "learning"
+      ]
+    }
+  ],
+  "sources": {
+    "catalogue": "https://github.com/preetbansal99/Ditr-data/blob/main/ditr_data/index.json",
+    "sourceHome": "https://ditrindia.com/",
+    "snapshotDate": "2026-12-16",
+    "sourceBasis": "Captured public academic menu; curriculum topics shown only where an actual course-code table exists in the saved matching page. Indexed text never used to assert terms, clinical access, availability, recognition, prices, admissions deadlines or eligibility. Source links retained by URL, even for name variants.",
+    "counts": {
+      "menuRoutes": 69,
+      "distinctMenuUrls": 69,
+      "capturedMenuBodies": 31,
+      "menuRoutesWithCurriculumTables": 10,
+      "journalListingTitles": 30,
+      "journalOriginalBodySnapshots": 13
+    },
+    "limits": "This is not a claim that all courses are active. Published source dates and titles are archival; do not convert article headline claims to DITR claims. No photos, student records, payment information, private contacts, unlicensed assets, placements, approvals or testimonials included."
+  }
+}

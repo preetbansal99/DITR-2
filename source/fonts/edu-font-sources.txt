@@ -1,0 +1,5 @@
+Local font sources for the Educaare-inspired DITR-2 edition
+Roboto: https://github.com/google/fonts/tree/main/ofl/roboto
+Roboto Condensed: https://github.com/google/fonts/tree/main/ofl/robotocondensed
+Google Fonts variable fonts, Latin and punctuation subset for this offline static build.
+The license files supplied by google/fonts are included locally. For completeness, the Apache 2.0 text mentioned in older internal font metadata is also included.

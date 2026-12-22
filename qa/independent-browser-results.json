@@ -1,0 +1,476 @@
+{
+  "documents": 117,
+  "internalBroken": [],
+  "viewports": [
+    [
+      390,
+      {
+        "/": {
+          "status": 200,
+          "overflow": 0,
+          "hero": [
+            [
+              "DIV",
+              "hero-copy",
+              18,
+              100,
+              354,
+              237,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ],
+            [
+              "H1",
+              "display hero-lines",
+              18,
+              129,
+              354,
+              74,
+              "1",
+              "visible",
+              "none",
+              "40px"
+            ],
+            [
+              "I",
+              "",
+              18,
+              129,
+              271,
+              37,
+              "1",
+              "visible",
+              "heroIn",
+              "40px"
+            ],
+            [
+              "I",
+              "",
+              18,
+              166,
+              289,
+              37,
+              "1",
+              "visible",
+              "heroIn",
+              "40px"
+            ],
+            [
+              "DIV",
+              "hero-stamp",
+              18,
+              469,
+              354,
+              72,
+              "1",
+              "visible",
+              "none",
+              "105.3px"
+            ],
+            [
+              "BUTTON",
+              "hero-tile",
+              18,
+              564,
+              354,
+              175,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ]
+          ],
+          "menu": true,
+          "escape": true,
+          "restoreFocus": true,
+          "tourOpen": 1,
+          "tourClosed": true,
+          "tabsWork": true,
+          "faq": true,
+          "sticky": [],
+          "galleryMoved": true
+        },
+        "/programs/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/journal/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/faculty/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/method/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/contact/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/admissions/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/legal/terms-of-service/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/legal/privacy-policy/": {
+          "status": 200,
+          "overflow": 0
+        }
+      },
+      []
+    ],
+    [
+      1440,
+      {
+        "/": {
+          "status": 200,
+          "overflow": 0,
+          "hero": [
+            [
+              "DIV",
+              "hero-copy",
+              20,
+              171,
+              646,
+              349,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ],
+            [
+              "H1",
+              "display hero-lines",
+              20,
+              210,
+              646,
+              162,
+              "1",
+              "visible",
+              "none",
+              "88px"
+            ],
+            [
+              "I",
+              "hero-chars",
+              20,
+              210,
+              598,
+              81,
+              "1",
+              "visible",
+              "none",
+              "88px"
+            ],
+            [
+              "I",
+              "hero-chars",
+              20,
+              290,
+              646,
+              81,
+              "1",
+              "visible",
+              "none",
+              "88px"
+            ],
+            [
+              "DIV",
+              "hero-stamp",
+              9,
+              680,
+              606,
+              177,
+              "1",
+              "visible",
+              "none",
+              "261px"
+            ],
+            [
+              "BUTTON",
+              "hero-tile",
+              980,
+              650,
+              420,
+              210,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ]
+          ],
+          "menu": true,
+          "escape": true,
+          "restoreFocus": true,
+          "tourOpen": 1,
+          "tourClosed": true,
+          "tabsWork": true,
+          "faq": true,
+          "sticky": [
+            [
+              "tile",
+              "24px"
+            ],
+            [
+              "tile",
+              "52px"
+            ],
+            [
+              "tile",
+              "80px"
+            ],
+            [
+              "tile",
+              "108px"
+            ]
+          ],
+          "galleryMoved": true
+        },
+        "/programs/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/journal/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/faculty/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/method/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/contact/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/admissions/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/legal/terms-of-service/": {
+          "status": 200,
+          "overflow": 0
+        },
+        "/legal/privacy-policy/": {
+          "status": 200,
+          "overflow": 0
+        }
+      },
+      []
+    ],
+    [
+      810,
+      {
+        "/": {
+          "status": 200,
+          "overflow": 0,
+          "hero": [
+            [
+              "DIV",
+              "hero-copy",
+              18,
+              175,
+              499,
+              298,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ],
+            [
+              "H1",
+              "display hero-lines",
+              18,
+              213,
+              499,
+              125,
+              "1",
+              "visible",
+              "none",
+              "68px"
+            ],
+            [
+              "I",
+              "hero-chars",
+              18,
+              213,
+              464,
+              63,
+              "1",
+              "visible",
+              "none",
+              "68px"
+            ],
+            [
+              "I",
+              "hero-chars",
+              18,
+              276,
+              499,
+              63,
+              "1",
+              "visible",
+              "none",
+              "68px"
+            ],
+            [
+              "DIV",
+              "hero-stamp",
+              12,
+              770,
+              367,
+              107,
+              "1",
+              "visible",
+              "none",
+              "157.95px"
+            ],
+            [
+              "BUTTON",
+              "hero-tile",
+              632,
+              807,
+              160,
+              91,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ]
+          ],
+          "menu": true,
+          "escape": true,
+          "restoreFocus": true,
+          "tourOpen": 1,
+          "tourClosed": true,
+          "tabsWork": true,
+          "faq": true,
+          "sticky": [
+            [
+              "tile",
+              "35px"
+            ],
+            [
+              "tile",
+              "46px"
+            ],
+            [
+              "tile",
+              "57px"
+            ],
+            [
+              "tile",
+              "68px"
+            ]
+          ],
+          "galleryMoved": true
+        }
+      },
+      []
+    ],
+    [
+      375,
+      {
+        "/": {
+          "status": 200,
+          "overflow": 0,
+          "hero": [
+            [
+              "DIV",
+              "hero-copy",
+              18,
+              100,
+              339,
+              237,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ],
+            [
+              "H1",
+              "display hero-lines",
+              18,
+              129,
+              339,
+              74,
+              "1",
+              "visible",
+              "none",
+              "40px"
+            ],
+            [
+              "I",
+              "",
+              18,
+              129,
+              271,
+              37,
+              "1",
+              "visible",
+              "none",
+              "40px"
+            ],
+            [
+              "I",
+              "",
+              18,
+              166,
+              289,
+              37,
+              "1",
+              "visible",
+              "none",
+              "40px"
+            ],
+            [
+              "DIV",
+              "hero-stamp",
+              18,
+              464,
+              339,
+              69,
+              "1",
+              "visible",
+              "none",
+              "101.25px"
+            ],
+            [
+              "BUTTON",
+              "hero-tile",
+              18,
+              556,
+              339,
+              168,
+              "1",
+              "visible",
+              "none",
+              "16px"
+            ]
+          ],
+          "menu": true,
+          "escape": true,
+          "restoreFocus": true,
+          "tourOpen": 1,
+          "tourClosed": true,
+          "tabsWork": true,
+          "faq": true,
+          "sticky": [],
+          "galleryMoved": true
+        }
+      },
+      []
+    ]
+  ]
+}

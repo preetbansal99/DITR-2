@@ -1,0 +1,3435 @@
+{
+  "asOf": "2026-12-21",
+  "method": "Public course catalogue, first-party indexed course pages and the previously recovered public academic archive; descriptions reflect what those sources list and do not confirm current availability, eligibility, duration, mode or affiliation.",
+  "newCourses": [
+    {
+      "slug": "chcwm",
+      "title": "Certificate in Health Care Waste Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management syllabus",
+        "Certificate in Health Care Waste Management"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/chcwm/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 70,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Fundamentals of Environment and Health Care Waste Management Regulation",
+            "Health Care Waste Management Concepts, Technologies and Training"
+          ]
+        }
+      ],
+      "summary": "The certificate covers healthcare waste management and the environmental regulations that apply to it.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "0.5 years minimum; 1 year maximum",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "pgdipr",
+      "title": "PG Diploma in Intellectual Property Rights",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management syllabus",
+        "PG Diploma in Intellectual Property Rights"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pgdipr/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 71,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "General Overview of Intellectual Property",
+            "Industrial Property Patents, Industrial Designs, Integrated Circuits and Plant Varieties",
+            "Industrial Property Trademarks, Geographical Indicators, Trade Secrets and Unfair Competition",
+            "Copyrights and Related Rights",
+            "Protection of Industrial Property at the National Level",
+            "Protection of Copyright and Related Rights at the National Level",
+            "Enforcement of Intellectual Property Rights",
+            "Contemporary Intellectual Property Issues",
+            "Project"
+          ]
+        }
+      ],
+      "summary": "The syllabus distinguishes patents, industrial designs, geographical indications and copyright, and includes a project.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms."
+    },
+    {
+      "slug": "pgdppm",
+      "title": "PG Diploma in Pharmaceutical Production Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management syllabus",
+        "PG Diploma in Pharmaceutical Production Management"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pgdppm/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 72,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Pharmaceutical Industry & Production Planning",
+            "Product Development",
+            "Regulatory Guidelines",
+            "Human Resources Management",
+            "Project"
+          ]
+        }
+      ],
+      "summary": "Covers production planning, product development, regulatory guidance and human resources in the pharmaceutical industry.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "1 year minimum; 3 years maximum",
+      "eligibility": "Graduate in Science Stream"
+    },
+    {
+      "slug": "pgdhhm",
+      "title": "PG Diploma in Hospital Health Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management syllabus",
+        "PG Diploma in Hospital Health Management"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pgdhhm/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 73,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Clinical, Diagnostic and Therapeutic Services",
+            "Introduction to Management-I",
+            "Introduction to Management-II",
+            "Organisation and Management of Hospitals",
+            "Support and Utility Services and Risk Management",
+            "Health System Management",
+            "Project"
+          ]
+        }
+      ],
+      "summary": "A management programme covering hospital operations, support services, risk and health systems.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "1 year minimum; 3 years maximum",
+      "eligibility": "Multiple routes based on healthcare or management qualifications and relevant hospital experience. See the source for the full criteria."
+    },
+    {
+      "slug": "pgddra-pg-diploma-in-drug-regulatory-affairs",
+      "title": "PG Diploma in Drug Regulatory Affairs",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Postgraduate diplomas",
+        "PG Diploma in Drug Regulatory Affairs"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 74,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Pharmaceutical Practices and Regulation.",
+            "Quality Assurance,GMPand Regulation.",
+            "Drug Regulatory Affairs including International Aspects.",
+            "Project"
+          ]
+        }
+      ],
+      "summary": "The programme covers regulatory affairs in the pharmaceutical sector.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "1 year minimum; 3 years maximum",
+      "eligibility": "Graduate in Science Stream"
+    },
+    {
+      "slug": "pgdgm-pg-diploma-in-geriatric-medicine",
+      "title": "PG Diploma in Geriatric Medicine",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Postgraduate diplomas",
+        "PG Diploma in Geriatric Medicine"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pgdgm-pg-diploma-in-geriatric-medicine/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 75,
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Basic Geriatrics",
+            "Clinical Geriatrics"
+          ]
+        }
+      ],
+      "summary": "The published academic outline addresses care of older adults and the management of age-related conditions.",
+      "kind": "programme",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "1 year minimum; 3 years maximum",
+      "eligibility": "MBBS"
+    },
+    {
+      "slug": "pg-diploma-in-maternal-and-child-health",
+      "title": "PG Diploma in Maternal and Child Health",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Postgraduate diplomas",
+        "PG Diploma in Maternal and Child Health"
+      ],
+      "parentSlug": null,
+      "sourceUrl": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 76,
+      "topics": [],
+      "summary": "Listed in the public academic page index; a detailed programme outline was not recovered.",
+      "kind": "programme",
+      "sourceType": "Directory or sitemap title only",
+      "knownMissing": [
+        "Course-specific overview",
+        "Duration",
+        "Entry requirements",
+        "Syllabus"
+      ]
+    },
+    {
+      "slug": "airline-hosipitality-dathm",
+      "title": "DATHM · Airline and Hospitality",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Airline & Hospitality",
+        "DATHM · Airline and Hospitality"
+      ],
+      "parentSlug": "airline-hosipitality",
+      "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 77,
+      "topics": [],
+      "summary": "Airline & Hospitality lists DATHM · Airline and Hospitality as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "airline-hosipitality-bsc-athm",
+      "title": "BSC-ATHM · Airline and Hospitality",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Airline & Hospitality",
+        "BSC-ATHM · Airline and Hospitality"
+      ],
+      "parentSlug": "airline-hosipitality",
+      "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 78,
+      "topics": [],
+      "summary": "Airline & Hospitality lists BSC-ATHM · Airline and Hospitality as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "airline-hosipitality-pgdathm",
+      "title": "PGDATHM · Airline and Hospitality",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Airline & Hospitality",
+        "PGDATHM · Airline and Hospitality"
+      ],
+      "parentSlug": "airline-hosipitality",
+      "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 79,
+      "topics": [],
+      "summary": "Airline & Hospitality lists PGDATHM · Airline and Hospitality as a programme option.",
+      "duration": "2 years",
+      "eligibility": "Graduation"
+    },
+    {
+      "slug": "interior-designing-trading-certificate",
+      "title": "Trading Certificate in Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing",
+        "Trading Certificate in Interior Designing"
+      ],
+      "parentSlug": "interior-designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 80,
+      "topics": [],
+      "summary": "Interior Designing lists Trading Certificate in Interior Designing as a programme option.",
+      "duration": "1.5 years",
+      "eligibility": "Class 10 or equivalent"
+    },
+    {
+      "slug": "interior-designing-certificate",
+      "title": "Certificate in Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing",
+        "Certificate in Interior Designing"
+      ],
+      "parentSlug": "interior-designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 81,
+      "topics": [],
+      "summary": "Interior Designing lists Certificate in Interior Designing as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "interior-designing-diploma",
+      "title": "Diploma in Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing",
+        "Diploma in Interior Designing"
+      ],
+      "parentSlug": "interior-designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 82,
+      "topics": [],
+      "summary": "Interior Designing lists Diploma in Interior Designing as a programme option.",
+      "duration": "2 years",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "interior-designing-bsc",
+      "title": "B.Sc. in Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing",
+        "B.Sc. in Interior Designing"
+      ],
+      "parentSlug": "interior-designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 83,
+      "topics": [],
+      "summary": "Interior Designing lists B.Sc. in Interior Designing as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "interior-designing-msc",
+      "title": "M.Sc. in Interior Designing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Interior Designing",
+        "M.Sc. in Interior Designing"
+      ],
+      "parentSlug": "interior-designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 84,
+      "topics": [],
+      "summary": "Interior Designing lists M.Sc. in Interior Designing as a programme option.",
+      "duration": "2 years",
+      "eligibility": "Graduation or equivalent"
+    },
+    {
+      "slug": "fashion-technology-dft",
+      "title": "DFT · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "DFT · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 85,
+      "topics": [],
+      "summary": "Fashion Technology lists DFT · Fashion Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-ft",
+      "title": "BSC-FT · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-FT · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 86,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-FT · Fashion Technology as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-ft-le",
+      "title": "BSC-FT-LE · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-FT-LE · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 87,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-FT-LE · Fashion Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2+DFT",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-jd",
+      "title": "BSC-JD · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-JD · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 88,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-JD · Fashion Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-pgdft",
+      "title": "PGDFT · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "PGDFT · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 89,
+      "topics": [],
+      "summary": "Fashion Technology lists PGDFT · Fashion Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "Graduate in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-msc-ft",
+      "title": "MSC-FT · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "MSC-FT · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 90,
+      "topics": [],
+      "summary": "Fashion Technology lists MSC-FT · Fashion Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "Graduate in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-msc-ft-le",
+      "title": "MSC-FT-LE · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "MSC-FT-LE · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 91,
+      "topics": [],
+      "summary": "Fashion Technology lists MSC-FT-LE · Fashion Technology as a programme option.",
+      "duration": "3 years",
+      "eligibility": "PGDFT after Graduation",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-id",
+      "title": "BSC-ID · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-ID · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 92,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-ID · Fashion Technology as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-td",
+      "title": "BSC-TD · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-TD · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 93,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-TD · Fashion Technology as a programme option.",
+      "duration": "4 years",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-dtd",
+      "title": "DTD · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "DTD · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 94,
+      "topics": [],
+      "summary": "Fashion Technology lists DTD · Fashion Technology as a programme option.",
+      "duration": "4 years",
+      "eligibility": "10+2 (stream wording unclear in source)",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fashion-technology-bsc-td-le",
+      "title": "BSC-TD-LE · Fashion Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Fashion Technology",
+        "BSC-TD-LE · Fashion Technology"
+      ],
+      "parentSlug": "fashion-technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 95,
+      "topics": [],
+      "summary": "Fashion Technology lists BSC-TD-LE · Fashion Technology as a programme option.",
+      "duration": "4 years",
+      "eligibility": "10+2+DTD",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-diploma-fire-safety-management",
+      "title": "Diploma (Fire Safety Management)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "Diploma (Fire Safety Management)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 96,
+      "topics": [],
+      "summary": "Fire & Safety Management lists Diploma (Fire Safety Management) as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-diploma-industrial-safety-management",
+      "title": "Diploma (Industrial Safety Management)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "Diploma (Industrial Safety Management)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 97,
+      "topics": [],
+      "summary": "Fire & Safety Management lists Diploma (Industrial Safety Management) as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-diploma-occupational-safety-health",
+      "title": "Diploma (Occupational safety & Health)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "Diploma (Occupational safety & Health)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 98,
+      "topics": [],
+      "summary": "Fire & Safety Management lists Diploma (Occupational safety & Health) as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-pg-diploma-fire-safety-management",
+      "title": "PG Diploma (Fire Safety Management)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "PG Diploma (Fire Safety Management)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 99,
+      "topics": [],
+      "summary": "Fire & Safety Management lists PG Diploma (Fire Safety Management) as a programme option.",
+      "duration": "1 year",
+      "eligibility": "Graduation or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-pg-diploma-industrial-safety-management",
+      "title": "PG Diploma (Industrial Safety Management)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "PG Diploma (Industrial Safety Management)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 100,
+      "topics": [],
+      "summary": "Fire & Safety Management lists PG Diploma (Industrial Safety Management) as a programme option.",
+      "duration": "1 year",
+      "eligibility": "Graduation or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "fire-safety-management-mba-fire-industrial-management",
+      "title": "MBA (Fire & Industrial Management)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Fire & Safety Management",
+        "MBA (Fire & Industrial Management)"
+      ],
+      "parentSlug": "fire-safety-management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 101,
+      "topics": [],
+      "summary": "Fire & Safety Management lists MBA (Fire & Industrial Management) as a programme option.",
+      "duration": "2 years",
+      "eligibility": "Graduation or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-dhmctt",
+      "title": "DHMCTT · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "DHMCTT · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 102,
+      "topics": [],
+      "summary": "Hotel Management lists DHMCTT · Hotel Management as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-bsc-hmctt",
+      "title": "BSC-HMCTT · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "BSC-HMCTT · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 103,
+      "topics": [],
+      "summary": "Hotel Management lists BSC-HMCTT · Hotel Management as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-bba-hm",
+      "title": "BBA (HM) · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "BBA (HM) · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 104,
+      "topics": [],
+      "summary": "Hotel Management lists BBA (HM) · Hotel Management as a programme option.",
+      "duration": "3 years",
+      "eligibility": "10+2 in any stream or equivalent",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-bsc-hmctt-le",
+      "title": "BSC-HMCTT-LE · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "BSC-HMCTT-LE · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 105,
+      "topics": [],
+      "summary": "Hotel Management lists BSC-HMCTT-LE · Hotel Management as a programme option.",
+      "duration": "2 years",
+      "eligibility": "10+2 + DHMCT/DHML",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-pgdhmctt",
+      "title": "PGDHMCTT · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "PGDHMCTT · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 106,
+      "topics": [],
+      "summary": "Hotel Management lists PGDHMCTT · Hotel Management as a programme option.",
+      "duration": "1 year",
+      "eligibility": "Graduation in any stream or equivalent or 10+2+3 year diploma from NCHMCT",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-msc-hmctt",
+      "title": "MSC-HMCTT · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "MSC-HMCTT · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 107,
+      "topics": [],
+      "summary": "Hotel Management lists MSC-HMCTT · Hotel Management as a programme option.",
+      "duration": "2 years",
+      "eligibility": "Graduation in any stream or 10+2+3 year diploma from NCHMCT",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-msc-hmctt-le",
+      "title": "MSC-HMCTT-LE · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "MSC-HMCTT-LE · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 108,
+      "topics": [],
+      "summary": "Hotel Management lists MSC-HMCTT-LE · Hotel Management as a programme option.",
+      "duration": "1 year",
+      "eligibility": "PGDHMCTT/PGDHMT after graduation",
+      "kind": "programme option"
+    },
+    {
+      "slug": "hotel-management-mba-hm",
+      "title": "MBA-HM+ · Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Hotel Management",
+        "MBA-HM+ · Hotel Management"
+      ],
+      "parentSlug": "hotel-management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 109,
+      "topics": [],
+      "summary": "Hotel Management lists MBA-HM+ · Hotel Management as a programme option.",
+      "duration": "2 years",
+      "eligibility": "Graduation in any stream or 10+2+3 year",
+      "kind": "programme option"
+    },
+    {
+      "slug": "business-management-dem",
+      "title": "Diploma in Export and International Marketing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "Diploma in Export and International Marketing"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 110,
+      "topics": [],
+      "summary": "Business Management lists Diploma in Export and International Marketing as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "business-management-dsm",
+      "title": "Diploma in Sales and Marketing",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "Diploma in Sales and Marketing"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 111,
+      "topics": [],
+      "summary": "Business Management lists Diploma in Sales and Marketing as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "business-management-dfm",
+      "title": "Diploma in Financial Management and Accounting",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "Diploma in Financial Management and Accounting"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 112,
+      "topics": [],
+      "summary": "Business Management lists Diploma in Financial Management and Accounting as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "business-management-dhm",
+      "title": "Diploma in Hotel Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "Diploma in Hotel Management"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 113,
+      "topics": [],
+      "summary": "Business Management lists Diploma in Hotel Management as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "business-management-dtm",
+      "title": "Diploma in Tourism Management",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "Diploma in Tourism Management"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 114,
+      "topics": [],
+      "summary": "Business Management lists Diploma in Tourism Management as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2"
+    },
+    {
+      "slug": "master-of-business-administration-human-resource-management",
+      "title": "MBA · Human Resource Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Human Resource Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 115,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information System",
+            "Manpower Planning and Development",
+            "Industrial Relations and Labour Legislation",
+            "Organization Change and Development",
+            "Management of Training and Development",
+            "Performance and Compensation Management",
+            "Personnel Management Concepts"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-marketing-management",
+      "title": "MBA · Marketing Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Marketing Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 116,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Advertising and Sales Management",
+            "Services Marketing",
+            "Consumer Behavior and Marketing Research",
+            "International Marketing",
+            "Rural Marketing",
+            "Product and Brand Management"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-operations-management",
+      "title": "MBA · Operations Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Operations Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 117,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Production Planning and Control",
+            "Quality Management",
+            "Logistics Management",
+            "Supply Chain management",
+            "Technology and Innovation Management",
+            "Material Management"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-finance-management",
+      "title": "MBA · Finance Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Finance Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 118,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Security Analysis and Portfolio Management",
+            "Mergers, Acquisitions and Corporate restructuring",
+            "Management of Financial Services",
+            "International Financial Management",
+            "Risk and Insurance Management",
+            "Tax planning and Management"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-retail-management",
+      "title": "MBA · Retail Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Retail Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 119,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Mall Management and Risk Management",
+            "Logistics and Supply Chain Management",
+            "Retail Store Management",
+            "Customer Relationship Management",
+            "Retail Branding and Strategy",
+            "Retail Concepts and Environment"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-hospital-and-healthcare-management",
+      "title": "MBA · Hospital and Healthcare Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Hospital and Healthcare Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 120,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Hospital Records Management",
+            "Hospital Planning",
+            "Health Policy and Health Care System",
+            "Hospital Core Services",
+            "Hospital Support Services",
+            "Hospital Management and Law"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-tourism-travel-and-hospitality-management",
+      "title": "MBA · Tourism, Travel and Hospitality Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Tourism, Travel and Hospitality Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 121,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Hospitality Management",
+            "International Tourism Management",
+            "International Hospitality Law",
+            "Tourism Principles and Practices",
+            "Tourism Products",
+            "Tourism Business Environment"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-information-technology-management",
+      "title": "MBA · Information Technology Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Information Technology Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 122,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Cloud Computing",
+            "E-commerce",
+            "Software Engineering",
+            "Project Management Fundamentals-I",
+            "Project Management Fundamentals-II",
+            "Project Management Software"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-project-management",
+      "title": "MBA · Project Management",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · Project Management"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 123,
+      "topics": [
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Corporate and Business Law",
+            "Management Information Systems",
+            "Project Management Fundamentals-I",
+            "Project Management Fundamentals-II",
+            "Agile Project Management",
+            "Project Management Software",
+            "Project Formulation and Appraisal",
+            "Proposal Writing"
+          ]
+        }
+      ],
+      "summary": "A second-year specialization named in the institute’s MBA syllabus.",
+      "kind": "second-year specialization"
+    },
+    {
+      "slug": "master-of-business-administration-international-business",
+      "title": "MBA · International Business",
+      "category": "Distance Courses",
+      "categorySlug": "distance-courses",
+      "hierarchy": [
+        "Distance Courses",
+        "PG",
+        "Master of Business Administration",
+        "MBA · International Business"
+      ],
+      "parentSlug": "master-of-business-administration",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 124,
+      "topics": [],
+      "summary": "The business management programme table lists International Business (IB) among the MBA options.",
+      "kind": "specialization"
+    },
+    {
+      "slug": "business-management-tourism",
+      "title": "BBA · Tourism",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "BBA · Tourism"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 125,
+      "topics": [],
+      "summary": "Business Management lists BBA · Tourism as a specialization.",
+      "kind": "specialization",
+      "duration": "3 years",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "business-management-pharmaceuticals",
+      "title": "BBA · Pharmaceuticals",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Management",
+        "Business Management",
+        "BBA · Pharmaceuticals"
+      ],
+      "parentSlug": "business-management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 126,
+      "topics": [],
+      "summary": "Business Management lists BBA · Pharmaceuticals as a specialization.",
+      "kind": "specialization",
+      "duration": "3 years",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "engineering-diploma-mechanical",
+      "title": "Diploma in Engineering · Mechanical",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Mechanical"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 127,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Mechanical as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-civil",
+      "title": "Diploma in Engineering · Civil",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Civil"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 128,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Civil as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-electrical",
+      "title": "Diploma in Engineering · Electrical",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Electrical"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 129,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Electrical as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-computer-science",
+      "title": "Diploma in Engineering · Computer Science",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Computer Science"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 130,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Computer Science as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-electronics-and-telecommunication",
+      "title": "Diploma in Engineering · Electronics and Telecommunication",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Electronics and Telecommunication"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 131,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Electronics and Telecommunication as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-architecture",
+      "title": "Diploma in Engineering · Architecture",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Architecture"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 132,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists Diploma in Engineering · Architecture as a branch.",
+      "kind": "branch",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 10"
+    },
+    {
+      "slug": "engineering-diploma-lateral",
+      "title": "Diploma in Engineering · Lateral Entry",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "Diploma in Engineering · Lateral Entry"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 133,
+      "topics": [],
+      "summary": "The Engineering page lists direct entry into semester 3. It does not assign lateral-entry places to individual branches.",
+      "kind": "entry route",
+      "duration": "2 years (4 semesters)"
+    },
+    {
+      "slug": "engineering-btech-chemical",
+      "title": "B.Tech · Chemical",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Chemical"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 134,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists B.Tech · Chemical as a branch.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-civil",
+      "title": "B.Tech · Civil",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Civil"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 135,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists B.Tech · Civil as a branch.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-electrical",
+      "title": "B.Tech · Electrical / Computer Science (source wording unclear)",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Electrical / Computer Science (source wording unclear)"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 136,
+      "topics": [],
+      "summary": "The source prints “Electrical Computer Science” without a separator. Confirm the individual branch names before applying.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-electronics-and-telecommunication",
+      "title": "B.Tech · Electronics and Telecommunication",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Electronics and Telecommunication"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 137,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists B.Tech · Electronics and Telecommunication as a branch.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-mechanical",
+      "title": "B.Tech · Mechanical",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Mechanical"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 138,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists B.Tech · Mechanical as a branch.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-architecture",
+      "title": "B.Tech · Architecture",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Architecture"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 139,
+      "topics": [],
+      "summary": "Polytechnic & B.Tech lists B.Tech · Architecture as a branch.",
+      "kind": "branch",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "Class 12 with PCM"
+    },
+    {
+      "slug": "engineering-btech-lateral",
+      "title": "B.Tech · Lateral Entry",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Polytechnic & B.Tech",
+        "B.Tech · Lateral Entry"
+      ],
+      "parentSlug": "engineering",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 140,
+      "topics": [],
+      "summary": "The Engineering page lists direct entry into semester 3. It does not assign lateral-entry places to individual branches.",
+      "kind": "entry route",
+      "duration": "3 years (6 semesters)"
+    },
+    {
+      "slug": "information-techonology-dit",
+      "title": "DIT · Information Technology",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "DIT · Information Technology"
+      ],
+      "parentSlug": "information-techonology",
+      "sourceUrl": "https://ditrindia.com/information-techonology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 141,
+      "topics": [],
+      "summary": "Information Technology lists DIT · Information Technology as a programme option.",
+      "duration": "1 year",
+      "eligibility": "10+2 or equivalent"
+    },
+    {
+      "slug": "information-techonology-msc-cs-lateral",
+      "title": "M.Sc. Computer Science · Lateral Entry",
+      "category": "Other Courses",
+      "categorySlug": "other-courses",
+      "hierarchy": [
+        "Other Courses",
+        "Engineering",
+        "Information Technology",
+        "M.Sc. Computer Science · Lateral Entry"
+      ],
+      "parentSlug": "information-techonology",
+      "sourceUrl": "https://ditrindia.com/information-techonology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 142,
+      "topics": [],
+      "summary": "The source lists entry to the second semester and several qualifying computing or science backgrounds. Confirm eligibility with admissions.",
+      "kind": "entry route"
+    },
+    {
+      "slug": "diploma-in-medical-lab-technology-class-10-entry",
+      "title": "DMLT · Class 10 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Medical Lab Technology",
+        "DMLT · Class 10 entry"
+      ],
+      "parentSlug": "diploma-in-medical-lab-technology",
+      "sourceUrl": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 143,
+      "topics": [],
+      "summary": "An older DITR page listed a DMLT route after Class 10. The new national curriculum instead requires Class 12 with physics, chemistry and biology.",
+      "duration": "Older DITR listing: 3–6 years; not a current offer.",
+      "eligibility": "Class 10 in the older DITR listing; not the new national requirement.",
+      "kind": "entry route",
+      "sourceNote": "The new DMLT curriculum was advised for 2026–27 and is mandatory from 2027–28. A historic Class 10 or Class 12 PCM route is not proof of eligibility for a current intake."
+    },
+    {
+      "slug": "diploma-in-medical-lab-technology-class-12-entry",
+      "title": "DMLT · Class 12 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Medical Lab Technology",
+        "DMLT · Class 12 entry"
+      ],
+      "parentSlug": "diploma-in-medical-lab-technology",
+      "sourceUrl": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 144,
+      "topics": [],
+      "summary": "The new national DMLT curriculum requires Class 12 with physics, chemistry and biology. The older DITR listing also mentioned mathematics instead of biology; do not assume that route remains open.",
+      "duration": "Two years under the new national DMLT curriculum; confirm the institution’s training calendar.",
+      "eligibility": "National 2026 curriculum: Class 12 with physics, chemistry and biology.",
+      "kind": "entry route",
+      "sourceNote": "The new DMLT curriculum was advised for 2026–27 and is mandatory from 2027–28. A historic Class 10 or Class 12 PCM route is not proof of eligibility for a current intake."
+    },
+    {
+      "slug": "diploma-in-radiography-technology-class-10-entry",
+      "title": "DRT · Class 10 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Radiography Technology",
+        "DRT · Class 10 entry"
+      ],
+      "parentSlug": "diploma-in-radiography-technology",
+      "sourceUrl": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 145,
+      "topics": [],
+      "summary": "Diploma in Radiography Technology lists DRT · Class 10 entry as a entry route.",
+      "duration": "3 Years minimum; 6 Years maximum",
+      "eligibility": "Class 10",
+      "kind": "entry route"
+    },
+    {
+      "slug": "diploma-in-radiography-technology-class-12-entry",
+      "title": "DRT · Class 12 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "Diploma in Radiography Technology",
+        "DRT · Class 12 entry"
+      ],
+      "parentSlug": "diploma-in-radiography-technology",
+      "sourceUrl": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 146,
+      "topics": [],
+      "summary": "Diploma in Radiography Technology lists DRT · Class 12 entry as a entry route.",
+      "duration": "2 Years minimum; 4 Years maximum",
+      "eligibility": "10+2 with PCB/PCM",
+      "kind": "entry route"
+    },
+    {
+      "slug": "dot-diploma-in-ophthalmic-technology-class-10-entry",
+      "title": "DOT · Class 10 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DOT (Diploma in Ophthalmic Technology)",
+        "DOT · Class 10 entry"
+      ],
+      "parentSlug": "dot-diploma-in-ophthalmic-technology",
+      "sourceUrl": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 147,
+      "topics": [],
+      "summary": "DOT (Diploma in Ophthalmic Technology) lists DOT · Class 10 entry as a entry route.",
+      "duration": "3 Years minimum; 6 Years maximum",
+      "eligibility": "Class 10",
+      "kind": "entry route"
+    },
+    {
+      "slug": "dot-diploma-in-ophthalmic-technology-class-12-entry",
+      "title": "DOT · Class 12 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DOT (Diploma in Ophthalmic Technology)",
+        "DOT · Class 12 entry"
+      ],
+      "parentSlug": "dot-diploma-in-ophthalmic-technology",
+      "sourceUrl": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 148,
+      "topics": [],
+      "summary": "DOT (Diploma in Ophthalmic Technology) lists DOT · Class 12 entry as a entry route.",
+      "duration": "2 Years minimum; 4 Years maximum",
+      "eligibility": "10+2 with PCB/PCM",
+      "kind": "entry route"
+    },
+    {
+      "slug": "decg-diploma-in-ecg-technology-class-10-entry",
+      "title": "DECG · Class 10 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DECG (Diploma in ECG Technology)",
+        "DECG · Class 10 entry"
+      ],
+      "parentSlug": "decg-diploma-in-ecg-technology",
+      "sourceUrl": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 149,
+      "topics": [],
+      "summary": "DECG (Diploma in ECG Technology) lists DECG · Class 10 entry as a entry route.",
+      "duration": "3 Years minimum; 6 Years maximum",
+      "eligibility": "Class 10",
+      "kind": "entry route"
+    },
+    {
+      "slug": "decg-diploma-in-ecg-technology-class-12-entry",
+      "title": "DECG · Class 12 entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Diploma",
+        "DECG (Diploma in ECG Technology)",
+        "DECG · Class 12 entry"
+      ],
+      "parentSlug": "decg-diploma-in-ecg-technology",
+      "sourceUrl": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 150,
+      "topics": [],
+      "summary": "DECG (Diploma in ECG Technology) lists DECG · Class 12 entry as a entry route.",
+      "duration": "2 Years minimum; 4 Years maximum",
+      "eligibility": "10+2 with PCB/PCM",
+      "kind": "entry route"
+    },
+    {
+      "slug": "brt-bachelor-of-radiation-technology-lateral-entry",
+      "title": "BRT · Lateral entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BRT (Bachelor of Radiation Technology)",
+        "BRT · Lateral entry"
+      ],
+      "parentSlug": "brt-bachelor-of-radiation-technology",
+      "sourceUrl": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 151,
+      "topics": [],
+      "summary": "BRT (Bachelor of Radiation Technology) lists BRT · Lateral entry as a entry route.",
+      "duration": "2 Years minimum; 4 Years maximum",
+      "eligibility": "DRT",
+      "kind": "entry route"
+    },
+    {
+      "slug": "bot-bachelor-of-occupational-therapy-lateral-entry",
+      "title": "BOT · Lateral entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOT (Bachelor of Occupational Therapy)",
+        "BOT · Lateral entry"
+      ],
+      "parentSlug": "bot-bachelor-of-occupational-therapy",
+      "sourceUrl": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 152,
+      "topics": [],
+      "summary": "BOT (Bachelor of Occupational Therapy) lists BOT · Lateral entry as a entry route.",
+      "duration": "3 Years minimum; 4 Years maximum",
+      "eligibility": "DOT",
+      "kind": "entry route"
+    },
+    {
+      "slug": "boot-bachelor-of-optometry-and-ophthalmic-technology-lateral-entry",
+      "title": "BOOT · Lateral entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+        "BOOT · Lateral entry"
+      ],
+      "parentSlug": "boot-bachelor-of-optometry-and-ophthalmic-technology",
+      "sourceUrl": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 153,
+      "topics": [],
+      "summary": "BOOT (Bachelor of Optometry and Ophthalmic Technology) lists BOOT · Lateral entry as a entry route.",
+      "duration": "3 Years minimum; 4 Years maximum",
+      "eligibility": "DOOT",
+      "kind": "entry route"
+    },
+    {
+      "slug": "bmlt-bachelor-in-medical-lab-technology-lateral-entry",
+      "title": "BMLT · Lateral entry",
+      "category": "Paramedical",
+      "categorySlug": "paramedical",
+      "hierarchy": [
+        "Paramedical",
+        "Bachelor",
+        "BMLT (Bachelor in Medical Lab Technology)",
+        "BMLT · Lateral entry"
+      ],
+      "parentSlug": "bmlt-bachelor-in-medical-lab-technology",
+      "sourceUrl": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 154,
+      "topics": [],
+      "summary": "The 2026–27 national B.MLS framework allows D.MLT holders with at least 50% to enter semester 3. Ask the awarding university whether it accepts your diploma for this intake.",
+      "duration": "Year 2 (semester 3) entry under the four-year national B.MLS framework; old DITR durations are not a current offer.",
+      "eligibility": "National B.MLS lateral entry: D.MLT with at least 50%; confirm the exact qualification in writing.",
+      "kind": "entry route",
+      "sourceNote": "The archived BMLT listing is not proof the awarding university offers the same qualification or accepts a particular diploma. Check the current award title, entry semester and remaining duration in writing."
+    },
+    {
+      "slug": "b-pharma-lateral",
+      "title": "B.Pharm · Lateral Entry",
+      "category": "Pharmacy",
+      "categorySlug": "pharmacy",
+      "hierarchy": [
+        "Pharmacy",
+        "B.Pharm",
+        "B.Pharm · Lateral Entry"
+      ],
+      "parentSlug": "b-pharma",
+      "sourceUrl": "https://ditrindia.com/b-pharma/",
+      "sourceStatus": "documented_on_public_source",
+      "archivedText": false,
+      "indexedExcerpt": true,
+      "order": 155,
+      "topics": [],
+      "summary": "The programme page describes a possible second-year entry route for holders of a pharmacy diploma.",
+      "kind": "entry route",
+      "eligibility": "D.Pharm; confirm current institutional requirements."
+    }
+  ],
+  "fieldUpdates": {
+    "auxiliary-nursing-and-midwifery": {
+      "summary": "A nursing diploma focused on basic patient care, community health and midwifery.",
+      "sourceUrl": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years",
+      "eligibility": "The course guide lists 10+2 entry; confirm accepted subjects."
+    },
+    "gnm-general-nursing-and-midwifery": {
+      "summary": "Diploma programme in nursing and midwifery, with an internship described in the institute’s course guide.",
+      "sourceUrl": "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "sourceNote": "The Indian Nursing Council lists three years from 2015–16. DITR’s older course page also mentions the earlier 3½-year duration; ask the teaching school for its current intake notice."
+    },
+    "b-sc-nursing": {
+      "summary": "An undergraduate nursing degree covering patient care, rehabilitation and disease prevention.",
+      "sourceUrl": "https://ditrindia.com/b-sc-nursing/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "4 years",
+      "sourceNote": "The Indian Nursing Council specifies Class 12 physics, chemistry, biology and English for Basic B.Sc. Nursing. Do not rely on the Arts-stream wording in the older DITR listing."
+    },
+    "m-sc-nursing": {
+      "summary": "Postgraduate nursing study covering advanced clinical practice, education, research and nursing management.",
+      "sourceUrl": "https://ditrindia.com/m-sc-nursing/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Advanced Nursing & Allied subjects",
+            "Nursing Education",
+            "Research & Statistics",
+            "Clinical Nursing I"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Nursing Management",
+            "Clinical Nursing II",
+            "Practical (Clinical Nursing, Thesis viva, Nursing Education & Management)"
+          ]
+        }
+      ]
+    },
+    "post-basic-b-sc-nursing": {
+      "summary": "Post-basic nursing study for GNM-qualified applicants; the source also repeats generic GNM wording, so confirm programme-specific admissions details.",
+      "sourceUrl": "https://ditrindia.com/post-basic-b-sc-nursing/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years",
+      "eligibility": "GNM qualification is named on the programme page."
+    },
+    "diploma-in-medical-lab-technology": {
+      "summary": "DMLT is a diploma in clinical laboratory science. An older DITR listing shows two entry routes; check the new Class 12 science requirements before choosing one.",
+      "sourceUrl": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "DMLT(After 10th) (older DITR listing)",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "Class 10"
+        },
+        {
+          "label": "DMLT(After 10+2) (older DITR listing)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        }
+      ],
+      "duration": "Two years under the new national DMLT curriculum; the older DITR routes below are historical.",
+      "eligibility": "National 2026 curriculum: Class 12 with physics, chemistry and biology.",
+      "sourceNote": "The new DMLT curriculum was advised for 2026–27 and is mandatory from 2027–28. A historic Class 10 or Class 12 PCM route is not proof of eligibility for a current intake."
+    },
+    "diploma-in-operation-theatre-technology": {
+      "summary": "The institute’s course directory names this diploma. No course-specific syllabus, entry requirements or duration were present in the retrieved page.",
+      "sourceUrl": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+      "sourceType": "Directory or sitemap title only",
+      "knownMissing": [
+        "Course-specific overview",
+        "Duration",
+        "Entry requirements",
+        "Syllabus"
+      ],
+      "topics": []
+    },
+    "decg-diploma-in-ecg-technology": {
+      "summary": "Diploma-level study of ECG technology, physiology and supervised hospital training.",
+      "sourceUrl": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "DECG(10)",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "Class 10"
+        },
+        {
+          "label": "DECG(10+2)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "dot-diploma-in-ophthalmic-technology": {
+      "summary": "The programme guide introduces refraction, eye-care technology and binocular vision. Its sample course-code table contains placeholders and is not presented as a syllabus.",
+      "sourceUrl": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "sourceNote": "Placeholder syllabus rows were excluded. This page is evidence for the entry routes, not a verified unit-by-unit syllabus.",
+      "entryOptions": [
+        {
+          "label": "DOT(10)",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "Class 10"
+        },
+        {
+          "label": "DOT(10+2)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "diploma-in-radiography-technology": {
+      "summary": "An introduction to radiographic imaging, anatomy and radiation physics. The course table lists different durations for Class 10 and Class 12 entry.",
+      "sourceUrl": "https://ditrindia.com/diploma-in-radiography-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "DRT(10)",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "Class 10"
+        },
+        {
+          "label": "DRT(10+2)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "bmlt-bachelor-in-medical-lab-technology": {
+      "summary": "A degree route in clinical laboratory science. The older DITR BMLT listing and the 2026–27 national B.MLS requirements are set out separately below.",
+      "sourceUrl": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "BMLT (older DITR listing)",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        },
+        {
+          "label": "BMLT(LE) (older DITR listing)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "DMLT"
+        }
+      ],
+      "duration": "Four years in the national B.MLS framework; the older DITR BMLT durations below are not current offers.",
+      "eligibility": "National B.MLS: Class 12 with physics, chemistry and biology; a D.MLT with at least 50% for entry to semester 3.",
+      "sourceNote": "The archived BMLT listing is not proof the awarding university offers the same qualification or accepts a particular diploma. Check the current award title, entry semester and remaining duration in writing."
+    },
+    "boot-bachelor-of-optometry-and-ophthalmic-technology": {
+      "summary": "An undergraduate programme in optometry and ophthalmic technology. The course guide describes vision assessment and correction.",
+      "sourceUrl": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "BOOT",
+          "duration": "4 Years minimum; 6 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        },
+        {
+          "label": "BOOT(LE)",
+          "duration": "3 Years minimum; 4 Years maximum",
+          "eligibility": "DOOT"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "brt-bachelor-of-radiation-technology": {
+      "summary": "Undergraduate study of imaging, anatomy, radiation physics and radiation protection.",
+      "sourceUrl": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "BRT",
+          "duration": "3 Years minimum; 6 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        },
+        {
+          "label": "BRT(LE)",
+          "duration": "2 Years minimum; 4 Years maximum",
+          "eligibility": "DRT"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "bot-bachelor-of-occupational-therapy": {
+      "summary": "The programme connects daily activity, rehabilitation and occupational therapy practice.",
+      "sourceUrl": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "entryOptions": [
+        {
+          "label": "BOT",
+          "duration": "4 Years minimum; 6 Years maximum",
+          "eligibility": "10+2 with PCB/PCM"
+        },
+        {
+          "label": "BOT(LE)",
+          "duration": "3 Years minimum; 4 Years maximum",
+          "eligibility": "DOT"
+        }
+      ],
+      "duration": "Varies by entry route; see the route options."
+    },
+    "b-sc-biotechnology": {
+      "summary": "Undergraduate study of how biological science is used in biotechnology, with core science and specialist subjects.",
+      "sourceUrl": "https://ditrindia.com/b-sc-biotechnology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "3 years minimum; 6 years maximum",
+      "eligibility": "10+2 with PCB"
+    },
+    "b-sc-microbiology": {
+      "summary": "An undergraduate science programme focused on microorganisms and their study.",
+      "sourceUrl": "https://ditrindia.com/b-sc-microbiology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "3 years minimum; 6 years maximum",
+      "eligibility": "10+2 with PCB"
+    },
+    "b-sc-biochemistry": {
+      "summary": "Undergraduate study of the chemistry of living systems, including subjects from chemistry and the life sciences.",
+      "sourceUrl": "https://ditrindia.com/b-sc-biochemistry/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "3 years minimum; 6 years maximum",
+      "eligibility": "10+2 with PCB/PCM"
+    },
+    "mmlt-master-in-medical-lab-technology": {
+      "summary": "Postgraduate medical laboratory science, with subjects in clinical biochemistry, laboratory management and blood banking.",
+      "sourceUrl": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "BMLT/BPT/BOT",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Human Anatomy & Physiology",
+            "Clinical Biochemistry",
+            "Clinical Pathology",
+            "Clinical Microbiology",
+            "Advance Instrumentation & Techniques",
+            "Physiology & Nutrition",
+            "Biostatistics & Hospital Management",
+            "Clinical Haematology"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Lab Management",
+            "Blood Banking",
+            "Microbiology",
+            "Molecular Biology",
+            "Enzymology",
+            "Diagnostic Microbiology",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "moot-master-of-optometry-and-ophthalmic-technology": {
+      "summary": "Postgraduate study of optometry and ophthalmic technology; the course page describes vision assessment and correction.",
+      "sourceUrl": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "BOOT/BPT/BOT",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Ocular Anatomy & Physiology",
+            "Nature of Light",
+            "Optics of Normal Eye",
+            "Eye Diseases-I",
+            "Spectacle & Lenses",
+            "Eye Disease-II",
+            "Ophthalmic Instrument & Investigations"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Contact Lenses-LVA and Visual Functions Assessment",
+            "Intraocular Implants & Refractive Surgery",
+            "Orthoptics & Pleoptics",
+            "Eye Disease –III",
+            "Neuro Ophthalmology",
+            "Eye & Systemic Diseases",
+            "Preventive & Community Ophthalmology",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "mot-master-of-occupational-therapy": {
+      "summary": "Postgraduate occupational therapy, combining rehabilitation studies with research and evidence-informed clinical practice.",
+      "sourceUrl": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "BOT/BPT",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Research Methodology and Biostatistics",
+            "Application of Occupational Therapy in Rehabilitation",
+            "Role of Occupational Therapy in Physical Dysfunctions",
+            "Role of Occupational Therapy in Mental Health"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Pedagogy in Occupational Therapy Education",
+            "Administration, Management & Ethical Issues",
+            "Occupational Therapy in Musculoskeletal Disorders – I",
+            "Occupational Therapy in Musculoskeletal Disorders – II",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "master-of-occupational-therapy": {
+      "summary": "A second public listing for the Master of Occupational Therapy; its source gives the same programme code and title as the MOT listing.",
+      "sourceUrl": "https://ditrindia.com/master-of-occupational-therapy/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "BOT/BPT",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Research Methodology and Biostatistics",
+            "Application of Occupational Therapy in Rehabilitation",
+            "Role of Occupational Therapy in Physical Dysfunctions",
+            "Role of Occupational Therapy in Mental Health"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Pedagogy in Occupational Therapy Education",
+            "Administration, Management & Ethical Issues",
+            "Occupational Therapy in Musculoskeletal Disorders – I",
+            "Occupational Therapy in Musculoskeletal Disorders – II",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "mrt-master-of-radiation-technology": {
+      "summary": "Postgraduate study of radiation imaging, anatomy, radiation physics and protection.",
+      "sourceUrl": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "BRT/BPT/BOT",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Human Anatomy & Physiology",
+            "Pathology & Terminology",
+            "Image Production & Evaluation",
+            "Equipment Operation and Quality Control",
+            "Radio Diagnosis & Radio Graphic Procedures",
+            "Biostatistics & Hospital Management",
+            "Patient Care & Evaluation",
+            "Radiation Hazards, Prevention and Safety"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Radiation Protection & Advanced Diagnostic Techniques",
+            "Ultrasound and Computerized Tomography",
+            "Radiography & Photography",
+            "Special Investigation & Technology",
+            "MRI and Nuclear Medicine Imaging",
+            "Recent Advancements in Modern Imaging Technology",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "m-sc-biotechnology": {
+      "summary": "A postgraduate science programme in applied biology and biotechnology.",
+      "sourceUrl": "https://ditrindia.com/m-sc-biotechnology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "Graduate in related fields",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "Cell Biology",
+            "Molecular Biology and Microbial Genetics",
+            "General Microbiology",
+            "General Biochemistry",
+            "Enzymology",
+            "Genetic Engineering",
+            "Instrumentation and Techniques",
+            "Mycology and Virology",
+            "Microbial Diversity and Ecosystems",
+            "Immunology"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Animal Cell Science and Technology",
+            "Plant Biotechnology",
+            "Bioresources and Environmental Biotechnology",
+            "Bioinformatics and Intellectual Property",
+            "Biostatistics and Computer Application",
+            "Bioprocess Engineering and Technology",
+            "Applied Biotechnology",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "m-sc-microbiology": {
+      "summary": "Postgraduate study of microbiology, with course topics organized by year in the institute’s guide.",
+      "sourceUrl": "https://ditrindia.com/m-sc-microbiology/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "Graduate in related fields",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "General Microbiology",
+            "General Biochemistry",
+            "Microbial Growth and Physiology",
+            "Molecular Biology and Microbial Genetics",
+            "Enzymology",
+            "Mycology and Virology",
+            "Microbial Diversity and Ecosystem",
+            "Genetic Engineering",
+            "Instrumentation and Techniques",
+            "Immunology"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Medical Microbiology and Public Health",
+            "Food and Dairy Microbiology",
+            "Agricultural Microbiology",
+            "Bioinformatics and Intellectual Property Right",
+            "Biostatistics and Computer Application",
+            "Environmental Microbiology",
+            "Industrial Microbiology",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "m-sc-biochemistry": {
+      "summary": "Postgraduate study of the chemical basis of living organisms and biological processes.",
+      "sourceUrl": "https://ditrindia.com/m-sc-biochemistry/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "2 years minimum; 4 years maximum",
+      "eligibility": "Graduate in related fields",
+      "topics": [
+        {
+          "period": "YEAR I",
+          "subjects": [
+            "General Biochemistry",
+            "Molecular Biology and Microbial Genetics",
+            "General Microbiology",
+            "Enzymology",
+            "Plant Biochemistry",
+            "Intermediary Metabolism",
+            "Biochemical Techniques",
+            "Food Chemistry",
+            "Biomolecules",
+            "Applied Biotechnology"
+          ]
+        },
+        {
+          "period": "YEAR II",
+          "subjects": [
+            "Immunology",
+            "Food & Nutritional Biochemistry",
+            "Biostatistics & Computer Application",
+            "Bioinformatics & Intellectual Property Right",
+            "Animal Cell Science & Technology",
+            "Immuno Biochemistry",
+            "Medical Biochemistry",
+            "Dissertation"
+          ]
+        }
+      ]
+    },
+    "d-pharma": {
+      "summary": "A pharmacy diploma covering pharmaceutical science and preparation for work under a qualified pharmacist.",
+      "sourceUrl": "https://ditrindia.com/d-pharma/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "eligibility": "Class 12 with physics, chemistry and biology or mathematics.",
+      "duration": "2 years"
+    },
+    "b-pharma": {
+      "summary": "An undergraduate pharmacy degree covering pharmaceutics, medicines, patient care and drug development.",
+      "sourceUrl": "https://ditrindia.com/b-pharma/",
+      "sourceType": "First-party DITR course page (public index or recovered archive); not current admission terms.",
+      "duration": "4 years (8 semesters)",
+      "eligibility": "The source lists Class 12 science; check the precise accepted subject combination."
+    }
+  },
+  "sourceAliases": [
+    {
+      "sourceSlug": "mba",
+      "sourceUrl": "https://ditrindia.com/mba/",
+      "canonicalSlug": "master-of-business-administration",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "pg-diploma-in-drug-regulatory-affairs",
+      "sourceUrl": "https://ditrindia.com/pg-diploma-in-drug-regulatory-affairs/",
+      "canonicalSlug": "pgddra-pg-diploma-in-drug-regulatory-affairs",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "pg-diploma-in-geriatric-medicine",
+      "sourceUrl": "https://ditrindia.com/pg-diploma-in-geriatric-medicine/",
+      "canonicalSlug": "pgdgm-pg-diploma-in-geriatric-medicine",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "pg-diploma-in-maternal-and-child-health-2",
+      "sourceUrl": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health-2/",
+      "canonicalSlug": "pg-diploma-in-maternal-and-child-health",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "b-sc-biochemistry-2",
+      "sourceUrl": "https://ditrindia.com/b-sc-biochemistry-2/",
+      "canonicalSlug": "b-sc-biochemistry",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "b-sc-biotechnology-2",
+      "sourceUrl": "https://ditrindia.com/b-sc-biotechnology-2/",
+      "canonicalSlug": "b-sc-biotechnology",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "b-sc-microbiology-2",
+      "sourceUrl": "https://ditrindia.com/b-sc-microbiology-2/",
+      "canonicalSlug": "b-sc-microbiology",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "m-sc-biochemistry-2",
+      "sourceUrl": "https://ditrindia.com/m-sc-biochemistry-2/",
+      "canonicalSlug": "m-sc-biochemistry",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "m-sc-biochemistry-3",
+      "sourceUrl": "https://ditrindia.com/m-sc-biochemistry-3/",
+      "canonicalSlug": "m-sc-biochemistry",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "m-sc-biotechnology-2",
+      "sourceUrl": "https://ditrindia.com/m-sc-biotechnology-2/",
+      "canonicalSlug": "m-sc-biotechnology",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "m-sc-microbiology-2",
+      "sourceUrl": "https://ditrindia.com/m-sc-microbiology-2/",
+      "canonicalSlug": "m-sc-microbiology",
+      "status": "Source URL for same named qualification; not counted as a separate programme."
+    },
+    {
+      "sourceSlug": "master-of-occupational-therapy",
+      "canonicalSlug": "mot-master-of-occupational-therapy",
+      "sourceUrl": "https://ditrindia.com/master-of-occupational-therapy/",
+      "status": "Both first-party pages identify programme code MOT. Two primary menu routes are preserved, not two distinct qualifications."
+    }
+  ],
+  "crossLinks": [
+    {
+      "from": "business-management",
+      "to": "hotel-management-bba-hm",
+      "label": "BBA · Hotel Management",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    },
+    {
+      "from": "pharmacist",
+      "to": "d-pharma",
+      "label": "D.Pharm",
+      "sourceUrl": "https://ditrindia.com/pharmacist/"
+    },
+    {
+      "from": "pharmacist",
+      "to": "b-pharma",
+      "label": "B.Pharm",
+      "sourceUrl": "https://ditrindia.com/pharmacist/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "bca-bachelor-in-computer-applications",
+      "label": "BCA",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "bsc-cs",
+      "label": "B.Sc. Computer Science",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "bachelor-of-library-and-information-science-blis",
+      "label": "BLISc",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "pgdca",
+      "label": "PGDCA",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "pdjmc",
+      "label": "PGJMC (journalism and mass communication)",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "mca",
+      "label": "MCA",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "information-techonology",
+      "to": "mlisc",
+      "label": "MLISc",
+      "sourceUrl": "https://ditrindia.com/information-techonology/"
+    },
+    {
+      "from": "business-management",
+      "to": "master-of-business-administration-human-resource-management",
+      "label": "MBA · Human Resource Management",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    },
+    {
+      "from": "business-management",
+      "to": "master-of-business-administration-marketing-management",
+      "label": "MBA · Marketing Management",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    },
+    {
+      "from": "business-management",
+      "to": "master-of-business-administration-information-technology-management",
+      "label": "MBA · Information Technology Management",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    },
+    {
+      "from": "business-management",
+      "to": "master-of-business-administration-finance-management",
+      "label": "MBA · Finance Management",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    },
+    {
+      "from": "business-management",
+      "to": "master-of-business-administration-international-business",
+      "label": "MBA · International Business",
+      "sourceUrl": "https://ditrindia.com/business-management/"
+    }
+  ],
+  "gaps": [
+    "Some source pages are directories without detailed course content (notably Operation Theatre Technology and DIET).",
+    "Programme availability, fees, recognition, seats and exact admission requirements require confirmation.",
+    "Historical source routes ending in -2/-3 can point to another version of a listed course; a URL alone is not evidence of a separate award.",
+    "GNM duration is inconsistent within the official page (3 versus 3½ years); no single duration is asserted.",
+    "Some ophthalmic subjects in the source are placeholders; no such rows were used.",
+    "The Engineering table prints “Electrical Computer Science” without punctuation for B.Tech; this is retained as one ambiguous source option, not counted as two confirmed branches."
+  ],
+  "sourceGaps": [
+    "No independent confirmation that programmes or admission terms are current.",
+    "Public page index contains template, account, payment and non-programme routes; not counted as qualifications.",
+    "Numbered duplicates of the same qualification are retained as source aliases; example topics and lateral routes are not promises of current intake."
+  ],
+  "counts": {
+    "primaryMenuRoutes": 69,
+    "additionalStandaloneProgrammes": 7,
+    "individuallyAddressableOptions": 79,
+    "newEntries": 86,
+    "totalMenuAndNewEntries": 155,
+    "sourceUrlAliases": 12,
+    "academicFieldUpdates": 27
+  },
+  "admissionsNote": "Course details are attributed to individual first-party pages; those pages can contain inconsistent durations, eligibility or generic course descriptions. No current fees, accreditation or seats have been asserted.",
+  "coverage": {
+    "robotsStatus": 200,
+    "robotsRule": "User-agent: *; Disallow: [empty]; sitemap_index.xml advertised",
+    "checkedAt": "2026-12-21",
+    "archiveSitemapRoutes": 258,
+    "primaryMenuUrlCount": 69,
+    "academicURLsCheckedDirectly": 88,
+    "directPublicPagesWithAcademicBody": 25,
+    "directPublicPagesWithTitleOnly": 3,
+    "directAttemptsWithoutResponse": 60,
+    "directAccessNote": "Direct ordinary HTTP with no credentialed requests. Some requests did not yield a response within the audit; this is not evidence that the pages are missing. Indexed first-party copies and previously archived public pages were also used.",
+    "routeChecks": [
+      {
+        "slug": "auxiliary-nursing-and-midwifery",
+        "sourceUrl": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "gnm-general-nursing-and-midwifery",
+        "sourceUrl": "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-sc-nursing",
+        "sourceUrl": "https://ditrindia.com/b-sc-nursing/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "m-sc-nursing",
+        "sourceUrl": "https://ditrindia.com/m-sc-nursing/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "post-basic-b-sc-nursing",
+        "sourceUrl": "https://ditrindia.com/post-basic-b-sc-nursing/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "diploma-in-medical-lab-technology",
+        "sourceUrl": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "diploma-in-operation-theatre-technology",
+        "sourceUrl": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+        "archivedPageBody": false,
+        "liveFetch": "title_only",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "decg-diploma-in-ecg-technology",
+        "sourceUrl": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "dot-diploma-in-ophthalmic-technology",
+        "sourceUrl": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "diploma-in-radiography-technology",
+        "sourceUrl": "https://ditrindia.com/diploma-in-radiography-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bmlt-bachelor-in-medical-lab-technology",
+        "sourceUrl": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "boot-bachelor-of-optometry-and-ophthalmic-technology",
+        "sourceUrl": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "brt-bachelor-of-radiation-technology",
+        "sourceUrl": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bot-bachelor-of-occupational-therapy",
+        "sourceUrl": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-sc-biotechnology",
+        "sourceUrl": "https://ditrindia.com/b-sc-biotechnology/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-sc-microbiology",
+        "sourceUrl": "https://ditrindia.com/b-sc-microbiology/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-sc-biochemistry",
+        "sourceUrl": "https://ditrindia.com/b-sc-biochemistry/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "mmlt-master-in-medical-lab-technology",
+        "sourceUrl": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "moot-master-of-optometry-and-ophthalmic-technology",
+        "sourceUrl": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "mot-master-of-occupational-therapy",
+        "sourceUrl": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-occupational-therapy",
+        "sourceUrl": "https://ditrindia.com/master-of-occupational-therapy/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "mrt-master-of-radiation-technology",
+        "sourceUrl": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "m-sc-biotechnology",
+        "sourceUrl": "https://ditrindia.com/m-sc-biotechnology/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "m-sc-microbiology",
+        "sourceUrl": "https://ditrindia.com/m-sc-microbiology/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "m-sc-biochemistry",
+        "sourceUrl": "https://ditrindia.com/m-sc-biochemistry/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "d-pharma",
+        "sourceUrl": "https://ditrindia.com/d-pharma/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-pharma",
+        "sourceUrl": "https://ditrindia.com/b-pharma/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-arts-ba",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-arts-ba/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-arts-in-journalism-and-mass-communication",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-library-and-information-science-blis",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-business-administration-bba",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-commerce-b-com",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bachelor-of-commerce-honors",
+        "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-honors/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-business-administration",
+        "sourceUrl": "https://ditrindia.com/master-of-business-administration/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-arts-ma",
+        "sourceUrl": "https://ditrindia.com/master-of-arts-ma/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-library-and-information-science-mlis",
+        "sourceUrl": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-arts-in-home-science",
+        "sourceUrl": "https://ditrindia.com/master-of-arts-in-home-science/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "ma-in-journalism-and-mass-communication",
+        "sourceUrl": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-commerce-m-com",
+        "sourceUrl": "https://ditrindia.com/master-of-commerce-m-com/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "slug": "master-of-arts-in-public-administration",
+        "sourceUrl": "https://ditrindia.com/master-of-arts-in-public-administration/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-arts-in-buddhist-studies",
+        "sourceUrl": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "master-of-arts-in-education",
+        "sourceUrl": "https://ditrindia.com/master-of-arts-in-education/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "llb",
+        "sourceUrl": "https://ditrindia.com/llb/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "ba-llb",
+        "sourceUrl": "https://ditrindia.com/ba-llb/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-ed-or-bachelor-of-education",
+        "sourceUrl": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "junior-basic-training-or-jbt",
+        "sourceUrl": "https://ditrindia.com/junior-basic-training-or-jbt/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "basic-training-certificate-btc",
+        "sourceUrl": "https://ditrindia.com/basic-training-certificate-btc/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "diet",
+        "sourceUrl": "https://ditrindia.com/diet/",
+        "archivedPageBody": false,
+        "liveFetch": "title_only",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "d-el-ed",
+        "sourceUrl": "https://ditrindia.com/d-el-ed/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "ba",
+        "sourceUrl": "https://ditrindia.com/ba/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "b-com",
+        "sourceUrl": "https://ditrindia.com/b-com/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "ma",
+        "sourceUrl": "https://ditrindia.com/ma/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "m-com",
+        "sourceUrl": "https://ditrindia.com/m-com/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "business-management",
+        "sourceUrl": "https://ditrindia.com/business-management/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "hotel-management",
+        "sourceUrl": "https://ditrindia.com/hotel-management/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "airline-hosipitality",
+        "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": false
+      },
+      {
+        "slug": "fire-safety-management",
+        "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "engineering",
+        "sourceUrl": "https://ditrindia.com/engineering/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "information-techonology",
+        "sourceUrl": "https://ditrindia.com/information-techonology/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "pgdca",
+        "sourceUrl": "https://ditrindia.com/pgdca/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bca-bachelor-in-computer-applications",
+        "sourceUrl": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+        "archivedPageBody": true,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "bsc-cs",
+        "sourceUrl": "https://ditrindia.com/bsc-cs/",
+        "archivedPageBody": true,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "mca",
+        "sourceUrl": "https://ditrindia.com/mca/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "msc-cs",
+        "sourceUrl": "https://ditrindia.com/msc-cs/",
+        "archivedPageBody": false,
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "pdjmc",
+        "sourceUrl": "https://ditrindia.com/pdjmc/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "pgdca-course",
+        "sourceUrl": "https://ditrindia.com/pgdca-course/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "mlisc",
+        "sourceUrl": "https://ditrindia.com/mlisc/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "slug": "fashion-technology",
+        "sourceUrl": "https://ditrindia.com/fashion-technology/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "slug": "interior-designing",
+        "sourceUrl": "https://ditrindia.com/interior-designing/",
+        "archivedPageBody": false,
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      }
+    ],
+    "supplementalChecks": [
+      {
+        "sourceUrl": "https://ditrindia.com/m-sc-microbiology-2/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/m-sc-biotechnology-2/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/m-sc-biochemistry-2/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/m-sc-biochemistry-3/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/b-sc-microbiology-2/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/b-sc-biotechnology-2/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/b-sc-biochemistry-2/",
+        "liveFetch": "body",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health-2/",
+        "liveFetch": "title_only",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pgdgm-pg-diploma-in-geriatric-medicine/",
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pharmacist/",
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pg-diploma-in-geriatric-medicine/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pg-diploma-in-drug-regulatory-affairs/",
+        "liveFetch": "error",
+        "officialIndexedResult": false
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/mba/",
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pgdhhm/",
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pgdppm/",
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/pgdipr/",
+        "liveFetch": "body",
+        "officialIndexedResult": true
+      },
+      {
+        "sourceUrl": "https://ditrindia.com/chcwm/",
+        "liveFetch": "error",
+        "officialIndexedResult": true
+      }
+    ],
+    "liveSitemapComparison": {
+      "sourceUrl": "https://ditrindia.com/page-sitemap.xml",
+      "status": 200,
+      "asOf": "2026-12-21",
+      "liveFirstPartyPageRoutes": 176,
+      "archivedFirstPartyPageRoutes": 176,
+      "addedPageRoutes": 0,
+      "removedPageRoutes": 0,
+      "scope": "Page routes only; excludes media URLs, posts, tags, author and template sitemaps. Each of the 69 primary first-party course destinations appears in this sitemap."
+    }
+  }
+}

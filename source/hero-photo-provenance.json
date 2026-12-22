@@ -1,0 +1,27 @@
+{
+  "asset": "hero-pathology-photo.webp",
+  "title": "Pathologist with Microscope",
+  "author": "Bill Branson / National Cancer Institute",
+  "license": "Public domain (U.S. NIH work); source states free reuse",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Pathologist_with_microscope.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pathologist_with_microscope.jpg",
+  "download": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pathologist_with_microscope.jpg",
+  "photographed": "1989-05",
+  "source_resolution": [
+    1800,
+    2700
+  ],
+  "source_sha256": "e3fe903b5f0088dca7708797b001bc92a9e6891a9bac974448c0b5d622b19f39",
+  "resolution": [
+    1680,
+    945
+  ],
+  "bytes": 98598,
+  "asset_sha256": "e8398612d5ff604d4a70bdb18460150cac3e0a4c010b49d4ac760e4efd4c7f86",
+  "transformation": "Cropped from original portrait to landscape (16:9), reduced and encoded as WebP",
+  "alt": "Silhouette of a pathologist examining a histology slide under a microscope.",
+  "context": "Illustrative documentary photograph, not DITR students or facilities. Public-domain release and photographer metadata on Wikimedia.",
+  "object_position": "68% 43%",
+  "official_record": "https://visualsonline.cancer.gov/details.cfm?imageid=2486",
+  "site_credit": "Representative lab photograph: Bill Branson / National Cancer Institute (public domain, cropped). Not a DITR facility."
+}

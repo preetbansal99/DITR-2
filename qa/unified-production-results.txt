@@ -1,0 +1,18 @@
+{"marketingHtmlMetadataUnchanged": 216, "pagesWithLearningLink": 203, "courseDetailEntries": 155, "learningHeadAssetsAndStyleUrlsChecked": 18, "productionSitemapUrls": 37, "learningNoindex": true}
+{"identicalSharedBrandAssets": 13, "officialLogoAndThreeFontsMatched": true}
+{
+  "programmes": [
+    "gnm",
+    "bsc",
+    "mlt",
+    "dpharm"
+  ],
+  "rows": 852,
+  "allUnitAndOverviewRoutes": 830,
+  "distinctNumberedUnitRoutes": 736,
+  "bookEntries": 51,
+  "videoPlacements": 2624,
+  "distinctVideoIDs": 1767,
+  "comparedLegacyRoutes": 1951,
+  "pdfsCompared": 12
+}

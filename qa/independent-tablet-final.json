@@ -1,0 +1,38 @@
+{
+  "810": {
+    "x": 18,
+    "tileWidth": 774,
+    "tileHeight": 305,
+    "position": "relative",
+    "headingSize": "68px",
+    "headingMotion": "none",
+    "pageOverflow": 0
+  },
+  "1024": {
+    "x": 18,
+    "tileWidth": 988,
+    "tileHeight": 385,
+    "position": "relative",
+    "headingSize": "68px",
+    "headingMotion": "none",
+    "pageOverflow": 0
+  },
+  "1199": {
+    "x": 18,
+    "tileWidth": 1163,
+    "tileHeight": 385,
+    "position": "relative",
+    "headingSize": "68px",
+    "headingMotion": "none",
+    "pageOverflow": 0
+  },
+  "1200": {
+    "x": 810,
+    "tileWidth": 350,
+    "tileHeight": 175,
+    "position": "absolute",
+    "headingSize": "88px",
+    "headingMotion": "none",
+    "pageOverflow": 0
+  }
+}

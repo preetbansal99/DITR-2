@@ -1,0 +1,678 @@
+{
+  "asOf": "2026-12-21",
+  "scope": "15 original Distance Courses and 27 original Other Courses menu entries; these are catalogue paths, not 42 distinct awards. No new programmes invented.",
+  "interpretation": "Fields reflect DITR public course information or archived public material, not an intake, approval or an offer. Conflicting statements are recorded as gaps rather than unconditional course requirements. Repeated awards and grouped programme rows are not added to totals.",
+  "fieldUpdates": {
+    "bachelor-of-arts-ba": {
+      "title": "Bachelor of Arts (BA)",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-arts-ba/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Choose from six listed elective subjects spanning languages, social sciences and mathematics.",
+      "duration": "3 years; maximum completion period listed as 6 years",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Hindi",
+        "English",
+        "Political science",
+        "Economics",
+        "Sociology",
+        "Mathematics"
+      ]
+    },
+    "bachelor-of-arts-in-journalism-and-mass-communication": {
+      "title": "Bachelor of Arts in Journalism and Mass Communication",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+      "provenance": "Archived official DITR course body; existing reviewed paraphrase in ditr-content-enriched.json",
+      "recordKind": "qualification",
+      "summary": "The archived overview connects reporting and media writing to public relations and communication within organisations.",
+      "focusAreas": [
+        "Reporting",
+        "Media writing",
+        "Mass communication",
+        "Public relations"
+      ],
+      "gaps": [
+        "Duration and entry requirements not recovered from the programme page."
+      ]
+    },
+    "bachelor-of-library-and-information-science-blis": {
+      "title": "Bachelor of Library and Information Science (BLIS)",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Focuses on organising library collections, indexing information and preserving records. The source also discusses electronic resources and library databases.",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Indexing",
+        "Information organisation",
+        "Collection preservation",
+        "Library databases"
+      ],
+      "gaps": [
+        "The introduction describes four years, but the duration section states one to two; no definitive duration shown."
+      ]
+    },
+    "bachelor-of-business-administration-bba": {
+      "title": "Bachelor of Business Administration (BBA)",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Introduces business decisions through examples in budgeting, strategy, marketing and organisational behaviour.",
+      "duration": "3 years; maximum completion period listed as 6 years",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Strategic planning",
+        "Managerial economics",
+        "Budgeting and costing",
+        "Business law",
+        "Marketing"
+      ]
+    },
+    "bachelor-of-commerce-b-com": {
+      "title": "Bachelor of Commerce (B.Com)",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Introduces how organisations keep accounts, audit transactions and apply economic and tax principles to business.",
+      "duration": "3 years; maximum completion period listed as 6 years",
+      "eligibility": "Class 12 with Commerce",
+      "focusAreas": [
+        "Accounting",
+        "Auditing",
+        "Taxation",
+        "Economics",
+        "Business administration"
+      ]
+    },
+    "bachelor-of-commerce-honors": {
+      "title": "Bachelor of Commerce (Honors)",
+      "sourceUrl": "https://ditrindia.com/bachelor-of-commerce-honors/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The honours overview links commerce theory to business calculations and quantitative analysis.",
+      "duration": "3 years; maximum completion period listed as 6 years",
+      "eligibility": "Class 12 with Commerce",
+      "focusAreas": [
+        "Accounting",
+        "Economics",
+        "Statistics",
+        "Indirect taxation",
+        "Business arithmetic"
+      ]
+    },
+    "master-of-business-administration": {
+      "title": "Master of Business Administration",
+      "sourceUrl": "https://ditrindia.com/master-of-business-administration/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification with named specialisations",
+      "summary": "The distance MBA page lists ten named specialisations, from human resources and marketing to project management and international business.",
+      "focusAreas": [
+        "Decision-making",
+        "Business strategy",
+        "Leadership",
+        "International business"
+      ],
+      "gaps": [
+        "The duration and eligibility paragraphs unexpectedly refer to an MBA in Education, not the listed set of pathways; these requirements have not been generalised."
+      ]
+    },
+    "master-of-arts-ma": {
+      "title": "Master of Arts (MA)",
+      "sourceUrl": "https://ditrindia.com/master-of-arts-ma/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The MA page lists seven electives across languages, humanities, social sciences and mathematics.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "focusAreas": [
+        "Hindi",
+        "English",
+        "History",
+        "Sociology",
+        "Economics",
+        "Mathematics",
+        "Political science"
+      ],
+      "gaps": [
+        "The general MA eligibility paragraph names MA in Education instead; check the requirement for the intended subject."
+      ]
+    },
+    "master-of-library-and-information-science-mlis": {
+      "title": "Master of Library and Information Science (MLIS)",
+      "sourceUrl": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Looks at how to organise library information and design systems for accessing and preserving collections.",
+      "duration": "1 year; maximum completion period listed as 2 years",
+      "focusAreas": [
+        "Knowledge organisation",
+        "Library administration",
+        "Preservation",
+        "Information analysis"
+      ],
+      "gaps": [
+        "The distance page lists general graduation, while the grouped IT page specifies a library-science degree. Confirm the exact pathway before applying."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/information-techonology/"
+      ]
+    },
+    "master-of-arts-in-home-science": {
+      "title": "Master of Arts in Home Science",
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-home-science/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Explores food preparation and preservation alongside plant handling, product quality and sustainable living.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Food preservation",
+        "Quality management",
+        "Plant storage",
+        "Sustainable living"
+      ]
+    },
+    "ma-in-journalism-and-mass-communication": {
+      "title": "MA in Journalism and Mass Communication",
+      "sourceUrl": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Connects reporting and editing to the different ways a story is presented in print, broadcast and digital media.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Reporting and writing",
+        "Editing",
+        "Photography",
+        "Print, broadcast and digital media"
+      ],
+      "gaps": [
+        "The guide mentions a percentage in the introduction but not the formal eligibility section. No universal percentage or entrance-test rule is asserted."
+      ]
+    },
+    "master-of-commerce-m-com": {
+      "title": "Master of Commerce (M.Com)",
+      "sourceUrl": "https://ditrindia.com/master-of-commerce-m-com/",
+      "provenance": "Official DITR course menu and archived public course index; no readable exact-route academic body",
+      "recordKind": "qualification",
+      "summary": "Listed under postgraduate distance courses. The separate traditional M.Com guide discusses advanced commerce; its conditions are not treated as the distance programme’s terms.",
+      "gaps": [
+        "Only the distance catalogue title and hierarchy were recovered; do not infer a duration, syllabus, or entry requirements from the traditional M.Com page."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/courses/",
+        "https://ditrindia.com/m-com/"
+      ]
+    },
+    "master-of-arts-in-public-administration": {
+      "title": "Master of Arts in Public Administration",
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-public-administration/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Examines public institutions and the use of research, communication and problem-solving in administration.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Government institutions",
+        "Public administration",
+        "Research and communication"
+      ]
+    },
+    "master-of-arts-in-buddhist-studies": {
+      "title": "Master of Arts in Buddhist Studies",
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Studies the origins and texts of Buddhism, contemporary practice and ways of researching the tradition.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Buddhist texts and history",
+        "Ethics",
+        "Literary analysis",
+        "Ethnographic research"
+      ],
+      "gaps": [
+        "One sentence calls this an undergraduate course, contradicting the title and graduation prerequisite; degree level is not inferred from that sentence."
+      ]
+    },
+    "master-of-arts-in-education": {
+      "title": "Master of Arts in Education",
+      "sourceUrl": "https://ditrindia.com/master-of-arts-in-education/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Connects education theory with classroom methods, educational technology and research.",
+      "duration": "2 years; maximum completion period listed as 4 years",
+      "eligibility": "Graduation from a recognised university",
+      "focusAreas": [
+        "Pedagogy",
+        "Teaching strategies",
+        "Educational technology",
+        "Education research"
+      ]
+    },
+    "llb": {
+      "title": "LLB",
+      "sourceUrl": "https://ditrindia.com/llb/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Combines legal subjects with applied work through seminars, moot courts and internships.",
+      "duration": "3 years",
+      "eligibility": "Prior graduation from a recognised college",
+      "focusAreas": [
+        "Criminal law",
+        "Family law",
+        "International law",
+        "Corporate law",
+        "Moot court and internships"
+      ],
+      "gaps": [
+        "The source describes different admissions procedures across universities; no institution-specific entrance requirement is verified."
+      ]
+    },
+    "ba-llb": {
+      "title": "BA LLB",
+      "sourceUrl": "https://ditrindia.com/ba-llb/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "An integrated route combining humanities and legal studies rather than an LLB taken after graduation.",
+      "duration": "5 years",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Political science and sociology",
+        "Constitutional law",
+        "Criminal law",
+        "Contract law"
+      ]
+    },
+    "b-ed-or-bachelor-of-education": {
+      "title": "B.Ed or Bachelor of Education",
+      "sourceUrl": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Separates the study of education from teaching methods and supervised practical work, including workshops.",
+      "focusAreas": [
+        "Childhood and development",
+        "Subject pedagogy",
+        "Educational perspectives",
+        "Practical workshops"
+      ]
+    },
+    "junior-basic-training-or-jbt": {
+      "title": "Junior Basic Training or JBT",
+      "sourceUrl": "https://ditrindia.com/junior-basic-training-or-jbt/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Elementary teacher preparation combines child development and educational technology with methods for teaching languages, mathematics and environmental studies.",
+      "duration": "2 years",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Child development",
+        "Educational technology",
+        "Primary mathematics",
+        "Language teaching",
+        "Environmental studies"
+      ],
+      "gaps": [
+        "The source mentions a marks threshold; no current admissions notice was checked."
+      ]
+    },
+    "basic-training-certificate-btc": {
+      "title": "Basic Training Certificate (BTC)",
+      "sourceUrl": "https://ditrindia.com/basic-training-certificate-btc/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "A teacher-training certificate focused on teaching at primary level. The page describes a full-time, semester-based structure.",
+      "duration": "2 years",
+      "focusAreas": [
+        "Primary teaching",
+        "Elementary education"
+      ],
+      "gaps": [
+        "The page gives inconsistent qualification-level wording. Confirm eligibility for the relevant intake."
+      ]
+    },
+    "diet": {
+      "title": "DIET",
+      "sourceUrl": "https://ditrindia.com/diet/",
+      "provenance": "Official menu; context from DITR’s linked subject guide rather than a programme body",
+      "recordKind": "catalogue heading",
+      "summary": "DITR’s related teacher-training guide discusses preparation for primary and elementary classrooms. The DIET menu page itself did not provide a course outline.",
+      "focusAreas": [
+        "Primary and elementary teacher preparation"
+      ],
+      "gaps": [
+        "DIET is a catalogue heading here; no specific qualification, duration or entry threshold is confirmed."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/admission-open-for-diet-courses-in-delhi-start-your-teaching-career/"
+      ]
+    },
+    "d-el-ed": {
+      "title": "D.El.Ed.",
+      "sourceUrl": "https://ditrindia.com/d-el-ed/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The two-year outline distinguishes what children learn from how it is taught. Topics include child development, cognition, primary mathematics and school health.",
+      "duration": "2 years",
+      "focusAreas": [
+        "Child development",
+        "Classroom pedagogy",
+        "Cognition",
+        "Primary mathematics",
+        "School health"
+      ]
+    },
+    "ba": {
+      "title": "BA",
+      "sourceUrl": "https://ditrindia.com/ba/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The traditional BA guide describes a liberal-arts degree structured around a selected major and supporting subjects.",
+      "duration": "3 years (6 semesters)",
+      "eligibility": "Class 12 or equivalent, any stream",
+      "focusAreas": [
+        "Literature and languages",
+        "Humanities",
+        "Social sciences"
+      ]
+    },
+    "b-com": {
+      "title": "B.Com",
+      "sourceUrl": "https://ditrindia.com/b-com/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The traditional commerce guide describes an undergraduate degree in commercial decision-making and management.",
+      "duration": "3 years (typically 6 semesters)",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Commercial decision-making",
+        "Management",
+        "Business analysis"
+      ]
+    },
+    "ma": {
+      "title": "MA",
+      "sourceUrl": "https://ditrindia.com/ma/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Describes an MA built around a chosen humanities or social-science discipline, with research methods and subject-specific electives.",
+      "duration": "2 years (4 semesters)",
+      "eligibility": "Graduation in a relevant or allied subject",
+      "focusAreas": [
+        "Literature and languages",
+        "Social sciences",
+        "Research methods",
+        "Electives"
+      ]
+    },
+    "m-com": {
+      "title": "M.Com",
+      "sourceUrl": "https://ditrindia.com/m-com/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "Advanced commerce topics connect corporate accounts and taxation with managerial decision-making.",
+      "duration": "2 years (4 semesters)",
+      "eligibility": "Bachelor’s degree; commerce or a related background is indicated",
+      "focusAreas": [
+        "Advanced accounting",
+        "Managerial economics",
+        "Financial management",
+        "Taxation",
+        "Business law"
+      ]
+    },
+    "business-management": {
+      "title": "Business Management",
+      "sourceUrl": "https://ditrindia.com/business-management/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "Browse management programmes at diploma, bachelor’s and master’s levels, including sales, export marketing and tourism.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 7,
+      "sharedEntryLinks": 6
+    },
+    "hotel-management": {
+      "title": "Hotel Management",
+      "sourceUrl": "https://ditrindia.com/hotel-management/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The table lists hotel-management diplomas and degrees, as well as specific lateral-entry routes. Check the row for the selected qualification.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 8,
+      "sharedEntryLinks": 0
+    },
+    "airline-hosipitality": {
+      "title": "Airline & Hospitality",
+      "sourceUrl": "https://ditrindia.com/airline-hosipitality/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The airline and hospitality table separates its diploma, bachelor’s and postgraduate-diploma routes.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 3,
+      "sharedEntryLinks": 0
+    },
+    "fire-safety-management": {
+      "title": "Fire & Safety Management",
+      "sourceUrl": "https://ditrindia.com/fire-safety-management/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The group covers fire safety, industrial safety and occupational health; introductory, postgraduate and management routes have different entry points.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 6,
+      "sharedEntryLinks": 0
+    },
+    "engineering": {
+      "title": "Polytechnic & B.Tech",
+      "sourceUrl": "https://ditrindia.com/engineering/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The engineering table separates polytechnic diplomas from B.Tech programmes and identifies lateral entry separately.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 14,
+      "sharedEntryLinks": 0
+    },
+    "information-techonology": {
+      "title": "Information Technology",
+      "sourceUrl": "https://ditrindia.com/information-techonology/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "This table links computing, library science and media qualifications already described elsewhere. Some individual guides give different durations from the table.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 2,
+      "sharedEntryLinks": 7
+    },
+    "pgdca": {
+      "title": "PGDCA",
+      "sourceUrl": "https://ditrindia.com/pgdca/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The course structure covers networks, operating systems, programming and databases, with practical work in four areas.",
+      "duration": "1 year; maximum completion period listed as 2 years",
+      "eligibility": "Graduation",
+      "focusAreas": [
+        "Computer networks",
+        "Operating systems",
+        "Software engineering",
+        "Data structures in C",
+        "Databases",
+        "Object-oriented and web programming"
+      ]
+    },
+    "bca-bachelor-in-computer-applications": {
+      "title": "BCA (Bachelor in Computer Applications)",
+      "sourceUrl": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The outline organises computer applications study by year. First-year material includes programming, digital systems, databases and operating systems.",
+      "duration": "3 years; maximum completion period listed as 6 years",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "C programming",
+        "Digital systems",
+        "Databases",
+        "Operating systems"
+      ]
+    },
+    "bsc-cs": {
+      "title": "B.Sc CS",
+      "sourceUrl": "https://ditrindia.com/bsc-cs/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The guide moves from programming and mathematics through systems and algorithms to networks, electives and a project.",
+      "eligibility": "Class 12 or equivalent",
+      "focusAreas": [
+        "Programming and mathematics",
+        "Computer systems",
+        "Data structures and algorithms",
+        "Systems software and databases",
+        "Networks",
+        "Project work"
+      ],
+      "gaps": [
+        "The programme guide describes a typical three-year route; the grouped IT page lists one year. No DITR-specific duration is asserted."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/information-techonology/"
+      ]
+    },
+    "mca": {
+      "title": "MCA",
+      "sourceUrl": "https://ditrindia.com/mca/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "The guide describes postgraduate work in programming, networks, databases and software engineering, followed by project work.",
+      "eligibility": "Prior graduation; the guide notes maths prerequisites can depend on the institution",
+      "focusAreas": [
+        "Programming",
+        "Networking",
+        "Databases",
+        "Software engineering",
+        "Project work"
+      ],
+      "gaps": [
+        "The general guide describes two years as usual and notes exceptions, while the grouped IT table lists three. No fixed duration is verified."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/information-techonology/"
+      ]
+    },
+    "msc-cs": {
+      "title": "M.Sc Cs",
+      "sourceUrl": "https://ditrindia.com/msc-cs/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "A postgraduate computing guide covering algorithms, software and systems, with an emphasis on theory and applied research.",
+      "duration": "2 years (4 semesters) in the guide’s standard full-time example",
+      "focusAreas": [
+        "Algorithms",
+        "Software",
+        "Computing systems",
+        "Research"
+      ],
+      "gaps": [
+        "The separate IT table’s lateral-entry option is not an entry rule for the ordinary MSc."
+      ]
+    },
+    "pdjmc": {
+      "title": "PDJMC",
+      "sourceUrl": "https://ditrindia.com/pdjmc/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "qualification",
+      "summary": "A postgraduate journalism diploma covering reporting, editing, multimedia production and public relations.",
+      "duration": "1 year (typically 2 semesters in the guide)",
+      "eligibility": "Bachelor’s degree in any discipline",
+      "focusAreas": [
+        "Reporting and editing",
+        "Broadcast and online journalism",
+        "Multimedia production",
+        "Public relations"
+      ]
+    },
+    "pgdca-course": {
+      "title": "PGDCA",
+      "sourceUrl": "https://ditrindia.com/pgdca-course/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "alternate guide to same named qualification",
+      "summary": "An accompanying PGDCA guide explains the typical semester sequence for computer applications. It describes the same named award as the PGDCA programme table.",
+      "duration": "1 year; flexible pathways may allow up to 2 years",
+      "eligibility": "Bachelor’s degree in any discipline",
+      "focusAreas": [
+        "Programming in C and C++",
+        "Operating systems",
+        "Databases",
+        "Communication skills"
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/pgdca/"
+      ]
+    },
+    "mlisc": {
+      "title": "MLISC",
+      "sourceUrl": "https://ditrindia.com/mlisc/",
+      "provenance": "Official DITR course page (public body or indexed body)",
+      "recordKind": "alternate guide to same named qualification",
+      "summary": "A general library-science guide covering classification, metadata, retrieval and digital libraries.",
+      "focusAreas": [
+        "Classification and metadata",
+        "Information retrieval",
+        "Digital libraries",
+        "Library management",
+        "Research methods"
+      ],
+      "gaps": [
+        "The guide describes different regular and distance lengths and admits a broader set of graduates than the grouped table, which specifies B.Lib/BLISc. Confirm the intended pathway."
+      ],
+      "relatedSources": [
+        "https://ditrindia.com/information-techonology/",
+        "https://ditrindia.com/master-of-library-and-information-science-mlis/"
+      ]
+    },
+    "fashion-technology": {
+      "title": "Fashion Technology",
+      "sourceUrl": "https://ditrindia.com/fashion-technology/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The fashion table lists diploma, degree and postgraduate options, as well as selected lateral-entry variants. Programme codes are kept as published.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 11,
+      "sharedEntryLinks": 0
+    },
+    "interior-designing": {
+      "title": "Interior Designing",
+      "sourceUrl": "https://ditrindia.com/interior-designing/",
+      "provenance": "Official DITR named programme table; row-level options and shared entries in academic-live.json",
+      "recordKind": "programme family",
+      "summary": "The interior-design table lists certificate, diploma and degree routes, from Class 10 entry for one certificate to graduate entry for the MSc.",
+      "gaps": [
+        "This is a programme family, not a single qualification. See the individual options for entry requirements and length."
+      ],
+      "namedChildRows": 5,
+      "sharedEntryLinks": 0
+    }
+  },
+  "counts": {
+    "originalRoutes": 42,
+    "distanceRoutes": 15,
+    "otherRoutes": 27,
+    "withDuration": 25,
+    "withEligibility": 23,
+    "withFocusAreas": 33,
+    "programmeFamilies": 8,
+    "exactRouteBodyOrTable": 40
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "auxiliary-nursing-and-midwifery": {
+    "questions": [
+      {
+        "question": "Can I apply for ANM with Arts, and is ANM the same as GNM?",
+        "answer": "INC permits specified Class 12 Arts subjects with English, as well as science and vocational health-care science routes. ANM is normally two years and leads to auxiliary nurse-midwife registration. GNM is a different, three-year general nursing and midwifery diploma."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Auxiliary Nursing and Midwifery",
+        "url": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "scope": "national programme and eligibility reference"
+      },
+      {
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "scope": "national programme and eligibility reference"
+      }
+    ]
+  },
+  "m-sc-nursing": {
+    "questions": [
+      {
+        "question": "Can I start M.Sc. Nursing immediately after my B.Sc.?",
+        "answer": "Under INC’s standard criteria, applicants need RN/RM or equivalent registration and a recognised nursing bachelor’s degree with 55% aggregate. For Basic B.Sc. Nursing holders the required year of experience follows the degree; for Post Basic B.Sc. holders it can be before or after. Check the applicable category rules."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: M.Sc. Nursing",
+        "url": "https://ditrindia.com/m-sc-nursing/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "scope": "national programme and eligibility reference"
+      },
+      {
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "scope": "national programme and eligibility reference"
+      }
+    ]
+  },
+  "post-basic-b-sc-nursing": {
+    "questions": [
+      {
+        "question": "Is Post Basic B.Sc. Nursing a two-year shortcut straight after Class 12?",
+        "answer": "No. The usual route requires GNM and state RN/RM registration as well as the specified school qualification. INC lists two years for regular study and three for the distance route; the DITR listing does not verify a distance-mode seat."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Post Basic B.Sc. Nursing",
+        "url": "https://ditrindia.com/post-basic-b-sc-nursing/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "scope": "national programme and eligibility reference"
+      },
+      {
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "scope": "national programme and eligibility reference"
+      }
+    ]
+  },
+  "b-pharma": {
+    "questions": [
+      {
+        "question": "I had Maths instead of Biology. Can I take B.Pharm?",
+        "answer": "PCI’s first-year entry route includes Class 12 English, physics and chemistry with either mathematics or biology. The standard degree is four years. If you hold an approved D.Pharm instead, compare the separate three-year lateral-entry route beginning in semester three."
+      },
+      {
+        "question": "How does B.Pharm differ from the pharmacy diploma?",
+        "answer": "The bachelor’s curriculum spans formulation, analysis, manufacturing, pharmacology and research. D.Pharm is a two-year diploma followed by practical training. If pharmacist registration is your goal, check approval for the exact programme and intake rather than assuming every pharmacy course qualifies."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: B.Pharm",
+        "url": "https://ditrindia.com/b-pharma/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Pharmacy Council of India: 2026 B.Pharm regulations and semester syllabus",
+        "url": "https://www.pci.gov.in/documents/1455/B.Pharm_Syllabus_2026-_NEP2020_compressed.pdf",
+        "scope": "national programme and eligibility reference"
+      },
+      {
+        "title": "Pharmacy Council of India: qualifications, course approval and pharmacist registration",
+        "url": "https://pci.gov.in/en/faqs/",
+        "scope": "national programme and eligibility reference"
+      },
+      {
+        "title": "PCI: Diploma in Pharmacy Education Regulations",
+        "url": "https://www.pci.gov.in/documents/92/Education_REGULATION_2020_12022021.pdf",
+        "scope": "national diploma course and practical-training requirements"
+      }
+    ]
+  },
+  "diploma-in-operation-theatre-technology": {
+    "questions": [
+      {
+        "question": "Is an operation theatre diploma the same as a qualification to perform surgery?",
+        "answer": "No. The Health Ministry’s model handbook describes a technical support role within the operating team. Students learn theatre preparation, sterile equipment handling and supervised patient care. Before comparing fees, ask which hospital will supervise and assess this practical work."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • Diploma In Operation Theatre Technology",
+        "url": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Ministry of Health and Family Welfare • Operation Theatre Technology model handbook",
+        "url": "https://tsahc.tripura.gov.in/sites/default/files/3Model_Curriculum_Handbook_Operat.pdf",
+        "scope": "Ministry model curriculum; no DITR placement confirmed"
+      }
+    ]
+  },
+  "decg-diploma-in-ecg-technology": {
+    "questions": [
+      {
+        "question": "What does an ECG technician learn to do, and who interprets the tracing?",
+        "answer": "The DITR outline covers recording the heart’s electrical activity, caring for the patient and maintaining ECG equipment. Recording a usable tracing is different from making a medical diagnosis. Ask for the current timetable of supervised recordings, not just a list of cardiology lectures."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • DECG (Diploma in ECG Technology)",
+        "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "dot-diploma-in-ophthalmic-technology": {
+    "questions": [
+      {
+        "question": "Does the ophthalmic diploma syllabus include refraction and binocular vision?",
+        "answer": "DITR’s description mentions both, but its subject table does not identify the full set of modules. Ask for the actual semester syllabus and details of supervised vision testing. A sample diploma curriculum from another state is not proof of what this school offers."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • DOT (Diploma in Ophthalmic Technology)",
+        "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "Kerala Directorate of Medical Education • Ophthalmic Assistance diploma syllabus",
+        "url": "https://www.dme.kerala.gov.in/images/09Jan2024/PMC%20Syllabus/DOA-.pdf",
+        "scope": "published reference curriculum from a different institution or state"
+      }
+    ]
+  },
+  "diploma-in-radiography-technology": {
+    "questions": [
+      {
+        "question": "Does this radiography diploma cover diagnostic imaging or cancer treatment?",
+        "answer": "The DITR outline concerns diagnostic images: radiation physics, patient positioning, imaging quality and radiation protection. It is not evidence of training as a radiotherapy technologist. Ask which machines are used during supervised placements."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • Diploma in Radiography Technology",
+        "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "boot-bachelor-of-optometry-and-ophthalmic-technology": {
+    "questions": [
+      {
+        "question": "How long is the national optometry degree, and can a Maths student apply?",
+        "answer": "The 2026–27 NCAHP table names B.Optom., with four years of study plus a one-year internship. It lists physics and chemistry with biology or mathematics and 50% marks. Ask the university if the older BOOT title maps to this qualification; the names do not establish equivalence."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+        "url": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "NCAHP: B.Optom. and M.Optom. entry rules",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf",
+        "scope": "national 2026–27 degree framework; not a DITR approval"
+      }
+    ]
+  },
+  "brt-bachelor-of-radiation-technology": {
+    "questions": [
+      {
+        "question": "Is BRT a radiotherapy degree or a medical imaging degree?",
+        "answer": "DITR’s BRT syllabus describes diagnostic imaging, including CT and radiation protection, rather than cancer radiotherapy. The NCAHP framework separately names B.MRIT for diagnostic imaging. Before enrolling, verify the degree that would appear on your certificate and its clinical rotation schedule."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • BRT (Bachelor of Radiation Technology)",
+        "url": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "NCAHP: diagnostic medical radiology and imaging qualifications",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf",
+        "scope": "national degree nomenclature, not equivalence for this listing"
+      }
+    ]
+  },
+  "bot-bachelor-of-occupational-therapy": {
+    "questions": [
+      {
+        "question": "Is occupational therapy the same as operating theatre technology?",
+        "answer": "No. Occupational therapy concerns rehabilitation and participation in daily activities. Theatre technology concerns equipment and support for the surgical team. Compare the supervised settings: rehabilitation services for the former, operating rooms for the latter."
+      },
+      {
+        "question": "Was NEET compulsory nationally for B.OT in 2026–27?",
+        "answer": "NCAHP deferred the national requirement to appear in NEET for B.OT from 2026–27 to 2027–28. Other entry conditions remained. For a later intake, use the latest admitting-university notice; this is not a confirmed test or seat at DITR."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • BOT (Bachelor of Occupational Therapy)",
+        "url": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "NCAHP notice: B.OT and B.PT NEET condition deferred",
+        "url": "https://cdnbbsr.s3waas.gov.in/s33837a451cd0abc5ce4069304c5442c87/uploads/2026/03/20260309143126729.pdf#page=2",
+        "scope": "national notice for the 2026–27 cycle; confirm the later intake"
+      }
+    ]
+  },
+  "b-sc-biotechnology": {
+    "questions": [
+      {
+        "question": "Does B.Sc. Biotechnology only deal with medical laboratories?",
+        "answer": "No. DITR’s outline includes cell biology and genetics but also agricultural, industrial and environmental applications and data analysis. Its archived entry table lists Class 12 PCB. If your goal is a clinical laboratory qualification, compare the separate B.MLS route before choosing."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • B.Sc. (Biotechnology)",
+        "url": "https://ditrindia.com/b-sc-biotechnology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "b-sc-microbiology": {
+    "questions": [
+      {
+        "question": "How does B.Sc. Microbiology differ from a medical laboratory degree?",
+        "answer": "DITR’s microbiology outline includes microorganisms, immunity and applications in food and the environment, not just clinical samples. Do not assume it qualifies you for a vacancy specifying B.MLS or another clinical award. Its listed school entry route was Class 12 PCB."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • B.Sc. (Microbiology)",
+        "url": "https://ditrindia.com/b-sc-microbiology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "b-sc-biochemistry": {
+    "questions": [
+      {
+        "question": "Can a Class 12 PCM student consider B.Sc. Biochemistry?",
+        "answer": "The older DITR entry table lists both PCB and PCM, unlike its biotechnology and microbiology tables. Its subject outline emphasises enzymes, metabolism and biochemical measurement. Ask the university to confirm your subject combination for the current intake."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • B.Sc. (Biochemistry)",
+        "url": "https://ditrindia.com/b-sc-biochemistry/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "mmlt-master-in-medical-lab-technology": {
+    "questions": [
+      {
+        "question": "Will any biological-science bachelor’s qualify me for the medical laboratory master’s?",
+        "answer": "Do not assume so. NCAHP’s 2026–27 M.MLS framework specifies a regular recognised B.MLS, university entrance assessment and registration with NCAHP. DITR uses the older MMLT label; ask the awarding university for its equivalence decision on your named degree."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • MMLT (Master in Medical Lab. Technology)",
+        "url": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "NCAHP: postgraduate medical laboratory science entry rules",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf#page=14",
+        "scope": "national 2026–27 reference; not equivalence or guaranteed admission"
+      }
+    ]
+  },
+  "moot-master-of-optometry-and-ophthalmic-technology": {
+    "questions": [
+      {
+        "question": "Can I enter the master’s in optometry directly with an ophthalmic diploma?",
+        "answer": "The national M.Optom. entry table specifies a regular B.Optom. from a recognised university, a university entrance exam and NCAHP registration. A diploma by itself is not that qualification. Ask whether your degree is accepted for the precise award on offer."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • MOOT (Master of Optometry and Ophthalmic Technology)",
+        "url": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "NCAHP: postgraduate optometry entry rules",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf",
+        "scope": "national 2026–27 degree framework; not an individual admissions decision"
+      }
+    ]
+  },
+  "mot-master-of-occupational-therapy": {
+    "questions": [
+      {
+        "question": "Is a research dissertation part of the MOT outline?",
+        "answer": "Yes. DITR’s archived table combines rehabilitation research and teaching with a dissertation. Ask what specialism is actually offered and who supervises your dissertation and clinical work; a subject list alone does not name a supervisor or placement."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • MOT (Master of Occupational Therapy)",
+        "url": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "master-of-occupational-therapy": {
+    "questions": [
+      {
+        "question": "Are the two occupational therapy master’s listings different qualifications?",
+        "answer": "DITR’s two MOT pages list the same programme code and subjects. That is not evidence of two qualifications or separate intakes. For a comparison, request the awarding university, specialism and current written syllabus for the specific place offered."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • Master of Occupational Therapy",
+        "url": "https://ditrindia.com/master-of-occupational-therapy/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "DITR: alternate MOT course listing",
+        "url": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+        "scope": "archived programme description; no separate admission inferred"
+      }
+    ]
+  },
+  "mrt-master-of-radiation-technology": {
+    "questions": [
+      {
+        "question": "Does the MRT master’s specialise in treating cancer with radiation?",
+        "answer": "The DITR MRT outline contains diagnostic imaging, including CT, MRI and nuclear medicine imaging, alongside a dissertation. This is not enough to establish radiotherapy training. Ask for the exact postgraduate award and modality-specific clinical placements."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • MRT (Master of Radiation Technology)",
+        "url": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "m-sc-biotechnology": {
+    "questions": [
+      {
+        "question": "I want to work on data as well as biology. Does this MSc include both?",
+        "answer": "The DITR subject list includes bioinformatics and biostatistics alongside biotechnology and a dissertation. The entry table says only ‘related fields’; ask for a written equivalence decision if your undergraduate degree is not explicitly named."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • M.Sc. (Biotechnology)",
+        "url": "https://ditrindia.com/m-sc-biotechnology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "m-sc-microbiology": {
+    "questions": [
+      {
+        "question": "Is this MSc only about medical microbiology, or does it include food and environmental work?",
+        "answer": "DITR’s outline also covers microbial ecology and food and environmental applications, followed by statistics and a dissertation. Check your intended supervisor’s field if the project matters more to you than the course title."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • M.Sc. (Microbiology)",
+        "url": "https://ditrindia.com/m-sc-microbiology/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "m-sc-biochemistry": {
+    "questions": [
+      {
+        "question": "What distinguishes the MSc Biochemistry project from a biotechnology or microbiology project?",
+        "answer": "Its subject outline focuses on enzymes, metabolism, nutritional and medical biochemistry, then data analysis and a dissertation. It does not specify your project title, equipment or supervisor. Ask for available projects in your intended area."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • M.Sc. (Biochemistry)",
+        "url": "https://ditrindia.com/m-sc-biochemistry/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "pgddra-pg-diploma-in-drug-regulatory-affairs": {
+    "questions": [
+      {
+        "question": "Is this diploma for becoming a pharmacist or for regulatory work?",
+        "answer": "Its archived outline is for science graduates studying quality systems, pharmaceutical regulation and a project. It is not one of the professional pharmacy qualifications PCI lists for pharmacist registration. Consider it for regulatory work, not as a substitute for D.Pharm or B.Pharm."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • PG Diploma in Drug Regulatory Affairs",
+        "url": "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "PCI: qualifications for registration as a pharmacist",
+        "url": "https://pci.gov.in/en/faqs/",
+        "scope": "national professional-registration reference"
+      }
+    ]
+  },
+  "pgdgm-pg-diploma-in-geriatric-medicine": {
+    "questions": [
+      {
+        "question": "Can I enter the geriatric medicine diploma straight after nursing or Class 12?",
+        "answer": "The published DITR postgraduate entry table says MBBS. It describes clinical and practical work in the care of older adults. This is not the same as an introductory elder-care certificate for school-leavers. Check the current awarding body’s admission notice."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • PG Diploma in Geriatric Medicine",
+        "url": "https://ditrindia.com/pg-diploma-in-geriatric-medicine/",
+        "scope": "DITR programme listing; not a current admission notice"
+      }
+    ]
+  },
+  "pg-diploma-in-maternal-and-child-health": {
+    "questions": [
+      {
+        "question": "Is this maternal and child health diploma an entry route into nursing?",
+        "answer": "IGNOU’s comparable PGDMCH is continuing education for medical graduates, covering maternal, newborn and child care. DITR’s listing does not verify equivalent eligibility, an affiliation with IGNOU or an offered clinical placement. Ask for the actual awarding institution’s prospectus."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR • PG Diploma in Maternal and Child Health",
+        "url": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+        "scope": "DITR programme listing; not a current admission notice"
+      },
+      {
+        "title": "IGNOU School of Health Sciences • PG Diploma in Maternal and Child Health",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDMCH",
+        "scope": "published reference curriculum from a different institution or state"
+      }
+    ]
+  }
+}

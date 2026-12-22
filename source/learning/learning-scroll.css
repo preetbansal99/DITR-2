@@ -1,0 +1,5 @@
+/* Same 35px reveal, 900ms easing and visible-first behavior as DITR institute. */
+.study-reveal{transition:transform .9s var(--ease),opacity .9s var(--ease);opacity:1}
+.study-reveal.study-reveal-pending{opacity:0;transform:translateY(35px)}
+.study-reveal.study-reveal-pending:focus-within{opacity:1;transform:none;transition:none}
+@media(prefers-reduced-motion:reduce){.study-reveal,.study-reveal.study-reveal-pending{opacity:1;transform:none;transition:none}}

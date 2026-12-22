@@ -1,0 +1,333 @@
+{
+  "asOf": "2026-12-15",
+  "method": "Publisher descriptions, chapters or transcripts; independent playback and full chapter coverage are not certified.",
+  "units": [
+    {
+      "program": "mlt",
+      "stage": "BMLT · Semester 2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "3",
+      "lectures": [
+        {
+          "title": "Windows 11 File Explorer: finding and organising files",
+          "source": "Online Training for Everyone",
+          "url": "https://www.youtube.com/watch?v=s8sAD_0w9l8",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Shows creating folders, searching, copying, moving and renaming files in the current interface."
+        }
+      ],
+      "notes": [
+        {
+          "title": "File Explorer in Windows",
+          "source": "Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+          "kind": "page",
+          "accessNote": "Official reference for the current interface."
+        }
+      ],
+      "coverage": [
+        {
+          "topic": "Create, organise and search folders",
+          "status": "direct",
+          "detail": "The Windows 11 tutorial shows folder creation, search and navigation."
+        },
+        {
+          "topic": "Common file operations",
+          "status": "direct",
+          "detail": "The new tutorial shows copy, move, rename and delete; the existing lesson also discusses shortcuts."
+        },
+        {
+          "topic": "Legacy Windows interface",
+          "status": "partial",
+          "detail": "The older lesson provides context, but not all legacy menus were checked."
+        }
+      ]
+    },
+    {
+      "program": "mlt",
+      "stage": "BMLT · Semester 4",
+      "subject": "Community Medicine",
+      "unit": "3",
+      "lectures": [
+        {
+          "title": "India’s Universal Immunization Programme · Hindi",
+          "source": "Alka Medical Education",
+          "url": "https://www.youtube.com/watch?v=Wko93DUeu9c",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Covers programme history and structure; use the official NHM source for any current schedule."
+        }
+      ],
+      "notes": [
+        {
+          "title": "Universal Immunization Programme",
+          "source": "National Health Mission",
+          "url": "https://www.nhm.gov.in/nhm/nrhm/index1.php?lang=1&level=2&lid=220&sublinkid=824",
+          "kind": "page",
+          "accessNote": "Official programme overview and links to guidance."
+        }
+      ],
+      "coverage": [
+        {
+          "topic": "Universal Immunization Programme",
+          "status": "direct",
+          "detail": "Start with the dedicated Hindi overview and pair it with the official NHM page."
+        },
+        {
+          "topic": "Other national health programmes",
+          "status": "partial",
+          "detail": "The general overview is still useful; coverage of each named programme needs separate evidence."
+        }
+      ]
+    },
+    {
+      "program": "mlt",
+      "stage": "BMLT · Semester 4",
+      "subject": "Community Medicine",
+      "unit": "4",
+      "lectures": [
+        {
+          "title": "Demography: population growth, birth and death rates",
+          "source": "Santiniketan Medical College",
+          "url": "https://www.youtube.com/watch?v=j-VvjvH28s4",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Growth factors at 09:52, fertility and mortality at 12:55, vital rates at 15:35."
+        }
+      ],
+      "notes": [],
+      "coverage": [
+        {
+          "topic": "Population growth and demographic change",
+          "status": "direct",
+          "detail": "The college lecture covers demographic stages, growth and migration."
+        },
+        {
+          "topic": "Birth and death rates",
+          "status": "direct",
+          "detail": "The chapter on vital statistics discusses birth and death rates."
+        },
+        {
+          "topic": "Methods of contraception",
+          "status": "direct",
+          "detail": "The existing Paramedical Vigyan lecture is retained as the second lesson."
+        }
+      ]
+    },
+    {
+      "program": "mlt",
+      "stage": "BMLT · Semester 4",
+      "subject": "Community Medicine",
+      "unit": "6",
+      "lectures": [
+        {
+          "title": "Health education: IEC and behaviour change · Hindi",
+          "source": "Somvanshi Institute of Learning",
+          "url": "https://www.youtube.com/watch?v=cE3Y1L4_qlQ",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Explains information, education and communication, behaviour change communication and health promotion."
+        }
+      ],
+      "notes": [],
+      "coverage": [
+        {
+          "topic": "Health education principles and approaches",
+          "status": "partial",
+          "detail": "The existing college lecture covers individual, group and mass approaches; audiovisual teaching aids were not verified."
+        },
+        {
+          "topic": "IEC and behaviour change communication",
+          "status": "direct",
+          "detail": "The new lesson explicitly addresses IEC and behaviour change."
+        },
+        {
+          "topic": "Team coordination and teaching skills",
+          "status": "gap",
+          "detail": "No direct match was verified for health-team coordination or the full educator and learner skills outcomes."
+        }
+      ]
+    },
+    {
+      "program": "mlt",
+      "stage": "BMLT · Semester 4",
+      "subject": "Community Medicine",
+      "unit": "7",
+      "lectures": [
+        {
+          "title": "Student’s t-test: a worked example for one mean",
+          "source": "Khan Academy",
+          "url": "https://www.youtube.com/watch?v=D2sMsmL0ScQ",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Works through the t statistic using a sample mean."
+        },
+        {
+          "title": "Chi-square test for association: a worked example",
+          "source": "Khan Academy",
+          "url": "https://www.youtube.com/watch?v=zOvUQWOzTlc",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "Shows how to interpret association and statistical significance in a two-way table."
+        }
+      ],
+      "notes": [],
+      "coverage": [
+        {
+          "topic": "Data presentation and descriptive statistics",
+          "status": "direct",
+          "detail": "The existing lectures cover charts, averages, range and standard deviation."
+        },
+        {
+          "topic": "Significance of the t-test",
+          "status": "direct",
+          "detail": "One-sample worked example; this does not teach every t-test variant."
+        },
+        {
+          "topic": "Significance of the chi-square test",
+          "status": "direct",
+          "detail": "Worked test of association with interpretation."
+        }
+      ]
+    },
+    {
+      "program": "dpharm",
+      "stage": "Year 2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "7",
+      "lectures": [
+        {
+          "title": "Poisons Act, 1919: legal scope and objectives",
+          "source": "Medical Vidyarthi",
+          "url": "https://www.youtube.com/watch?v=syHWIPQs-tA",
+          "kind": "video",
+          "embeddable": false,
+          "accessNote": "D.Pharm classroom overview of the Act and the topics named in the syllabus; no practical handling instruction."
+        }
+      ],
+      "notes": [],
+      "coverage": [
+        {
+          "topic": "Purpose and scope of the Act",
+          "status": "direct",
+          "detail": "The new overview complements the existing revision lesson."
+        },
+        {
+          "topic": "Statutory treatment of possession, sale and import",
+          "status": "direct",
+          "detail": "The publisher lists all three topics. Read the statutory text alongside the lecture."
+        },
+        {
+          "topic": "Current state-specific application",
+          "status": "gap",
+          "detail": "Not verified by the videos; the chapter is for study, not compliance advice."
+        }
+      ]
+    },
+    {
+      "program": "dpharm",
+      "stage": "Year 2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "12",
+      "lectures": [],
+      "notes": [],
+      "coverage": [
+        {
+          "topic": "Role of CDSCO",
+          "status": "direct",
+          "detail": "A dedicated regulator overview and the official CDSCO mandate are linked."
+        },
+        {
+          "topic": "Role of the Indian Pharmacopoeia Commission",
+          "status": "direct",
+          "detail": "The commission’s own explainer and mandate complement the joint chapter lecture."
+        }
+      ]
+    },
+    {
+      "program": "dpharm",
+      "stage": "Year 2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "15",
+      "lectures": [],
+      "notes": [
+        {
+          "title": "Blood centre licensing and operation: official FAQs",
+          "source": "CDSCO",
+          "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadBloodBank/Blood%20Centre%20Division_FAQs.pdf",
+          "kind": "pdf",
+          "accessNote": "Use the dedicated FAQ for regulatory context and read it alongside the chapter lectures."
+        }
+      ],
+      "coverage": [
+        {
+          "topic": "Blood centre requirements and functions",
+          "status": "direct",
+          "detail": "The two existing videos match the chapter headings."
+        },
+        {
+          "topic": "Licensing requirements",
+          "status": "reading",
+          "detail": "The official FAQ is supplemental reading; section-by-section video coverage was not verified."
+        }
+      ]
+    },
+    {
+      "program": "dpharm",
+      "stage": "Year 2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "20",
+      "lectures": [],
+      "notes": [
+        {
+          "title": "Disaster Management Act and amendment resources",
+          "source": "National Institute of Disaster Management",
+          "url": "https://nidm.mha.gov.in/DMAct",
+          "kind": "page",
+          "accessNote": "Government source for the 2005 Act and 2025 amendment."
+        }
+      ],
+      "coverage": [
+        {
+          "topic": "Disaster management institutions and duties",
+          "status": "direct",
+          "detail": "The existing lecture addresses central, state and district institutions."
+        },
+        {
+          "topic": "2025 amendment",
+          "status": "reading",
+          "detail": "The government index links the amendment; its full treatment in the lecture was not verified."
+        }
+      ]
+    },
+    {
+      "program": "dpharm",
+      "stage": "Year 2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "21",
+      "lectures": [],
+      "notes": [
+        {
+          "title": "Medical Devices Rules: official FAQs",
+          "source": "CDSCO",
+          "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf",
+          "kind": "pdf",
+          "accessNote": "Read alongside the lecture for classification and licensing context."
+        }
+      ],
+      "coverage": [
+        {
+          "topic": "Device categories and risk classification",
+          "status": "direct",
+          "detail": "The existing chapter video and regulator material address classification."
+        },
+        {
+          "topic": "Manufacture and sale",
+          "status": "partial",
+          "detail": "The chapter video introduces them; detailed coverage of each licensing category and later amendments was not verified."
+        }
+      ]
+    }
+  ]
+}

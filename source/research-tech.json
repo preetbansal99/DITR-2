@@ -1,0 +1,747 @@
+{
+  "engineering": {
+    "overview": "DITR groups polytechnic diplomas and B.Tech routes on one programme table. Choose the qualification level before comparing branches: diploma and degree entries have different starting qualifications and lateral-entry routes.",
+    "studyAreas": [
+      "Polytechnic and degree pathways",
+      "Choosing a branch",
+      "Progression through lateral entry"
+    ],
+    "careerPaths": [
+      "Technical operations after suitable diploma training",
+      "Engineering design or further study after a relevant degree"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: B.Tech / BE programme guide",
+        "url": "https://anuvadinitopr.aicte-india.org/ug-to-phd/btech",
+        "scope": "reference"
+      }
+    ],
+    "note": "The institute lists branches, not their module-by-module syllabi, awarding body or current approved intake. External curricula are comparisons, not evidence of DITR approval."
+  },
+  "engineering-diploma-mechanical": {
+    "overview": "How machines use energy and motion: compare a pump’s operating conditions, read a workshop drawing and consider how a part would be made.",
+    "studyAreas": [
+      "Manufacturing and workshop practice",
+      "Heat engines and energy conversion",
+      "Hydraulic machines and fluid behaviour"
+    ],
+    "careerPaths": [
+      "Manufacturing technician",
+      "Mechanical maintenance support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: mechanical engineering diploma, study scheme",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/367_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study themes are from a comparable diploma, not a published DITR branch syllabus. Ask which board awards the diploma.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-diploma-civil": {
+    "overview": "Translate a site survey into a drawing, select materials and relate a concrete mix to the loads on a structure.",
+    "studyAreas": [
+      "Survey instruments and site measurements",
+      "Building plans and material tests",
+      "Water systems and reinforced concrete"
+    ],
+    "careerPaths": [
+      "Survey assistant",
+      "Site supervision support",
+      "Materials-testing technician"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: civil engineering diploma, teaching scheme",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/322_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study themes are from a comparable diploma, not a published DITR branch syllabus. Ask which board awards the diploma.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-diploma-electrical": {
+    "overview": "Study how electrical circuits supply machines. Read diagrams, measure current and voltage, and compare expected behaviour with measurements.",
+    "studyAreas": [
+      "Circuit calculations",
+      "Electrical machines",
+      "Electrical measurements and maintenance"
+    ],
+    "careerPaths": [
+      "Electrical maintenance technician",
+      "Installation and testing support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: electrical engineering diploma",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/328_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study themes are from a comparable diploma, not a published DITR branch syllabus. Ask which board awards the diploma.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-diploma-computer-science": {
+    "overview": "Build and test small programs, organise information in databases and troubleshoot computer systems. A useful exercise is a small web application with stored records.",
+    "studyAreas": [
+      "Programming fundamentals",
+      "Web interfaces and databases",
+      "Computer hardware and networking"
+    ],
+    "careerPaths": [
+      "Junior web developer",
+      "IT support technician",
+      "Database support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIELIT Chandigarh: diploma in computer science engineering",
+        "url": "https://www.nielit.gov.in/sites/default/files/Chandigarh/Brochure_Diploma_CSE.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study themes are from a comparable diploma, not a published DITR branch syllabus. Ask which board awards the diploma.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-diploma-electronics-and-telecommunication": {
+    "overview": "Follow a signal through an electronic system, from a circuit input to a transmitted or received output. The comparison curriculum gives a sense of the mix of measurement and communication theory.",
+    "studyAreas": [
+      "Electronic devices and circuits",
+      "Digital logic",
+      "Communication systems and practical measurements"
+    ],
+    "careerPaths": [
+      "Electronics testing technician",
+      "Communications equipment support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: electronics and communication diploma",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/361_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study themes are from a comparable diploma, not a published DITR branch syllabus. Ask which board awards the diploma.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-diploma-architecture": {
+    "overview": "This listing is best explored as drafting and technical support for building design: represent a plan, document materials and refine working drawings.",
+    "studyAreas": [
+      "Architectural drafting",
+      "Building construction and materials",
+      "Design presentation and project documentation"
+    ],
+    "careerPaths": [
+      "CAD drafter",
+      "Architectural documentation assistant"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: architectural assistantship diploma",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/318_2025_26.pdf",
+        "scope": "reference"
+      },
+      {
+        "title": "Council of Architecture: registration and qualifications",
+        "url": "https://coa.gov.in/index1.php?lang=1&level=0&lid=4&linkid=3",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR calls the branch Architecture; the UP example is Architectural Assistantship. These are not established as equivalent and a course title does not establish eligibility for architect registration.",
+    "referenceDuration": "DITR engineering table: 3 years, six semesters.",
+    "referenceEligibility": "DITR engineering table: Class 10 pass."
+  },
+  "engineering-btech-chemical": {
+    "overview": "Follow material through a process plant. Compare the energy required for heating or separation, then relate reaction conditions to output.",
+    "studyAreas": [
+      "Material and energy balances",
+      "Fluid flow and heat exchange",
+      "Separation processes and reactor behaviour"
+    ],
+    "careerPaths": [
+      "Process engineering",
+      "Production and process operations"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: chemical engineering model syllabus, volume II",
+        "url": "https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "The AICTE curriculum is a reference for this field. It does not show that an awarding university offers or approves this DITR route.",
+    "referenceDuration": "DITR engineering table: 4 years, eight semesters.",
+    "referenceEligibility": "DITR engineering table: Class 12 with physics, chemistry and mathematics."
+  },
+  "engineering-btech-civil": {
+    "overview": "Examine how roads, water systems and structures are planned and checked. A design exercise might connect measured material properties to a beam’s expected response.",
+    "studyAreas": [
+      "Structural mechanics and design",
+      "Construction materials",
+      "Soil, water and infrastructure engineering"
+    ],
+    "careerPaths": [
+      "Civil design support",
+      "Construction planning",
+      "Infrastructure engineering"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: civil engineering model syllabus",
+        "url": "https://www.aicte.gov.in/sites/default/files/AICTE%20Model%20Curriculum%20_UG_Civil_2024.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "The AICTE curriculum is a reference for this field. It does not show that an awarding university offers or approves this DITR route.",
+    "referenceDuration": "DITR engineering table: 4 years, eight semesters.",
+    "referenceEligibility": "DITR engineering table: Class 12 with physics, chemistry and mathematics."
+  },
+  "engineering-btech-mechanical": {
+    "overview": "Connect mechanics and thermodynamics to product design and manufacturing. An engineering project might compare two component geometries on performance and ease of manufacture.",
+    "studyAreas": [
+      "Engineering mechanics",
+      "Thermal systems",
+      "Computer-aided design and manufacturing"
+    ],
+    "careerPaths": [
+      "Mechanical design",
+      "Manufacturing engineering",
+      "Thermal-systems engineering"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: mechanical engineering model syllabus",
+        "url": "https://www.aicte.gov.in/sites/default/files/Final_Mechanical%20Engg.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "The AICTE curriculum is a reference for this field. It does not show that an awarding university offers or approves this DITR route.",
+    "referenceDuration": "DITR engineering table: 4 years, eight semesters.",
+    "referenceEligibility": "DITR engineering table: Class 12 with physics, chemistry and mathematics."
+  },
+  "engineering-btech-electronics-and-telecommunication": {
+    "overview": "Design and analyse circuits that process or transmit signals; engineering work combines circuit theory, digital systems and measurement.",
+    "studyAreas": [
+      "Electronic and digital circuits",
+      "Signals and communication systems",
+      "Circuit measurement and design"
+    ],
+    "careerPaths": [
+      "Electronics design and test",
+      "Embedded systems",
+      "Communication engineering"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: electronics and communication model syllabus",
+        "url": "https://www.aicte.gov.in/sites/default/files/Final_ECE.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "The AICTE curriculum is a reference for this field. It does not show that an awarding university offers or approves this DITR route.",
+    "referenceDuration": "DITR engineering table: 4 years, eight semesters.",
+    "referenceEligibility": "DITR engineering table: Class 12 with physics, chemistry and mathematics."
+  },
+  "engineering-btech-electrical": {
+    "overview": "The institute’s B.Tech row runs the words Electrical and Computer Science together. One field studies circuits and power conversion; the other studies algorithms and computer systems. These are different choices.",
+    "studyAreas": [
+      "Electrical track comparison: circuits and power electronics",
+      "Computing track comparison: data structures and systems"
+    ],
+    "careerPaths": [
+      "Electrical track: equipment and power-system work",
+      "Computing track: software or systems development"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: electrical engineering model syllabus, volume I",
+        "url": "https://aicte.gov.in/sites/default/files/ug-vol1.pdf",
+        "scope": "reference"
+      },
+      {
+        "title": "University of Delhi: undergraduate computer science syllabus",
+        "url": "https://academicaffairs.du.ac.in/syllabi/department-of-computer-science/",
+        "scope": "reference"
+      }
+    ],
+    "note": "The page does not establish a combined degree or confirm two separate branches. Request the exact branch title, awarding institution and programme code before choosing.",
+    "referenceDuration": "DITR B.Tech group: 4 years.",
+    "referenceEligibility": "DITR B.Tech group: Class 12 with physics, chemistry and mathematics."
+  },
+  "engineering-btech-architecture": {
+    "overview": "DITR includes architecture wording in a general B.Tech table but does not identify a B.Arch qualification or a dedicated degree curriculum. Check the award name in writing before using this route for a professional goal.",
+    "studyAreas": [
+      "Building design vs. construction technology",
+      "Drawings and design documentation",
+      "Professional qualification and registration checks"
+    ],
+    "careerPaths": [
+      "Built-environment design support, depending on the actual award",
+      "Technical drafting and documentation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Council of Architecture: registration and qualifications",
+        "url": "https://coa.gov.in/index1.php?lang=1&level=0&lid=4&linkid=3",
+        "scope": "reference"
+      },
+      {
+        "title": "Uttar Pradesh technical education: architectural assistantship diploma",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/318_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "No eligibility for registration as an architect has been verified for this listing. The Council of Architecture requires a recognised qualification; the group B.Tech duration is not proof of a B.Arch."
+  },
+  "engineering-diploma-lateral": {
+    "overview": "A route into a diploma at semester three rather than a separate subject. Ask the receiving board which prior study counts toward the entry semester.",
+    "studyAreas": [
+      "Credit and subject equivalence",
+      "Joining a branch after the first year",
+      "Checking practical prerequisites"
+    ],
+    "careerPaths": [
+      "Continuation of the selected engineering diploma"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "Uttar Pradesh technical education: civil engineering diploma, teaching scheme",
+        "url": "https://urise.up.gov.in/resources/profile_image/syllabus/2025-26/322_2025_26.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR lists multiple prior-qualification routes; ask for the official equivalence decision and any bridge subjects.",
+    "referenceDuration": "DITR table: four remaining semesters (2 years).",
+    "referenceEligibility": "The institute lists Class 12 PCM/technical, certain engineering certificates or a two-year NCVT/MCVC/ITI pathway; acceptance should be confirmed."
+  },
+  "engineering-btech-lateral": {
+    "overview": "This is an entry route from diploma study into the third semester of a degree, not an additional B.Tech specialisation. Match the diploma discipline to the proposed degree branch.",
+    "studyAreas": [
+      "Programme and branch compatibility",
+      "Transferred foundations and bridge requirements",
+      "Remaining branch coursework"
+    ],
+    "careerPaths": [
+      "Progression from a diploma into a relevant degree"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/engineering/",
+        "title": "DITR: Engineering programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "AICTE: B.Tech / BE programme guide",
+        "url": "https://anuvadinitopr.aicte-india.org/ug-to-phd/btech",
+        "scope": "reference"
+      }
+    ],
+    "note": "The branch, award and transfer decision need written confirmation from the receiving institution.",
+    "referenceDuration": "DITR table: six remaining semesters (3 years).",
+    "referenceEligibility": "DITR table lists a three-year diploma."
+  },
+  "information-techonology": {
+    "overview": "Compare computing routes by starting point: the IT diploma and BCA introduce applications, while graduate-entry programmes develop deeper software or computing skills. The institute’s IT table also lists neighbouring qualifications; not every row is a computing degree.",
+    "studyAreas": [
+      "Application and web development",
+      "Computing systems and networks",
+      "Diploma, undergraduate and postgraduate pathways"
+    ],
+    "careerPaths": [
+      "IT operations and technical support",
+      "Software development after suitable training"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: Information Technology programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: BCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+        "scope": "reference"
+      },
+      {
+        "title": "IGNOU: PGDCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDCA_NEW",
+        "scope": "reference"
+      }
+    ],
+    "note": "Use the dedicated course page to compare subjects. DITR’s general table and individual articles disagree on some durations."
+  },
+  "information-techonology-dit": {
+    "overview": "The IT table lists DIT as a short post-school programme. For comparison, an applications diploma can begin with office tools and structured information before moving on to database work.",
+    "studyAreas": [
+      "Computer and file management",
+      "Office productivity tools",
+      "Database concepts"
+    ],
+    "careerPaths": [
+      "Office IT support",
+      "Computer operations assistant"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: Information Technology programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIELIT: computer applications diploma curriculum example",
+        "url": "https://nielit.gov.in/sites/default/files/Kolkata/EOI-IT%20Park-EOI-Diploma%20%26%20Advance%20Diploma.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "NIELIT material illustrates comparable skills, not the DITR syllabus or the same qualification.",
+    "referenceDuration": "DITR IT table: 1 year.",
+    "referenceEligibility": "DITR IT table: 10+2 in any stream or equivalent."
+  },
+  "information-techonology-msc-cs-lateral": {
+    "overview": "DITR mentions second-semester entry into its M.Sc. CS route. What matters is whether the receiving university will recognise the applicant’s prior computing work, not merely the previous degree title.",
+    "studyAreas": [
+      "Previous computing and mathematics coursework",
+      "Syllabus comparison and transfer credit",
+      "Advanced computing and project work"
+    ],
+    "careerPaths": [
+      "Continuing postgraduate study in computer science"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: Information Technology programme table",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/msc-cs/",
+        "title": "DITR: M.Sc. Computer Science overview",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi: postgraduate computer science syllabus",
+        "url": "https://academicaffairs.du.ac.in/syllabi/department-of-computer-science-2/",
+        "scope": "reference"
+      }
+    ],
+    "note": "The row lists several prior computing degrees and qualifications but does not unambiguously assign eligibility or remaining duration. Obtain a written credit decision; no seat or shortened award is confirmed."
+  },
+  "pgdca": {
+    "overview": "A graduate diploma in building business or scientific applications. DITR pairs its first-year theory with practical work in databases, C data structures, object-oriented code and web programming.",
+    "studyAreas": [
+      "Structured and object-oriented programming",
+      "Relational data and web applications",
+      "Operating systems, networks and software projects"
+    ],
+    "careerPaths": [
+      "Application programmer",
+      "Web development or database support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdca/",
+        "title": "DITR: PGDCA programme and Year I subjects",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: PGDCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDCA_NEW",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR and IGNOU publish different curricula: IGNOU is an independent comparison, not the awarding body for the DITR listing.",
+    "referenceDuration": "DITR programme page: minimum one year; maximum two.",
+    "referenceEligibility": "DITR programme page: graduate."
+  },
+  "pgdca-course": {
+    "overview": "This separate DITR guide discusses the same diploma in computer applications. For someone coming from a non-computing degree, a useful starting project is a simple database-backed application: design records, implement a form and test queries.",
+    "studyAreas": [
+      "Programming and information management",
+      "Practical web and database exercises",
+      "Applying software to a small business task"
+    ],
+    "careerPaths": [
+      "Entry-level application development",
+      "IT applications support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdca-course/",
+        "title": "DITR: PGDCA course guide",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/pgdca/",
+        "title": "DITR: PGDCA programme and Year I subjects",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: PGDCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDCA_NEW",
+        "scope": "reference"
+      }
+    ],
+    "note": "The two PGDCA pages are separate source records, not proof of two awards. Check the specific syllabus and admission route.",
+    "referenceDuration": "DITR’s detailed PGDCA listing: one to two years.",
+    "referenceEligibility": "DITR’s detailed listing: a graduate qualification."
+  },
+  "bca-bachelor-in-computer-applications": {
+    "overview": "DITR’s subject tables progress from programming and database labs to algorithms, then to networking, web development and a final project. This makes BCA a useful comparison for students who want to build applications as well as understand the systems beneath them.",
+    "studyAreas": [
+      "C and C++ programming",
+      "Relational databases and operating systems",
+      "Algorithms, software projects and web development"
+    ],
+    "careerPaths": [
+      "Application developer",
+      "Systems or technical support",
+      "Further study in computer applications"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+        "title": "DITR: BCA programme and three-year subject tables",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: BCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/BCA_NEW",
+        "scope": "reference"
+      }
+    ],
+    "note": "The published DITR page uses yearly tables. Its list of legacy tools is not a promise about current lab software.",
+    "referenceDuration": "DITR programme page: minimum three years; maximum six.",
+    "referenceEligibility": "DITR programme page: Class 12 or equivalent, as specified on the IT listing.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · selected DITR topics",
+        "subjects": [
+          "Mathematics and C",
+          "Database and operating-system labs"
+        ]
+      },
+      {
+        "period": "Year 2 · selected DITR topics",
+        "subjects": [
+          "Algorithms and C++",
+          "Systems analysis and data warehousing"
+        ]
+      },
+      {
+        "period": "Year 3 · selected DITR topics",
+        "subjects": [
+          "Networked applications",
+          "Software project planning and the final project"
+        ]
+      }
+    ]
+  },
+  "bsc-cs": {
+    "overview": "An undergraduate computer science route with more emphasis on mathematical and systems foundations than an applications-only course. A student might implement a data structure, compare two algorithms and explain how an operating system schedules their code.",
+    "studyAreas": [
+      "Mathematics and programming",
+      "Data structures and algorithms",
+      "Computer architecture, databases and operating systems"
+    ],
+    "careerPaths": [
+      "Software development",
+      "Systems or database support",
+      "Postgraduate study in computer science"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bsc-cs/",
+        "title": "DITR: B.Sc. Computer Science overview",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: Information Technology programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi: undergraduate computer science syllabus",
+        "url": "https://academicaffairs.du.ac.in/syllabi/department-of-computer-science/",
+        "scope": "reference"
+      }
+    ],
+    "note": "Duration conflict: DITR’s dedicated article describes a typical three-year course, while its general IT table says one year. Do not assume either is the length of the offered award. Confirm with the awarding institution."
+  },
+  "mca": {
+    "overview": "A postgraduate applications route built around designing, testing and maintaining software systems. DITR’s article outlines a progression from programming and operating systems to data management, electives and a final project.",
+    "studyAreas": [
+      "Algorithms and software engineering",
+      "Databases and web technology",
+      "Networks, electives and a capstone"
+    ],
+    "careerPaths": [
+      "Software or systems development",
+      "Application engineering and testing"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mca/",
+        "title": "DITR: MCA programme overview",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: Information Technology programme table",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: MCA programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/MCA_NEW",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR’s IT table lists three years, while its dedicated article presents a typical two-year model. Confirm current duration, mathematics prerequisites and bridge requirements with the awarding institution."
+  },
+  "msc-cs": {
+    "overview": "A postgraduate science route in computing. The learning emphasis is on reasoning about algorithms and systems, comparing approaches to data analysis and completing an advanced project or dissertation where the programme requires one.",
+    "studyAreas": [
+      "Algorithm design and mathematical foundations",
+      "Data analysis and machine learning",
+      "Networks, distributed systems and project work"
+    ],
+    "careerPaths": [
+      "Software or data engineering",
+      "Computing research support",
+      "Further postgraduate research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/msc-cs/",
+        "title": "DITR: M.Sc. Computer Science overview",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi: postgraduate computer science syllabus",
+        "url": "https://academicaffairs.du.ac.in/syllabi/department-of-computer-science-2/",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR’s article describes a typical two-year, four-semester model; the Delhi University comparison is a separate curriculum and is not the DITR semester plan.",
+    "referenceTopics": [
+      {
+        "period": "Semester 1 · University of Delhi comparison",
+        "subjects": [
+          "Analysis of algorithms",
+          "Mathematical foundations",
+          "Data mining"
+        ]
+      },
+      {
+        "period": "Semester 2 · University of Delhi comparison",
+        "subjects": [
+          "Neural networks",
+          "TCP/IP networking",
+          "Cloud computing"
+        ]
+      }
+    ]
+  },
+  "pgdipr": {
+    "overview": "An introduction to how different kinds of intellectual property are protected. DITR’s first-year outline distinguishes inventions and industrial designs from copyright, trade marks and geographical indications, then brings these topics together in a project.",
+    "studyAreas": [
+      "Choosing the relevant form of intellectual property",
+      "Protection, enforcement and related rights",
+      "Applying concepts to a project"
+    ],
+    "careerPaths": [
+      "IP documentation and research support",
+      "Licensing administration",
+      "Support for innovation or technology-transfer teams"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdipr/",
+        "title": "DITR: PG Diploma in Intellectual Property Rights: subject table",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: PGDIPR programme and learning objectives",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDIPR",
+        "scope": "reference"
+      }
+    ],
+    "note": "This educational diploma does not by itself establish eligibility to practise law or act as a registered patent agent."
+  }
+}

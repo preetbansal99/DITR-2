@@ -1,0 +1,607 @@
+{
+  "auxiliary-nursing-and-midwifery": {
+    "overview": "ANM focuses on the health of families in the community. Learners connect first-contact care and health education with maternal and child health, including work in community settings and supervised midwifery practice.",
+    "referenceDuration": "2 years under the INC programme listing.",
+    "referenceEligibility": "INC lists recognised 10+2 arts with the specified subjects and English, science or vocational health-care science routes. Check the current admission notice for subject combinations and applicable conditions.",
+    "studyAreas": [
+      "Planning a community visit and identifying local health needs",
+      "Health education, nutrition and prevention",
+      "Maternal, newborn and child health",
+      "Primary care, referral and health-centre records"
+    ],
+    "careerPaths": [
+      "ANM or female health worker in a primary-care programme, subject to state registration and recruitment criteria",
+      "Maternal and child health outreach in a community setting"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Year 1",
+        "subjects": [
+          "Community and family health nursing",
+          "Health promotion and nutrition",
+          "Primary health care and prevention",
+          "Child health nursing"
+        ]
+      },
+      {
+        "period": "Year 2",
+        "subjects": [
+          "Midwifery and newborn care",
+          "Managing a health centre",
+          "Supervised community and maternity practice"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/auxiliary-nursing-and-midwifery/",
+        "title": "DITR: Auxiliary Nursing and Midwifery",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.iul.ac.in/DWC/Syllabus/fileupload/ICON/_ICON-ANM%20Syllabus%20%281%29.pdf",
+        "title": "Integral University: ANM syllabus and regulations",
+        "scope": "reference"
+      },
+      {
+        "url": "https://familywelfare.mn.gov.in/page/102",
+        "title": "Manipur Family Welfare Department: ANM health-worker training",
+        "scope": "reference"
+      }
+    ],
+    "note": "The INC lists R.ANM as the registration category; it is distinct from the R.N. and R.M. categories for GNM and Basic B.Sc. Nursing."
+  },
+  "gnm-general-nursing-and-midwifery": {
+    "overview": "GNM is a general nursing and midwifery diploma. It moves from the science of patient care to ward and community work, then brings those skills together in maternity, child health and other clinical placements.",
+    "referenceDuration": "INC lists 3 years from 2015–16; its older schedule was 3½ years.",
+    "referenceEligibility": "One INC route is recognised 10+2 with English, with 40% at the qualifying examination and in English individually. The council also lists vocational health-care/ANM routes and registered ANMs; the applicable category rules matter.",
+    "studyAreas": [
+      "Assessment, nursing records and foundational care",
+      "Adult, child and mental health nursing",
+      "Care during pregnancy and childbirth",
+      "Community nursing, ward management and supervised placements"
+    ],
+    "careerPaths": [
+      "Ward or community nursing after appropriate state registration",
+      "Maternal and child health services within the registered scope",
+      "Further study through Post Basic B.Sc. Nursing when eligible"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Year 1",
+        "subjects": [
+          "Anatomy, physiology and microbiology",
+          "Psychology and sociology",
+          "Nursing foundations and first aid",
+          "Nutrition, health education and community work"
+        ]
+      },
+      {
+        "period": "Year 2",
+        "subjects": [
+          "Medical and surgical nursing",
+          "Mental health nursing",
+          "Child health and related clinical practice"
+        ]
+      },
+      {
+        "period": "Year 3, first half",
+        "subjects": [
+          "Midwifery and gynaecological nursing",
+          "Community nursing",
+          "Teaching, introductory research and ward administration"
+        ]
+      },
+      {
+        "period": "Year 3, second half",
+        "subjects": [
+          "Supervised internship rotations in adult, community, maternity, child and mental health care"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/gnm-general-nursing-and-midwifery/",
+        "title": "DITR: General Nursing and Midwifery",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "scope": "reference"
+      },
+      {
+        "url": "https://gcnt.kerala.gov.in/images/pdf/transcript-revised-syllabus-gnm.pdf",
+        "title": "Government College of Nursing, Thiruvananthapuram: revised GNM curriculum transcript",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR’s own page gives both 3 and 3½ years. The INC reference explains the national change; it does not verify a particular DITR intake or placement."
+  },
+  "b-sc-nursing": {
+    "overview": "This is the initial nursing degree, not the post-basic bridge for already qualified nurses. Students learn to assess patients, plan and evaluate nursing care, work with families and communities, and apply research in clinical settings.",
+    "referenceDuration": "4 years, organised as 8 semesters in the revised INC framework.",
+    "referenceEligibility": "INC’s standard academic route requires 10+2 with physics, chemistry, biology and English. Its eligibility page lists 45% aggregate; verify current category provisions, entrance rules and medical fitness requirements with the admitting authority.",
+    "studyAreas": [
+      "Nursing assessment and care planning",
+      "Adult, child, mental health and community practice",
+      "Midwifery and gynaecological nursing",
+      "Research, statistics, informatics and leadership"
+    ],
+    "careerPaths": [
+      "General nursing or midwifery practice after the required state registration",
+      "Hospital and community-health nursing roles",
+      "Postgraduate nursing study after meeting its experience requirements"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Semester 1",
+        "subjects": [
+          "Communication, anatomy and physiology",
+          "Psychology, sociology and nursing foundations"
+        ]
+      },
+      {
+        "period": "Semester 2",
+        "subjects": [
+          "Biochemistry, nutrition and dietetics",
+          "Nursing foundations, health assessment and informatics"
+        ]
+      },
+      {
+        "period": "Semester 3",
+        "subjects": [
+          "Microbiology, infection control and safety",
+          "Foundations of pharmacology and pathology",
+          "Adult health nursing I"
+        ]
+      },
+      {
+        "period": "Semester 4",
+        "subjects": [
+          "Applied pharmacology, pathology and genetics",
+          "Adult health nursing II, including older adults",
+          "Professional ethics and values"
+        ]
+      },
+      {
+        "period": "Semester 5",
+        "subjects": [
+          "Child and mental health nursing I",
+          "Community health, epidemiology and nurse education",
+          "Forensic nursing and the Indian legal context"
+        ]
+      },
+      {
+        "period": "Semester 6",
+        "subjects": [
+          "Child and mental health nursing II",
+          "Management and leadership",
+          "Midwifery and obstetric nursing I"
+        ]
+      },
+      {
+        "period": "Semester 7",
+        "subjects": [
+          "Community health nursing II",
+          "Research and statistics",
+          "Midwifery and obstetric nursing II"
+        ]
+      },
+      {
+        "period": "Semester 8",
+        "subjects": [
+          "Intensive supervised clinical internship"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-sc-nursing/",
+        "title": "DITR: B.Sc. Nursing",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/gazette-notification",
+        "title": "Indian Nursing Council: revised B.Sc. Nursing regulations and corrigendum",
+        "scope": "reference"
+      },
+      {
+        "url": "https://niu.edu.in/wp-content/uploads/2022/05/syllabus-B.sc-According-to-INC.pdf",
+        "title": "Noida International University: semester curriculum implementing the revised INC framework",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR’s page mentions both science and arts entry. For Basic B.Sc. Nursing, use the INC science route as the national reference and confirm the admission notice; do not assume arts-only entry."
+  },
+  "m-sc-nursing": {
+    "overview": "An advanced degree for registered graduate nurses. Students combine one clinical specialty with teaching, research and management, then develop and defend a research project rather than repeating basic nursing training.",
+    "referenceDuration": "2 years under INC’s programme listing.",
+    "referenceEligibility": "INC lists a recognised B.Sc. Nursing, B.Sc. (Hons.) Nursing or Post Basic B.Sc. Nursing with 55% aggregate, plus RN/RM or equivalent state registration. It specifies 1 year of experience after basic B.Sc. or before/after post-basic B.Sc.; check applicable relaxations.",
+    "studyAreas": [
+      "Advanced practice in a chosen specialty",
+      "Teaching, assessment and nurse education",
+      "Research design, statistics and a dissertation",
+      "Leadership and management of nursing services"
+    ],
+    "careerPaths": [
+      "Specialist nursing roles appropriate to the chosen field and experience",
+      "Nursing education or service management, subject to employer criteria",
+      "Clinical or academic research and further doctoral study"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Year 1",
+        "subjects": [
+          "Advanced nursing practice",
+          "Nurse education",
+          "Research methods and statistics",
+          "Clinical specialty I"
+        ]
+      },
+      {
+        "period": "Year 2",
+        "subjects": [
+          "Management of nursing services",
+          "Clinical specialty II",
+          "Dissertation, clinical assessment and viva"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/m-sc-nursing/",
+        "title": "DITR: M.Sc. Nursing",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "scope": "reference"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/uploads/pdf/159930677710092472745f537c1986880.pdf",
+        "title": "Indian Nursing Council: postgraduate nursing syllabus",
+        "scope": "reference"
+      }
+    ],
+    "note": "INC describes medical-surgical, child health, mental health, community health and obstetric/gynaecological specialties. DITR’s page does not establish which specialties or seats are available this session."
+  },
+  "post-basic-b-sc-nursing": {
+    "overview": "A bridge from a nursing diploma to a bachelor’s qualification for registered nurses. It builds on existing ward experience with degree-level clinical science, community health, teaching and introductory research.",
+    "referenceDuration": "INC lists 2 years for the regular route and 3 years for distance mode. DITR describes a 2-year course; a DITR distance option is not verified.",
+    "referenceEligibility": "INC generally requires an accepted higher-secondary qualification, GNM and state RN/RM registration. Its rules include older-qualification and approved equivalent-training provisions.",
+    "studyAreas": [
+      "Revisiting bedside care through biological and behavioural science",
+      "Maternal, child, adult and mental health nursing",
+      "Community practice and nurse education",
+      "Service administration, research and statistics"
+    ],
+    "careerPaths": [
+      "Degree-qualified nursing practice in hospital or community settings",
+      "Nursing education and administration subject to role requirements",
+      "M.Sc. Nursing once registration and experience criteria are met"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Year 1, regular route",
+        "subjects": [
+          "Nursing foundations, nutrition and dietetics",
+          "Biochemistry, biophysics, psychology and microbiology",
+          "Maternal, child and medical-surgical nursing",
+          "Professional communication in English"
+        ]
+      },
+      {
+        "period": "Year 2, regular route",
+        "subjects": [
+          "Sociology and community nursing",
+          "Mental health nursing",
+          "Nurse education and administration",
+          "Introductory research and statistics"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/post-basic-b-sc-nursing/",
+        "title": "DITR: Post Basic B.Sc. Nursing",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://indiannursingcouncil.org/nursingprograms",
+        "title": "Indian Nursing Council: programmes, duration and registration",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.indiannursingcouncil.org/eligibility-criteria",
+        "title": "Indian Nursing Council: entry requirements by programme",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.mgumst.org/assets/syllabus_pdf/PostBasicBScNursing.pdf",
+        "title": "Mahatma Gandhi University of Medical Sciences and Technology: Post Basic B.Sc. Nursing syllabus",
+        "scope": "reference"
+      }
+    ],
+    "note": "INC records this as an additional qualification. It is not the four-year entry degree and does not replace the initial GNM registration."
+  },
+  "d-pharma": {
+    "overview": "A pharmacy diploma centred on handling and dispensing medicines, communicating with patients and supporting safe pharmacy services. Its practical training is a separate requirement after the academic subjects, not an optional lecture module.",
+    "referenceDuration": "PCI ER-2020 specifies 2 academic years plus 500 hours of practical training spread over at least 3 months.",
+    "referenceEligibility": "PCI specifies 10+2 science with physics and chemistry plus biology or mathematics, or a qualification the council accepts as equivalent.",
+    "studyAreas": [
+      "Medicine formulations and pharmaceutical chemistry",
+      "Drug action, therapeutics and patient communication",
+      "Community pharmacy, hospital pharmacy and medicines law",
+      "Supervised practical training in pharmacy services"
+    ],
+    "careerPaths": [
+      "Community or hospital pharmacist, if registration and other required conditions are met",
+      "Pharmacy operations and dispensing support",
+      "Eligibility to apply for lateral B.Pharm after an approved D.Pharm"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Part I",
+        "subjects": [
+          "Dosage forms and the chemistry of medicines",
+          "Medicinal natural products",
+          "Human body systems and the social role of pharmacy"
+        ]
+      },
+      {
+        "period": "Part II",
+        "subjects": [
+          "Drug action, treatment principles and clinical pathology",
+          "Community pharmacy management",
+          "Hospital pharmacy, patient care, law and ethics"
+        ]
+      },
+      {
+        "period": "Part III",
+        "subjects": [
+          "Supervised practical training, including dispensing and maintaining pharmacy records"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/d-pharma/",
+        "title": "DITR: D.Pharm",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.pci.gov.in/documents/92/Education_REGULATION_2020_12022021.pdf",
+        "title": "Pharmacy Council of India: Education Regulations 2020 for Diploma in Pharmacy",
+        "scope": "reference"
+      },
+      {
+        "url": "https://pci.gov.in/en/syllabus-framed-under-regulation-7-list-of-prescribed-equipments-and-apparatus-under-appendix-a-of-the-education-regulations-2020-for-diploma-course-in-pharmacy/",
+        "title": "Pharmacy Council of India: D.Pharm syllabus under Regulation 7",
+        "scope": "reference"
+      },
+      {
+        "url": "https://pci.gov.in/en/faqs/",
+        "title": "Pharmacy Council of India: qualifications, course approval and pharmacist registration",
+        "scope": "reference"
+      }
+    ],
+    "note": "A listing or academic award alone is not pharmacist registration. Verify the teaching institution’s PCI approval for the intake, approved training arrangements and current state registration rules."
+  },
+  "b-pharma": {
+    "overview": "An undergraduate degree covering how medicines are formulated, tested, manufactured and used. The new PCI curriculum connects basic chemistry and human biology with analytical methods, medicine safety, pharmacy practice and a research project.",
+    "referenceDuration": "4 academic years (8 semesters) for first-year entrants under PCI’s 2026 framework.",
+    "referenceEligibility": "PCI lists 10+2 or equivalent with English, compulsory physics and chemistry, and either mathematics or biology; PCI-approved equivalent qualifications are also recognised.",
+    "studyAreas": [
+      "Pharmaceutical chemistry and dosage forms",
+      "Pharmacology and the movement of medicines through the body",
+      "Manufacturing, analysis and quality control",
+      "Drug safety, pharmacy practice and research"
+    ],
+    "careerPaths": [
+      "Formulation, production or quality-control roles in pharmaceutical organisations",
+      "Drug-safety, regulatory or clinical research support roles",
+      "Hospital or community pharmacy subject to statutory registration"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Semester 1",
+        "subjects": [
+          "General pharmacy and natural drug sources",
+          "Human body systems and communication with patients"
+        ]
+      },
+      {
+        "period": "Semester 2",
+        "subjects": [
+          "Biochemistry and pharmaceutical organic chemistry",
+          "Body systems and the chemistry of medicinal plants"
+        ]
+      },
+      {
+        "period": "Semester 3",
+        "subjects": [
+          "General pharmacology, stereochemistry and dosage forms",
+          "Engineering and microbiology for pharmaceutical work"
+        ]
+      },
+      {
+        "period": "Semester 4",
+        "subjects": [
+          "Medicinal chemistry, biotechnology and herbal products",
+          "Public health and the social role of pharmacy"
+        ]
+      },
+      {
+        "period": "Semester 5",
+        "subjects": [
+          "Biomedical chemistry and industrial pharmacognosy",
+          "Dosage forms and the effects of drugs on body systems"
+        ]
+      },
+      {
+        "period": "Semester 6",
+        "subjects": [
+          "How medicines are absorbed, distributed and eliminated",
+          "Analytical methods, pharmacy law and intellectual property"
+        ]
+      },
+      {
+        "period": "Semester 7",
+        "subjects": [
+          "Modern analytical methods and research statistics",
+          "Drug-safety monitoring, pharmacy practice and regulatory affairs"
+        ]
+      },
+      {
+        "period": "Semester 8",
+        "subjects": [
+          "Sterile dosage forms and new delivery systems",
+          "Clinical therapeutics, industrial facilities and pharmaceutical management",
+          "Research project and ethical considerations in pharmacy AI"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-pharma/",
+        "title": "DITR: B.Pharm",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.pci.gov.in/documents/1455/B.Pharm_Syllabus_2026-_NEP2020_compressed.pdf",
+        "title": "Pharmacy Council of India: 2026 B.Pharm regulations and semester syllabus",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.pci.gov.in/en/blog/implementation-of-new-b-pharma-syllabus-from-academic-sessions-2026-2027-as-per-nep-2020-by-approved-pharmacy-institutions-us-12-1-and-approved-examining-authority-us-12/",
+        "title": "Pharmacy Council of India: implementation for the 2026–27 academic session",
+        "scope": "reference"
+      },
+      {
+        "url": "https://pci.gov.in/en/faqs/",
+        "title": "Pharmacy Council of India: qualifications, course approval and pharmacist registration",
+        "scope": "reference"
+      }
+    ],
+    "note": "PCI issued a revised syllabus for the 2026–27 academic session. This is a national curriculum guide, not confirmation that an identified DITR provider is approved or that earlier batches use this scheme."
+  },
+  "b-pharma-lateral": {
+    "overview": "Lateral entry is a route into the same B.Pharm degree for diploma holders. Under the revised PCI scheme, eligible students begin in semester 3 and take specified bridge subjects during semesters 3 and 4.",
+    "referenceDuration": "3 academic years, covering semesters 3–8 under the PCI 2026 framework.",
+    "referenceEligibility": "A completed D.Pharm from an institution approved by PCI under section 12 of the Pharmacy Act is required. The route does not, by itself, guarantee a seat or admission.",
+    "studyAreas": [
+      "Degree-level pharmaceutical science beginning in semester 3",
+      "Patient communication and healthcare psychology",
+      "Python fundamentals and applied data analysis for pharmacy",
+      "Advanced pharmacy practice, industrial pharmacy and the final research project"
+    ],
+    "careerPaths": [
+      "The same B.Pharm graduate pathways as direct entrants",
+      "Production, quality control, drug-safety and regulatory-support roles",
+      "Pharmacist practice only under applicable state registration requirements"
+    ],
+    "referenceTopics": [
+      {
+        "period": "Semester 3, including bridge requirements",
+        "subjects": [
+          "General pharmacology, stereochemistry and dosage forms",
+          "Engineering and microbiology for pharmaceutical work",
+          "Additional study in healthcare psychology and communication, including practical work",
+          "Python fundamentals for pharmaceutical science"
+        ]
+      },
+      {
+        "period": "Semester 4, including bridge requirements",
+        "subjects": [
+          "Medicinal chemistry, biotechnology and herbal products",
+          "Public health and the social role of pharmacy",
+          "Additional applied biostatistics and data analysis"
+        ]
+      },
+      {
+        "period": "Semester 5",
+        "subjects": [
+          "Biomedical chemistry and industrial pharmacognosy",
+          "Dosage forms and the effects of drugs on body systems"
+        ]
+      },
+      {
+        "period": "Semester 6",
+        "subjects": [
+          "How medicines are absorbed, distributed and eliminated",
+          "Analytical methods, pharmacy law and intellectual property"
+        ]
+      },
+      {
+        "period": "Semester 7",
+        "subjects": [
+          "Modern analytical methods and research statistics",
+          "Drug-safety monitoring, pharmacy practice and regulatory affairs"
+        ]
+      },
+      {
+        "period": "Semester 8",
+        "subjects": [
+          "Sterile dosage forms and new delivery systems",
+          "Clinical therapeutics, industrial facilities and pharmaceutical management",
+          "Research project and ethical considerations in pharmacy AI"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-pharma/",
+        "title": "DITR: B.Pharm and lateral entry",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.pci.gov.in/documents/1455/B.Pharm_Syllabus_2026-_NEP2020_compressed.pdf",
+        "title": "Pharmacy Council of India: 2026 B.Pharm regulations and semester syllabus",
+        "scope": "reference"
+      },
+      {
+        "url": "https://www.pci.gov.in/en/blog/implementation-of-new-b-pharma-syllabus-from-academic-sessions-2026-2027-as-per-nep-2020-by-approved-pharmacy-institutions-us-12-1-and-approved-examining-authority-us-12/",
+        "title": "Pharmacy Council of India: implementation for the 2026–27 academic session",
+        "scope": "reference"
+      },
+      {
+        "url": "https://pci.gov.in/en/faqs/",
+        "title": "Pharmacy Council of India: qualifications, course approval and pharmacist registration",
+        "scope": "reference"
+      }
+    ],
+    "note": "The national scheme specifies entry to semester 3, not a separate second qualification. DITR links the route to its B.Pharm listing; current lateral seats, approval and awarding institution have not been verified."
+  }
+}

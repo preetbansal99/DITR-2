@@ -1,0 +1,1025 @@
+{
+  "diploma-in-medical-lab-technology": {
+    "overview": "The older DITR outline introduces students to basic sciences, pathology, blood banking and hospital training. Its Class 10 and Class 12 routes describe that archive, not current admissions. The 2026 national DMLT curriculum specifies Class 12 with physics, chemistry and biology.",
+    "studyAreas": [
+      "Human anatomy and physiology",
+      "Clinical chemistry and blood banking",
+      "Pathology and medical microbiology",
+      "Laboratory safety and hospital training"
+    ],
+    "careerPaths": [
+      "Hospital and diagnostic laboratory technician",
+      "Blood-bank laboratory support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+        "title": "DITR • Diploma in Medical Lab Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "Ministry of Health: new DMLT curriculum and transition dates, July 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285818&lang=1&reg=22",
+        "scope": "reference"
+      }
+    ],
+    "note": "The Ministry advised adoption for 2026–27 and requires it from 2027–28. DITR’s archived table is not a current admission notice."
+  },
+  "diploma-in-operation-theatre-technology": {
+    "overview": "An operation theatre technician prepares equipment and supports the surgical and anaesthesia team before, during and after an operation. DITR names the diploma but does not publish its course details; the example below comes from TISS and the Health Ministry.",
+    "studyAreas": [
+      "Theatre readiness and instrument care",
+      "Patient positioning and supervised perioperative care",
+      "Sterility and infection prevention",
+      "Basic surgical and anaesthetic equipment"
+    ],
+    "careerPaths": [
+      "Operating theatre technician",
+      "Assistant to a supervised perioperative team"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-operation-theatre-technology/",
+        "title": "DITR • Diploma In Operation Theatre Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "Tata Institute of Social Sciences • operation theatre diploma",
+        "url": "https://sse.tiss.ac.in/TISS/index.php?p=viewProgramme&programmeId=45",
+        "scope": "reference"
+      },
+      {
+        "title": "Ministry of Health and Family Welfare • Operation Theatre Technology model handbook",
+        "url": "https://tsahc.tripura.gov.in/sites/default/files/3Model_Curriculum_Handbook_Operat.pdf",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "TISS example: four semesters. DITR duration not published.",
+    "referenceEligibility": "TISS example: 10+2 or equivalent in science. DITR entry criteria not published.",
+    "referenceTopics": [
+      {
+        "period": "TISS • Semester 1",
+        "subjects": [
+          "Human structure and function",
+          "Patient care and introduction to theatre work",
+          "Practical training"
+        ]
+      },
+      {
+        "period": "TISS • Semester 2",
+        "subjects": [
+          "Pathology",
+          "Surgery and anaesthesia foundations",
+          "Practical training"
+        ]
+      },
+      {
+        "period": "TISS • Semester 3",
+        "subjects": [
+          "Microbiology",
+          "Further surgery and anaesthesia studies",
+          "Practical training"
+        ]
+      },
+      {
+        "period": "TISS • Semester 4",
+        "subjects": [
+          "Clinical case report",
+          "Project",
+          "Practical training"
+        ]
+      }
+    ],
+    "note": "This is a reference curriculum, not confirmation of a TISS partnership, DITR clinical placement or current admissions."
+  },
+  "decg-diploma-in-ecg-technology": {
+    "overview": "ECG technicians record the electrical activity of the heart for a clinician to interpret. The diploma connects cardiac physiology with ECG equipment, recording skills and supervised hospital work.",
+    "studyAreas": [
+      "Anatomy and clinical cardiology",
+      "Electrical principles behind ECGs",
+      "Recording equipment and maintenance",
+      "Patient care and hospital training"
+    ],
+    "careerPaths": [
+      "Junior ECG technician",
+      "Cardiography support in a clinic or hospital"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+        "title": "DITR • DECG (Diploma in ECG Technology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "dot-diploma-in-ophthalmic-technology": {
+    "overview": "The diploma introduces vision assessment and optical correction. DITR describes refraction and binocular vision, but its published subject table contains example labels rather than actual module names.",
+    "studyAreas": [
+      "Vision testing and refractive errors",
+      "Binocular vision",
+      "Spectacle and contact lens services",
+      "Ophthalmic instruments"
+    ],
+    "careerPaths": [
+      "Ophthalmic assistant in an eye department",
+      "Optical dispensing support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+        "title": "DITR • DOT (Diploma in Ophthalmic Technology)",
+        "scope": "DITR"
+      },
+      {
+        "title": "Kerala Directorate of Medical Education • Ophthalmic Assistance diploma syllabus",
+        "url": "https://www.dme.kerala.gov.in/images/09Jan2024/PMC%20Syllabus/DOA-.pdf",
+        "scope": "reference"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "Kerala reference • Year 1",
+        "subjects": [
+          "Anatomy of the visual system",
+          "Optics and refraction",
+          "Eye examination equipment"
+        ]
+      },
+      {
+        "period": "Kerala reference • Year 2",
+        "subjects": [
+          "Common disorders of the eye",
+          "Community eye health",
+          "Eye-care service placements"
+        ]
+      }
+    ],
+    "note": "The Kerala diploma is a related reference, not DITR’s syllabus or confirmation of equivalence."
+  },
+  "diploma-in-radiography-technology": {
+    "overview": "This diploma covers how diagnostic images are produced and how staff protect patients and themselves. The published outline progresses from radiation physics to positioning, image quality and supervised hospital practice.",
+    "studyAreas": [
+      "Anatomy and radiation physics",
+      "Care of patients during imaging",
+      "Radiographic imaging and image quality",
+      "Radiation protection and supervised training"
+    ],
+    "careerPaths": [
+      "Radiography technician in hospital imaging",
+      "Diagnostic imaging centre support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+        "title": "DITR • Diploma in Radiography Technology",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "bmlt-bachelor-in-medical-lab-technology": {
+    "overview": "DITR’s older BMLT outline names biochemistry, pathology, microbiology and blood banking but does not document a complete year-by-year syllabus. Its two published entry routes are historical. Use the 2026–27 national B.MLS framework and the awarding university’s intake notice to check a new application.",
+    "studyAreas": [
+      "Clinical chemistry",
+      "Blood tests and transfusion laboratory work",
+      "Tissue examination and clinical microbiology",
+      "Laboratory quality assurance"
+    ],
+    "careerPaths": [
+      "Hospital or independent diagnostic laboratory work",
+      "Blood-bank laboratory support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+        "title": "DITR • BMLT (Bachelor in Medical Lab Technology)",
+        "scope": "DITR"
+      },
+      {
+        "title": "Ministry of Health and Family Welfare • Medical Laboratory Science model handbook",
+        "url": "https://www.mohfw.gov.in/sites/default/files/Model%20Curriculum%20Handbook-Medical%20lab%20sciences.pdf",
+        "scope": "reference"
+      },
+      {
+        "title": "NCAHP: 2026–27 B.MLS nomenclature and entry criteria (annex, p. 14)",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf#page=14",
+        "scope": "reference"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "Ministry example • foundations",
+        "subjects": [
+          "Human anatomy and physiology",
+          "Clinical biochemistry and haematology",
+          "General clinical microbiology"
+        ]
+      },
+      {
+        "period": "Ministry example • specialist study",
+        "subjects": [
+          "Analysis of blood disorders",
+          "Tissue and cell pathology",
+          "Clinical chemistry and blood banking"
+        ]
+      },
+      {
+        "period": "Ministry example • practice",
+        "subjects": [
+          "Research methods and statistics",
+          "Supervised laboratory internship"
+        ]
+      }
+    ],
+    "note": "The national framework does not identify DITR’s awarding university or verify the teaching campus, an open intake or a particular credit transfer."
+  },
+  "boot-bachelor-of-optometry-and-ophthalmic-technology": {
+    "overview": "Optometry students study how the eye forms and focuses images, then apply optics to vision assessment, lenses and low-vision support. The published sequence ends with ophthalmic cases and a reflective report.",
+    "studyAreas": [
+      "Eye anatomy and ocular pharmacology",
+      "Geometric and visual optics",
+      "Contact lenses and low-vision aids",
+      "Community eye care and case reporting"
+    ],
+    "careerPaths": [
+      "Ophthalmic support in a hospital eye department",
+      "Optical dispensing and lens services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+        "title": "DITR • BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "brt-bachelor-of-radiation-technology": {
+    "overview": "Despite the name, this outline centres on diagnostic imaging rather than cancer radiotherapy. It covers producing images, checking their quality, protecting patients from radiation and studying CT and ultrasound.",
+    "studyAreas": [
+      "Radiation physics and image formation",
+      "Patient care and radiation protection",
+      "Imaging quality assurance",
+      "Cross-sectional imaging fundamentals"
+    ],
+    "careerPaths": [
+      "Diagnostic radiography teams",
+      "Hospital or trauma-centre imaging departments"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+        "title": "DITR • BRT (Bachelor of Radiation Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "note": "This is a diagnostic imaging outline, not permission to perform or independently interpret particular scans."
+  },
+  "bot-bachelor-of-occupational-therapy": {
+    "overview": "Occupational therapy helps people take part in everyday tasks affected by illness, injury or disability. The published programme progresses from anatomy and activity-based therapy to rehabilitation in physical, neurological and mental health settings.",
+    "studyAreas": [
+      "Foundations of occupational therapy",
+      "Psychology, movement and ergonomics",
+      "Rehabilitation for physical and neurological conditions",
+      "Mental health and community rehabilitation"
+    ],
+    "careerPaths": [
+      "Rehabilitation services in hospitals or the community",
+      "Early intervention or disability support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+        "title": "DITR • BOT (Bachelor of Occupational Therapy)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "b-sc-biotechnology": {
+    "overview": "This B.Sc. starts with chemistry, cells and genetics, then examines how biotechnology is used in agriculture, industry and the environment. It also introduces students to interpreting biological data.",
+    "studyAreas": [
+      "Cell biology and genetics",
+      "Biophysics and data analysis",
+      "Agricultural and environmental biotechnology",
+      "Industrial and food biotechnology"
+    ],
+    "careerPaths": [
+      "Research or laboratory support in biotechnology",
+      "Quality control and production support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-sc-biotechnology/",
+        "title": "DITR • B.Sc. (Biotechnology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "b-sc-microbiology": {
+    "overview": "Microbiology looks at microorganisms in health, food, agriculture and the environment. The B.Sc. moves from basic cell science and immunity to applied fields, including food microbiology and environmental testing.",
+    "studyAreas": [
+      "Microbial diversity and physiology",
+      "Immunology",
+      "Food and environmental microbiology",
+      "Biostatistics and applied microbiology"
+    ],
+    "careerPaths": [
+      "Environmental or industrial laboratory work",
+      "Microbiology research support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-sc-microbiology/",
+        "title": "DITR • B.Sc. (Microbiology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "b-sc-biochemistry": {
+    "overview": "Biochemistry asks how living systems use molecules and energy. The B.Sc. connects chemistry and physiology with enzymes, metabolism, nutrition and biochemical measurement.",
+    "studyAreas": [
+      "Chemistry and cell biology",
+      "Metabolism and nutrition",
+      "Enzymes and membranes",
+      "Biochemical measurement and statistics"
+    ],
+    "careerPaths": [
+      "Analytical testing in food or environmental laboratories",
+      "Biochemical research support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-sc-biochemistry/",
+        "title": "DITR • B.Sc. (Biochemistry)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "mmlt-master-in-medical-lab-technology": {
+    "overview": "The master’s links diagnostic laboratory disciplines with instrument use, laboratory management and research. A dissertation follows advanced work in clinical chemistry, haematology and blood banking.",
+    "studyAreas": [
+      "Advanced laboratory instrumentation",
+      "Clinical pathology and haematology",
+      "Blood banking and laboratory management",
+      "Biostatistics and dissertation work"
+    ],
+    "careerPaths": [
+      "Diagnostic laboratory technology",
+      "Research and molecular diagnostics laboratories"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mmlt-master-in-medical-lab-technology/",
+        "title": "DITR • MMLT (Master in Medical Lab. Technology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "moot-master-of-optometry-and-ophthalmic-technology": {
+    "overview": "This master’s studies visual function in more depth, from ocular physiology and ophthalmic instruments to binocular vision, contact lenses and community eye care. Its second-year outline includes a dissertation.",
+    "studyAreas": [
+      "Visual optics and lens design",
+      "Ophthalmic assessment and ocular conditions",
+      "Contact lenses, low vision and orthoptics",
+      "Community eye care and dissertation work"
+    ],
+    "careerPaths": [
+      "Hospital eye-care and optical services",
+      "Optometry education, subject to teaching requirements"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/moot-master-of-optometry-and-ophthalmic-technology/",
+        "title": "DITR • MOOT (Master of Optometry and Ophthalmic Technology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "mot-master-of-occupational-therapy": {
+    "overview": "The postgraduate programme asks how to evaluate rehabilitation interventions and manage services. Research methods and practice for physical and mental health lead into musculoskeletal rehabilitation, teaching and a dissertation.",
+    "studyAreas": [
+      "Rehabilitation research and statistics",
+      "Physical and mental health rehabilitation",
+      "Musculoskeletal occupational therapy",
+      "Teaching, ethics and dissertation work"
+    ],
+    "careerPaths": [
+      "Hospital or community rehabilitation teams",
+      "Occupational therapy education and research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mot-master-of-occupational-therapy/",
+        "title": "DITR • MOT (Master of Occupational Therapy)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "master-of-occupational-therapy": {
+    "overview": "DITR also publishes this second page for its master’s in occupational therapy. It lists the same programme code and subjects as the MOT page, including research methods, rehabilitation, musculoskeletal conditions and a dissertation.",
+    "studyAreas": [
+      "Rehabilitation research and statistics",
+      "Physical and mental health rehabilitation",
+      "Musculoskeletal occupational therapy",
+      "Teaching, ethics and dissertation work"
+    ],
+    "careerPaths": [
+      "Hospital or community rehabilitation teams",
+      "Occupational therapy research and teaching"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-occupational-therapy/",
+        "title": "DITR • Master of Occupational Therapy",
+        "scope": "DITR"
+      }
+    ],
+    "note": "Duplicate public listing, not evidence of a second qualification, intake or specialisation."
+  },
+  "mrt-master-of-radiation-technology": {
+    "overview": "This master’s focuses on diagnostic imaging. The first year connects image quality, equipment and patient safety; later study includes CT, MRI and nuclear medicine imaging alongside a dissertation.",
+    "studyAreas": [
+      "Image production and equipment quality control",
+      "Patient care and radiation protection",
+      "CT, MRI and nuclear medicine imaging",
+      "Statistics and a dissertation"
+    ],
+    "careerPaths": [
+      "Hospital imaging departments",
+      "Technical work in diagnostic or trauma-centre imaging"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mrt-master-of-radiation-technology/",
+        "title": "DITR • MRT (Master of Radiation Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "note": "A degree listing is not evidence of independent scan interpretation privileges or a specialist licence."
+  },
+  "m-sc-biotechnology": {
+    "overview": "The postgraduate biotechnology outline combines biological science with data analysis and application. It includes environmental biotechnology, biostatistics, intellectual property and a dissertation.",
+    "studyAreas": [
+      "Cell science and biochemistry",
+      "Plant and environmental biotechnology",
+      "Bioinformatics and biostatistics",
+      "Applied biotechnology and a dissertation"
+    ],
+    "careerPaths": [
+      "Biotechnology research or development support",
+      "Quality control and clinical data work"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/m-sc-biotechnology/",
+        "title": "DITR • M.Sc. (Biotechnology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "m-sc-microbiology": {
+    "overview": "This M.Sc. connects microbiology and the immune system with work in public health, food, agriculture and the environment. Statistics and a dissertation form part of the second-year outline.",
+    "studyAreas": [
+      "Microbial diversity and ecology",
+      "Immunity and public health",
+      "Food, dairy and environmental microbiology",
+      "Data analysis and dissertation work"
+    ],
+    "careerPaths": [
+      "Food or environmental microbiology laboratories",
+      "Microbiology research teams"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/m-sc-microbiology/",
+        "title": "DITR • M.Sc. (Microbiology)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "m-sc-biochemistry": {
+    "overview": "The master’s examines the chemistry of living systems in depth. Core work in enzymes, metabolism and biomolecules is followed by nutritional and medical biochemistry, data analysis and a dissertation.",
+    "studyAreas": [
+      "Enzymes and metabolic pathways",
+      "Food and nutritional biochemistry",
+      "Immunology and medical biochemistry",
+      "Data analysis and dissertation work"
+    ],
+    "careerPaths": [
+      "Pharmaceutical or analytical laboratory work",
+      "Environmental testing and biochemical research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/m-sc-biochemistry/",
+        "title": "DITR • M.Sc. (Biochemistry)",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgddra-pg-diploma-in-drug-regulatory-affairs": {
+    "overview": "Regulatory affairs connects product developers with the requirements set by medicines regulators. The published postgraduate diploma includes good manufacturing practice, quality assurance, international regulation and a project.",
+    "studyAreas": [
+      "Pharmaceutical regulation",
+      "Quality systems and good manufacturing practice",
+      "International regulatory requirements",
+      "Applied project"
+    ],
+    "careerPaths": [
+      "Pharmaceutical regulatory affairs support",
+      "Quality assurance and compliance documentation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgddra-pg-diploma-in-drug-regulatory-affairs/",
+        "title": "DITR • PG Diploma in Drug Regulatory Affairs",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdgm-pg-diploma-in-geriatric-medicine": {
+    "overview": "This postgraduate diploma is listed for medical graduates. DITR’s outline pairs basic and clinical geriatrics with practical work, focusing on care for older people rather than general hospital management.",
+    "studyAreas": [
+      "Foundations of ageing and geriatric care",
+      "Clinical geriatrics",
+      "Practical work in older-adult care"
+    ],
+    "careerPaths": [
+      "Further clinical work with older adults for qualified doctors",
+      "Hospital and community geriatric care"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdgm-pg-diploma-in-geriatric-medicine/",
+        "title": "DITR • PG Diploma in Geriatric Medicine",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU • Geriatrics in Professional Education at IGNOU (2020–2025)",
+        "url": "https://www.ignou.ac.in/viewFile/ciqa/implementation/Professional-Education-at-IGNOU.pdf#page=30",
+        "scope": "reference"
+      }
+    ]
+  },
+  "pg-diploma-in-maternal-and-child-health": {
+    "overview": "DITR has a public listing for the diploma but no course-specific outline was available. IGNOU’s comparable diploma is continuing education for doctors and combines preventive care, reproductive health and child health.",
+    "studyAreas": [
+      "Preventive maternal and child health",
+      "Reproductive and antenatal care",
+      "Newborn and child health",
+      "Health-service delivery and referral"
+    ],
+    "careerPaths": [
+      "Maternal and child health work for qualified doctors",
+      "Primary or hospital-based health services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pg-diploma-in-maternal-and-child-health/",
+        "title": "DITR • PG Diploma in Maternal and Child Health",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU School of Health Sciences • PG Diploma in Maternal and Child Health",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDMCH",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "IGNOU example: 12 months minimum, 36 months maximum. DITR duration not confirmed.",
+    "referenceEligibility": "IGNOU example: MBBS. DITR requirements not confirmed.",
+    "referenceTopics": [
+      {
+        "period": "IGNOU • taught subjects",
+        "subjects": [
+          "Prevention and service delivery",
+          "Reproductive health",
+          "Child health"
+        ]
+      },
+      {
+        "period": "IGNOU • practical components",
+        "subjects": [
+          "Preventive care in practice",
+          "Applied reproductive health",
+          "Paediatric care in practice"
+        ]
+      }
+    ],
+    "note": "These are IGNOU reference details, not DITR’s admissions terms, syllabus or a claim of affiliation."
+  },
+  "diploma-in-medical-lab-technology-class-10-entry": {
+    "overview": "In DITR’s older Class 10 route, students started with basic sciences and hospital practice before moving to clinical laboratory subjects. Class 10 alone does not meet the new national DMLT curriculum’s Class 12 science requirement.",
+    "studyAreas": [
+      "Human anatomy and physiology",
+      "Clinical chemistry and blood banking",
+      "Pathology and medical microbiology",
+      "Laboratory safety and hospital training"
+    ],
+    "careerPaths": [
+      "Hospital and diagnostic laboratory technician",
+      "Blood-bank laboratory support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+        "title": "DITR • Diploma in Medical Lab Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "Ministry of Health: new DMLT curriculum and transition dates, July 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285818&lang=1&reg=22",
+        "scope": "reference"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "Archived DITR outline • Year I",
+        "subjects": [
+          "Professional communication",
+          "Anatomy and basic biochemistry",
+          "Introductory pathology, microbiology and blood banking",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "Archived DITR outline • Year II",
+        "subjects": [
+          "Computing for laboratories",
+          "Human physiology and biochemistry",
+          "Blood banking and clinical microbiology",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "Archived DITR outline • Year III",
+        "subjects": [
+          "Biomedical waste management",
+          "Further anatomy and clinical chemistry",
+          "Pathology and microbiology",
+          "Hospital training"
+        ]
+      }
+    ],
+    "note": "The Ministry advised adoption for 2026–27 and requires it from 2027–28. DITR’s archived table is not a current admission notice."
+  },
+  "diploma-in-medical-lab-technology-class-12-entry": {
+    "overview": "DITR’s older Class 12 route drew on years II and III of its longer syllabus. It allowed mathematics in place of biology. The 2026 national DMLT curriculum instead specifies physics, chemistry and biology; the archived rule is not evidence of admission today.",
+    "studyAreas": [
+      "Human anatomy and physiology",
+      "Clinical chemistry and blood banking",
+      "Pathology and medical microbiology",
+      "Laboratory safety and hospital training"
+    ],
+    "careerPaths": [
+      "Hospital and diagnostic laboratory technician",
+      "Blood-bank laboratory support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-medical-lab-technology/",
+        "title": "DITR • Diploma in Medical Lab Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "Ministry of Health: new DMLT curriculum and transition dates, July 2026",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285818&lang=1&reg=22",
+        "scope": "reference"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "Archived DITR outline • Year II",
+        "subjects": [
+          "Computing for laboratories",
+          "Human physiology and biochemistry",
+          "Blood banking and clinical microbiology",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "Archived DITR outline • Year III",
+        "subjects": [
+          "Biomedical waste management",
+          "Further anatomy and clinical chemistry",
+          "Pathology and microbiology",
+          "Hospital training"
+        ]
+      }
+    ],
+    "note": "The Ministry advised adoption for 2026–27 and requires it from 2027–28. DITR’s archived table is not a current admission notice."
+  },
+  "diploma-in-radiography-technology-class-10-entry": {
+    "overview": "This radiography route begins after Class 10 with anatomy, basic sciences and radiation physics. The next stages cover image production, patient care, radiation safety and supervised hospital work.",
+    "studyAreas": [
+      "Anatomy and radiation physics",
+      "Care of patients during imaging",
+      "Radiographic imaging and image quality",
+      "Radiation protection and supervised training"
+    ],
+    "careerPaths": [
+      "Radiography technician in hospital imaging",
+      "Diagnostic imaging centre support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+        "title": "DITR • Diploma in Radiography Technology",
+        "scope": "DITR"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "DITR • base Year I",
+        "subjects": [
+          "Anatomy, physiology and basic sciences",
+          "Introductory radiation physics",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year II",
+        "subjects": [
+          "Physics of diagnostic imaging",
+          "Care of patients in radiology",
+          "Radiographic and darkroom methods",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year III",
+        "subjects": [
+          "Image quality and assurance",
+          "Radiation protection and waste handling",
+          "Patient care and hospital training"
+        ]
+      }
+    ]
+  },
+  "diploma-in-radiography-technology-class-12-entry": {
+    "overview": "DITR maps this Class 12 science entry route to Years II and III of its longer radiography diploma. It begins with patient care and imaging methods, then moves to image quality and radiation protection.",
+    "studyAreas": [
+      "Anatomy and radiation physics",
+      "Care of patients during imaging",
+      "Radiographic imaging and image quality",
+      "Radiation protection and supervised training"
+    ],
+    "careerPaths": [
+      "Radiography technician in hospital imaging",
+      "Diagnostic imaging centre support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diploma-in-radiography-technology/",
+        "title": "DITR • Diploma in Radiography Technology",
+        "scope": "DITR"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "DITR • base Year II",
+        "subjects": [
+          "Physics of diagnostic imaging",
+          "Care of patients in radiology",
+          "Radiographic and darkroom methods",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year III",
+        "subjects": [
+          "Image quality and assurance",
+          "Radiation protection and waste handling",
+          "Patient care and hospital training"
+        ]
+      }
+    ]
+  },
+  "dot-diploma-in-ophthalmic-technology-class-10-entry": {
+    "overview": "The DITR table lists a Class 10 entry route with a three-year minimum. Its programme description covers vision assessment and binocular vision, but the course table does not name the modules for these three years.",
+    "studyAreas": [
+      "Vision testing and refractive errors",
+      "Binocular vision",
+      "Spectacle and contact lens services",
+      "Ophthalmic instruments"
+    ],
+    "careerPaths": [
+      "Ophthalmic assistant in an eye department",
+      "Optical dispensing support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+        "title": "DITR • DOT (Diploma in Ophthalmic Technology)",
+        "scope": "DITR"
+      },
+      {
+        "title": "Kerala Directorate of Medical Education • Ophthalmic Assistance diploma syllabus",
+        "url": "https://www.dme.kerala.gov.in/images/09Jan2024/PMC%20Syllabus/DOA-.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Kerala’s linked ophthalmic assistance diploma is a separate programme; its two-year timetable must not be treated as the DITR Class 10 track."
+  },
+  "dot-diploma-in-ophthalmic-technology-class-12-entry": {
+    "overview": "DITR also lists a two-year minimum for students entering this ophthalmic diploma after Class 12 science. It explains the field but does not publish an identifiable subject sequence for the shorter route.",
+    "studyAreas": [
+      "Vision testing and refractive errors",
+      "Binocular vision",
+      "Spectacle and contact lens services",
+      "Ophthalmic instruments"
+    ],
+    "careerPaths": [
+      "Ophthalmic assistant in an eye department",
+      "Optical dispensing support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/dot-diploma-in-ophthalmic-technology/",
+        "title": "DITR • DOT (Diploma in Ophthalmic Technology)",
+        "scope": "DITR"
+      },
+      {
+        "title": "Kerala Directorate of Medical Education • Ophthalmic Assistance diploma syllabus",
+        "url": "https://www.dme.kerala.gov.in/images/09Jan2024/PMC%20Syllabus/DOA-.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "The linked Kerala syllabus illustrates the field. It does not confirm the DITR timetable or modules."
+  },
+  "decg-diploma-in-ecg-technology-class-10-entry": {
+    "overview": "This ECG diploma route starts after Class 10. DITR’s three-part plan moves from basic cardiology to the equipment used to record heart rhythms, then to ECG technique, maintenance and patient care.",
+    "studyAreas": [
+      "Anatomy and clinical cardiology",
+      "Electrical principles behind ECGs",
+      "Recording equipment and maintenance",
+      "Patient care and hospital training"
+    ],
+    "careerPaths": [
+      "Junior ECG technician",
+      "Cardiography support in a clinic or hospital"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+        "title": "DITR • DECG (Diploma in ECG Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "DITR • base Year I",
+        "subjects": [
+          "Medical sciences and communication",
+          "Basic clinical cardiology",
+          "Introductory hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year II",
+        "subjects": [
+          "Cardiology, pharmacology and human physiology",
+          "Working with ECG machines",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year III",
+        "subjects": [
+          "Recording ECGs and understanding the electrical signal",
+          "Equipment maintenance",
+          "Patient care and hospital training"
+        ]
+      }
+    ]
+  },
+  "decg-diploma-in-ecg-technology-class-12-entry": {
+    "overview": "For Class 12 science entry, DITR specifically assigns Years II and III of its longer ECG diploma. The shortened route covers clinical cardiology, ECG machines, recording methods, equipment maintenance and hospital practice.",
+    "studyAreas": [
+      "Anatomy and clinical cardiology",
+      "Electrical principles behind ECGs",
+      "Recording equipment and maintenance",
+      "Patient care and hospital training"
+    ],
+    "careerPaths": [
+      "Junior ECG technician",
+      "Cardiography support in a clinic or hospital"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/decg-diploma-in-ecg-technology/",
+        "title": "DITR • DECG (Diploma in ECG Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceTopics": [
+      {
+        "period": "DITR • base Year II",
+        "subjects": [
+          "Cardiology, pharmacology and human physiology",
+          "Working with ECG machines",
+          "Hospital training"
+        ]
+      },
+      {
+        "period": "DITR • base Year III",
+        "subjects": [
+          "Recording ECGs and understanding the electrical signal",
+          "Equipment maintenance",
+          "Patient care and hospital training"
+        ]
+      }
+    ]
+  },
+  "brt-bachelor-of-radiation-technology-lateral-entry": {
+    "overview": "DITR lists a DRT diploma as the entry qualification for this shorter route to its bachelor’s degree in diagnostic imaging. The listed range is two to four years; the parent programme covers image quality, radiation safety and clinical imaging.",
+    "studyAreas": [
+      "Radiation physics and image formation",
+      "Patient care and radiation protection",
+      "Imaging quality assurance",
+      "Cross-sectional imaging fundamentals"
+    ],
+    "careerPaths": [
+      "Diagnostic radiography teams",
+      "Hospital or trauma-centre imaging departments"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/brt-bachelor-of-radiation-technology/",
+        "title": "DITR • BRT (Bachelor of Radiation Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "note": "No separate course-by-course plan or automatic credit exemptions were verified for lateral entry."
+  },
+  "bot-bachelor-of-occupational-therapy-lateral-entry": {
+    "overview": "DITR lists a three-to-four-year lateral route to the occupational therapy bachelor’s degree. Its entry table names the qualifying diploma only by the code “DOT”. The degree itself covers rehabilitation and the use of everyday activities in therapy.",
+    "studyAreas": [
+      "Foundations of occupational therapy",
+      "Psychology, movement and ergonomics",
+      "Rehabilitation for physical and neurological conditions",
+      "Mental health and community rehabilitation"
+    ],
+    "careerPaths": [
+      "Rehabilitation services in hospitals or the community",
+      "Early intervention or disability support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bot-bachelor-of-occupational-therapy/",
+        "title": "DITR • BOT (Bachelor of Occupational Therapy)",
+        "scope": "DITR"
+      }
+    ],
+    "note": "DITR does not expand “DOT” here. Do not assume an ophthalmic diploma qualifies; confirm the accepted qualification and credit transfer before applying."
+  },
+  "boot-bachelor-of-optometry-and-ophthalmic-technology-lateral-entry": {
+    "overview": "The DITR entry table names a “DOOT” diploma for this shorter optometry route and lists three to four years. The bachelor’s course includes clinical optics, low-vision aids and community eye care.",
+    "studyAreas": [
+      "Eye anatomy and ocular pharmacology",
+      "Geometric and visual optics",
+      "Contact lenses and low-vision aids",
+      "Community eye care and case reporting"
+    ],
+    "careerPaths": [
+      "Ophthalmic support in a hospital eye department",
+      "Optical dispensing and lens services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/boot-bachelor-of-optometry-and-ophthalmic-technology/",
+        "title": "DITR • BOOT (Bachelor of Optometry and Ophthalmic Technology)",
+        "scope": "DITR"
+      }
+    ],
+    "note": "The institute does not expand “DOOT” in the entry table or publish a separate lateral-entry sequence. Confirm equivalence and credits directly."
+  },
+  "bmlt-bachelor-in-medical-lab-technology-lateral-entry": {
+    "overview": "DITR’s older BMLT table described a shorter route for diploma holders. The national B.MLS framework for 2026–27 provides for a D.MLT with at least 50% to enter year two (semester 3). The awarding university must confirm your particular diploma, remaining duration and credits.",
+    "studyAreas": [
+      "Clinical chemistry",
+      "Blood tests and transfusion laboratory work",
+      "Tissue examination and clinical microbiology",
+      "Laboratory quality assurance"
+    ],
+    "careerPaths": [
+      "Hospital or independent diagnostic laboratory work",
+      "Blood-bank laboratory support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bmlt-bachelor-in-medical-lab-technology/",
+        "title": "DITR • BMLT (Bachelor in Medical Lab Technology)",
+        "scope": "DITR"
+      },
+      {
+        "title": "Ministry of Health and Family Welfare • Medical Laboratory Science model handbook",
+        "url": "https://www.mohfw.gov.in/sites/default/files/Model%20Curriculum%20Handbook-Medical%20lab%20sciences.pdf",
+        "scope": "reference"
+      },
+      {
+        "title": "NCAHP: 2026–27 B.MLS nomenclature and entry criteria (annex, p. 14)",
+        "url": "https://maitri.gov.in/adminassets/pdf/11-07-2026_0826am57233.pdf#page=14",
+        "scope": "reference"
+      }
+    ],
+    "note": "The national framework does not identify DITR’s awarding university or verify the teaching campus, an open intake or a particular credit transfer."
+  }
+}

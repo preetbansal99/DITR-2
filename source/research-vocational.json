@@ -1,0 +1,1848 @@
+{
+  "llb": {
+    "overview": "DITR describes a graduate-entry law degree. Its examples range from family disputes and criminal law to how businesses operate under law. Moots let learners practise presenting an argument; an internship is a separate opportunity to observe legal work.",
+    "studyAreas": [
+      "Family and criminal law",
+      "Contracts and corporate law",
+      "Public international law",
+      "Legal research, moots and internships"
+    ],
+    "careerPaths": [
+      "Legal research or paralegal work",
+      "Corporate legal support",
+      "Legal practice subject to professional requirements"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/llb/",
+        "title": "DITR: LLB",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi Faculty of Law: LL.B. course materials",
+        "url": "https://www.lawfaculty.du.ac.in/Students/LL.B.-Course-Materials",
+        "scope": "reference"
+      }
+    ],
+    "note": "No claim of approval for the current intake or eligibility to enrol as an advocate is made here. The University of Delhi materials illustrate comparable subjects; they are not DITR's semester scheme.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists Prior graduation from a recognised college.",
+    "referenceTopics": [
+      {
+        "period": "University of Delhi LL.B. example, not a DITR semester list",
+        "subjects": [
+          "Contract and constitutional law",
+          "Moot court, mock trial and internship"
+        ]
+      }
+    ]
+  },
+  "ba-llb": {
+    "overview": "This integrated route starts after Class 12 and spans ten semesters. It pairs the study of society and political institutions with legal subjects, rather than requiring a separate bachelor's degree before law.",
+    "studyAreas": [
+      "Sociology and political science",
+      "History and legal language",
+      "Constitutional and criminal law",
+      "Contracts and legal research"
+    ],
+    "careerPaths": [
+      "Legal research",
+      "Legal documentation or policy support",
+      "Professional practice subject to applicable rules"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/ba-llb/",
+        "title": "DITR: BA LLB",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi Faculty of Law: LL.B. course materials",
+        "url": "https://www.lawfaculty.du.ac.in/Students/LL.B.-Course-Materials",
+        "scope": "reference"
+      }
+    ],
+    "note": "No claim of approval for the current intake or eligibility to enrol as an advocate is made here. The University of Delhi materials illustrate comparable subjects; they are not DITR's semester scheme.",
+    "referenceDuration": "DITR lists 5 years.",
+    "referenceEligibility": "DITR lists Class 12 or equivalent.",
+    "referenceTopics": [
+      {
+        "period": "University of Delhi LL.B. example, not a DITR semester list",
+        "subjects": [
+          "Contract and constitutional law",
+          "Moot court, mock trial and internship"
+        ]
+      }
+    ]
+  },
+  "b-ed-or-bachelor-of-education": {
+    "overview": "DITR's B.Ed. page gives examples of studying how children learn and how teachers teach a particular school subject. A useful comparison is IGNOU's distinction between studying pedagogy and demonstrating it during school experience.",
+    "studyAreas": [
+      "Childhood and development",
+      "Education in contemporary India",
+      "Pedagogy of school subjects",
+      "Planning and reflecting on classroom practice"
+    ],
+    "careerPaths": [
+      "School teaching subject to eligibility",
+      "Teaching-material development",
+      "Education programme support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+        "title": "DITR: B.Ed or Bachelor of Education",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU School of Education: B.Ed.",
+        "url": "https://www.ignou.ac.in/schools/programme/B.ED",
+        "scope": "reference"
+      }
+    ],
+    "note": "SCERT or IGNOU material describes its own teacher-education framework. Recognition, current entry conditions and the qualifications for a particular teaching post should be checked independently."
+  },
+  "junior-basic-training-or-jbt": {
+    "overview": "The JBT page describes preparation for teaching young learners across subjects. A trainee might plan one activity for an entire class and adapt it for children at different learning levels.",
+    "studyAreas": [
+      "Child development and educational technology",
+      "Teaching primary mathematics",
+      "Language teaching",
+      "Environmental studies and lesson planning"
+    ],
+    "careerPaths": [
+      "Elementary teaching subject to appointment rules",
+      "Classroom support",
+      "Primary learning-material development"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/junior-basic-training-or-jbt/",
+        "title": "DITR: Junior Basic Training or JBT",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: elementary teacher-education curriculum",
+        "url": "https://scert.delhi.gov.in/sites/default/files/SCERT/basic/B.Ed%20Syllabus/D.El.ED.%20Curriculum.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "SCERT or IGNOU material describes its own teacher-education framework. Recognition, current entry conditions and the qualifications for a particular teaching post should be checked independently.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists Class 12 or equivalent."
+  },
+  "basic-training-certificate-btc": {
+    "overview": "DITR presents BTC as a two-year route associated with primary education. Its published details do not settle the entry requirement. SCERT's elementary curriculum gives context for what preparing a lesson and assessing pupils involves.",
+    "studyAreas": [
+      "Early learning and child development",
+      "Planning classroom activities",
+      "Language and mathematics teaching",
+      "Observing and assessing pupil learning"
+    ],
+    "careerPaths": [
+      "Primary education support",
+      "Elementary teaching subject to recruitment requirements"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/basic-training-certificate-btc/",
+        "title": "DITR: Basic Training Certificate (BTC)",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: elementary teacher-education curriculum",
+        "url": "https://scert.delhi.gov.in/sites/default/files/SCERT/basic/B.Ed%20Syllabus/D.El.ED.%20Curriculum.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "SCERT or IGNOU material describes its own teacher-education framework. Recognition, current entry conditions and the qualifications for a particular teaching post should be checked independently.",
+    "referenceDuration": "DITR lists 2 years."
+  },
+  "diet": {
+    "overview": "DIET means District Institute of Education and Training, a type of institution, not the name of a degree. SCERT Delhi describes DIET work in teacher preparation, professional development and support for local schools. Ask which qualification a specific centre actually awards.",
+    "studyAreas": [
+      "Pre-service teacher education",
+      "In-service training for teachers",
+      "District-level academic support",
+      "Elementary education research and materials"
+    ],
+    "careerPaths": [
+      "Elementary education and teacher development are the areas of work",
+      "No independent employment qualification follows from the DIET label alone"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/diet/",
+        "title": "DITR: DIET",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: the role of DIETs",
+        "url": "https://scert.delhi.gov.in/scert/about-diet",
+        "scope": "reference"
+      },
+      {
+        "title": "SCERT Delhi: elementary teacher-education curriculum",
+        "url": "https://scert.delhi.gov.in/sites/default/files/SCERT/basic/B.Ed%20Syllabus/D.El.ED.%20Curriculum.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "DIET is not an awarding qualification by itself. SCERT describes the role of Delhi DIETs; no formal DITR connection, admission, credential or career entitlement is established by that comparison."
+  },
+  "d-el-ed": {
+    "overview": "The elementary-education diploma concerns both children's development and methods for teaching school subjects. The DITR page includes cognition, mathematics teaching and school health; Delhi SCERT's separate curriculum provides a fuller example of field and classroom preparation.",
+    "studyAreas": [
+      "Child development and cognition",
+      "Pedagogy of elementary mathematics",
+      "School health",
+      "Classroom observation and teaching practice"
+    ],
+    "careerPaths": [
+      "Elementary teaching subject to appointment rules",
+      "Learning-material support",
+      "Education projects serving primary schools"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/d-el-ed/",
+        "title": "DITR: D.El.Ed.",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: elementary teacher-education curriculum",
+        "url": "https://scert.delhi.gov.in/sites/default/files/SCERT/basic/B.Ed%20Syllabus/D.El.ED.%20Curriculum.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "SCERT or IGNOU material describes its own teacher-education framework. Recognition, current entry conditions and the qualifications for a particular teaching post should be checked independently.",
+    "referenceDuration": "DITR lists 2 years."
+  },
+  "business-management": {
+    "overview": "Use this page to distinguish a short functional diploma from a BBA in a business sector or a postgraduate MBA specialisation. DITR's table lists, among others, exports, sales, accounting, hospitality and tourism; the rows do not represent a single interchangeable syllabus.",
+    "studyAreas": [
+      "Export and international marketing",
+      "Sales, finance and accounting",
+      "Tourism and hotel operations",
+      "Human resources, finance and marketing MBA options"
+    ],
+    "careerPaths": [
+      "Sales or accounts support",
+      "Services operations",
+      "Business administration, depending on route"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "Indian Institute of Foreign Trade: export-import management",
+        "url": "https://iift.ac.in/programme/certificate-program-in-export-import-management",
+        "scope": "reference"
+      },
+      {
+        "title": "IGNOU: marketing management",
+        "url": "https://www.ignou.ac.in/schools/programme/MBAMM",
+        "scope": "reference"
+      },
+      {
+        "title": "IGNOU: financial management",
+        "url": "https://www.ignou.ac.in/schools/programme/MBAFM",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "hotel-management": {
+    "overview": "The catalogue has multiple levels, from a diploma and BBA to B.Sc., postgraduate and lateral-entry routes. In this field, operations such as checking in a guest and preparing food are different from management tasks like budgeting or scheduling staff.",
+    "studyAreas": [
+      "Front office and accommodation",
+      "Food production and restaurant service",
+      "Hotel accounting and quality",
+      "Hospitality management"
+    ],
+    "careerPaths": [
+      "Hotel operations",
+      "Guest services",
+      "Department coordination, depending on training"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "NCHMCT: MSc hospitality administration",
+        "url": "https://www.nchm.gov.in/admission/msc-hospitality-administration",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "airline-hosipitality": {
+    "overview": "The institute lists diploma, bachelor's and postgraduate airline/hospitality routes. For a practical example of the field, the national airline customer-service standard covers responding to passenger enquiries and coordinating help inside the terminal. These are service routes, not flight-crew licences.",
+    "studyAreas": [
+      "Passenger assistance",
+      "Terminal customer service",
+      "Guest communication and complaint handling",
+      "Tourism and hospitality operations"
+    ],
+    "careerPaths": [
+      "Passenger service",
+      "Travel assistance",
+      "Hospitality operations"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/airline-hosipitality/",
+        "title": "DITR: Airline & Hospitality",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Qualifications Register: airline customer service",
+        "url": "https://www.nqr.gov.in/qualifications/2644",
+        "scope": "reference"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "fire-safety-management": {
+    "overview": "Compare three different priorities: preventing and responding to fires, reducing industrial workplace risks, and protecting workers' health. DITR lists diploma, postgraduate diploma and MBA routes; the exact qualification required for a statutory role is a separate matter.",
+    "studyAreas": [
+      "Fire prevention and protective systems",
+      "Workplace hazard identification",
+      "Preventive controls and emergency preparedness",
+      "Safety management and review"
+    ],
+    "careerPaths": [
+      "Workplace safety support",
+      "Fire prevention support",
+      "Safety administration, subject to employer criteria"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "DGFASLI: advanced industrial safety",
+        "url": "https://dgfasli.gov.in/en/adis-page",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      },
+      {
+        "title": "National Fire Service College: fire engineering",
+        "url": "https://nfscnagpur.nic.in/show_content.php?lang=1&level=1&lid=169&ls_id=236",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "fashion-technology": {
+    "overview": "The institute's table includes diploma, undergraduate, postgraduate and lateral-entry codes, some without full award names. NIFT's curricula show why the subject matters: making garments to specification is different from designing textiles or accessories.",
+    "studyAreas": [
+      "Apparel product development",
+      "Garment manufacturing and quality",
+      "Textile surfaces and materials",
+      "Accessory design as a separate field"
+    ],
+    "careerPaths": [
+      "Apparel production",
+      "Merchandising or product development",
+      "Design support, depending on the confirmed specialisation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      },
+      {
+        "title": "NIFT: textile design",
+        "url": "https://nift.ac.in/academics/programmes/undergraduate/textile-design",
+        "scope": "reference"
+      },
+      {
+        "title": "NIFT Chennai: fashion and lifestyle accessories",
+        "url": "https://nift.ac.in/chennai/academics/programmes/undergraduate/fashion-and-lifestyle-accessory",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "interior-designing": {
+    "overview": "DITR lists two certificate routes, a diploma, a bachelor's and a master's. Interior design addresses how people move through and use rooms as well as how furniture, materials and built details fit the space.",
+    "studyAreas": [
+      "Space planning and user needs",
+      "Materials and finishes",
+      "Furniture and fittings",
+      "Models and design presentation"
+    ],
+    "careerPaths": [
+      "Interior design studio support",
+      "Furniture design or project documentation",
+      "Design research at advanced levels"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "CEPT University: master's degree in interior design",
+        "url": "https://cept.ac.in/programs/masters-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "This is a family of programmes, not one award. Entry and duration differ by option; outside curricula provide field context only."
+  },
+  "chcwm": {
+    "overview": "This certificate addresses how healthcare organisations manage waste and train staff to meet environmental obligations. DITR groups the material into regulation and healthcare-waste management concepts; it is not a clinical qualification.",
+    "studyAreas": [
+      "Environmental issues in healthcare",
+      "Waste-management policy and regulation",
+      "Staff training and responsibilities",
+      "Organisational planning and oversight"
+    ],
+    "careerPaths": [
+      "Healthcare environmental services",
+      "Waste-management compliance support",
+      "Staff awareness and training support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/chcwm/",
+        "title": "DITR: Certificate in Health Care Waste Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: healthcare waste management",
+        "url": "https://www.ignou.ac.in/schools/programme/CHCWM",
+        "scope": "reference"
+      }
+    ],
+    "note": "The programme details come from DITR's published guide, not a current admissions notice. Any additional institutional reference describes that institution's own programme. The qualification does not confer a clinical licence.",
+    "referenceDuration": "DITR lists 0.5 years minimum; 1 year maximum.",
+    "referenceEligibility": "DITR lists 10+2.",
+    "referenceTopics": [
+      {
+        "period": "DITR programme guide: YEAR I",
+        "subjects": [
+          "Fundamentals of Environment and Health Care Waste Management Regulation",
+          "Health Care Waste Management Concepts, Technologies and Training"
+        ]
+      }
+    ]
+  },
+  "pgdppm": {
+    "overview": "This postgraduate diploma focuses on the business and planning of pharmaceutical production: coordinating projects, people, regulatory responsibilities and product development rather than qualifying a learner to dispense or prescribe medicines.",
+    "studyAreas": [
+      "Production and project planning",
+      "Product development management",
+      "Regulatory responsibilities",
+      "Human resources, sales and distribution"
+    ],
+    "careerPaths": [
+      "Pharmaceutical production planning",
+      "Distribution or market research support",
+      "Pharmaceutical project administration"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdppm/",
+        "title": "DITR: PG Diploma in Pharmaceutical Production Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIPER: pharmaceutical management",
+        "url": "https://www.niper.gov.in/departments/pharmaceutical-management",
+        "scope": "reference"
+      }
+    ],
+    "note": "The programme details come from DITR's published guide, not a current admissions notice. Any additional institutional reference describes that institution's own programme. The qualification does not confer a clinical licence.",
+    "referenceDuration": "DITR lists 1 year minimum; 3 years maximum.",
+    "referenceEligibility": "DITR lists Graduate in Science Stream.",
+    "referenceTopics": [
+      {
+        "period": "DITR programme guide: YEAR I",
+        "subjects": [
+          "Pharmaceutical Industry & Production Planning",
+          "Product Development",
+          "Regulatory Guidelines",
+          "Human Resources Management",
+          "Project"
+        ]
+      }
+    ]
+  },
+  "pgdhhm": {
+    "overview": "The hospital-management diploma examines how clinical departments and the support services they depend on are organised. DITR lists management, hospital organisation, support services and a project; IGNOU's separate programme illustrates decisions around staff, facilities and inventory.",
+    "studyAreas": [
+      "Hospital organisation and health systems",
+      "Management of diagnostic and therapeutic services",
+      "Support services, utilities and risk",
+      "Resource planning and project work"
+    ],
+    "careerPaths": [
+      "Hospital administration",
+      "Support-service coordination",
+      "Healthcare operations planning"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pgdhhm/",
+        "title": "DITR: PG Diploma in Hospital Health Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: hospital and health management",
+        "url": "https://www.ignou.ac.in/schools/programme/PGDHHM",
+        "scope": "reference"
+      }
+    ],
+    "note": "The programme details come from DITR's published guide, not a current admissions notice. Any additional institutional reference describes that institution's own programme. The qualification does not confer a clinical licence.",
+    "referenceDuration": "DITR lists 1 year minimum; 3 years maximum.",
+    "referenceEligibility": "DITR lists three routes: recognised medical/dental graduates; graduates in Indian systems of medicine, homeopathy, nursing or pharmacy with three years of hospital experience; or MBA/specified postgraduate management diploma holders with five years of hospital experience. Confirm that your qualification is accepted.",
+    "referenceTopics": [
+      {
+        "period": "DITR programme guide: YEAR I",
+        "subjects": [
+          "Clinical, Diagnostic and Therapeutic Services",
+          "Introduction to Management-I",
+          "Introduction to Management-II",
+          "Organisation and Management of Hospitals",
+          "Support and Utility Services and Risk Management",
+          "Health System Management",
+          "Project"
+        ]
+      }
+    ]
+  },
+  "airline-hosipitality-dathm": {
+    "overview": "DITR lists DATHM as a diploma-entry option. To understand the service side before enrolling, compare the stages of answering a traveller's question, checking the issue and passing it to the right terminal team.",
+    "studyAreas": [
+      "Passenger enquiries",
+      "Customer communication",
+      "Service escalation",
+      "Basics of travel and hospitality"
+    ],
+    "careerPaths": [
+      "Passenger assistance",
+      "Travel desk support",
+      "Guest services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/airline-hosipitality/",
+        "title": "DITR: Airline & Hospitality",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Qualifications Register: airline customer service",
+        "url": "https://www.nqr.gov.in/qualifications/2644",
+        "scope": "reference"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "airline-hosipitality-bsc-athm": {
+    "overview": "This is the bachelor's-level row in the airline/hospitality group. Its length and entry qualification are listed; the exact subjects are not. Useful comparison areas are the passenger journey and how travel and hospitality businesses coordinate bookings and customer service.",
+    "studyAreas": [
+      "Airport customer service",
+      "Travel and tourism operations",
+      "Hospitality administration",
+      "Passenger and guest communication"
+    ],
+    "careerPaths": [
+      "Passenger services",
+      "Travel operations",
+      "Hospitality coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/airline-hosipitality/",
+        "title": "DITR: Airline & Hospitality",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Qualifications Register: airline customer service",
+        "url": "https://www.nqr.gov.in/qualifications/2644",
+        "scope": "reference"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "airline-hosipitality-pgdathm": {
+    "overview": "This graduate-entry route sits above DITR's diploma and bachelor's options. A relevant industry comparison is the distinction between helping an individual passenger and coordinating a team that handles a busy terminal service desk.",
+    "studyAreas": [
+      "Service supervision",
+      "Handling escalated enquiries",
+      "Coordinating passengers and terminal teams",
+      "Tourism service planning"
+    ],
+    "careerPaths": [
+      "Passenger service coordination",
+      "Travel operations support",
+      "Hospitality service supervision with experience"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/airline-hosipitality/",
+        "title": "DITR: Airline & Hospitality",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Qualifications Register: airline customer service",
+        "url": "https://www.nqr.gov.in/qualifications/2644",
+        "scope": "reference"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists Graduation."
+  },
+  "interior-designing-trading-certificate": {
+    "overview": "The title on DITR's list is “Trading Certificate in Interior Designing”; it is distinct from the shorter certificate entered after Class 12. For context, introductory interior work includes measuring a room, sketching its use and communicating a layout.",
+    "studyAreas": [
+      "Room measurement and representation",
+      "Furniture and human scale",
+      "Materials awareness",
+      "Sketches and models"
+    ],
+    "careerPaths": [
+      "Studio or site support",
+      "Furniture-layout assistance"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1.5 years.",
+    "referenceEligibility": "DITR lists Class 10 or equivalent."
+  },
+  "interior-designing-certificate": {
+    "overview": "DITR lists this certificate separately from its Class 10-entry Trading Certificate. A practical starting point is to study a small room and explain how its proposed circulation, furniture and finishes suit the people who use it.",
+    "studyAreas": [
+      "Understanding a design brief",
+      "Layout and circulation",
+      "Finishes and furniture",
+      "Communicating a proposal"
+    ],
+    "careerPaths": [
+      "Design studio assistance",
+      "Material or showroom support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "interior-designing-diploma": {
+    "overview": "The diploma is a longer route than DITR's general certificate. Interior studios combine drawings with testing materials and furniture; a detailed design proposal must show how the pieces of a space work together, not just how they look.",
+    "studyAreas": [
+      "Measured drawings and space planning",
+      "Material selection",
+      "Furniture details and models",
+      "Developing a project proposal"
+    ],
+    "careerPaths": [
+      "Interior design support",
+      "Furniture detailing",
+      "Design documentation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "interior-designing-bsc": {
+    "overview": "This undergraduate listing concerns interiors as usable, built spaces. CEPT and NID describe studio approaches in which designers study users, explore materials and test proposals using drawings, models or furniture prototypes.",
+    "studyAreas": [
+      "Spatial organisation",
+      "People, objects and built settings",
+      "Materials and construction",
+      "Studio representation and prototypes"
+    ],
+    "careerPaths": [
+      "Interior design practice",
+      "Furniture and spatial design",
+      "Design documentation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2."
+  },
+  "interior-designing-msc": {
+    "overview": "The master's listing is the graduate-entry route in DITR's interior group. As an external comparison, CEPT describes advanced interior design through independent enquiry, material choices and responses to existing architecture.",
+    "studyAreas": [
+      "Design research",
+      "Material and spatial investigations",
+      "Working with existing buildings",
+      "Developing and presenting a design position"
+    ],
+    "careerPaths": [
+      "Design research",
+      "Advanced studio work",
+      "Interior project development"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/interior-designing/",
+        "title": "DITR: Interior Designing",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: master's degree in interior design",
+        "url": "https://cept.ac.in/programs/masters-in-interior-design",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists Graduation or equivalent."
+  },
+  "fashion-technology-dft": {
+    "overview": "DITR lists DFT as a one-year option after school. In apparel production, a useful introductory distinction is between preparing a garment sample and organising how to reproduce it consistently.",
+    "studyAreas": [
+      "Garment construction basics",
+      "Production sequence",
+      "Pattern and sample development",
+      "Quality awareness"
+    ],
+    "careerPaths": [
+      "Garment production assistance",
+      "Sample-room support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "fashion-technology-bsc-ft": {
+    "overview": "This bachelor's entry belongs to the fashion-technology family. NIFT's apparel-production route shows the technical side of the industry: development of products, planning production, selecting processes and monitoring quality.",
+    "studyAreas": [
+      "Apparel product development",
+      "Manufacturing processes",
+      "Production planning and quality",
+      "Garment industry coordination"
+    ],
+    "careerPaths": [
+      "Apparel production",
+      "Quality coordination",
+      "Merchandising support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "fashion-technology-bsc-ft-le": {
+    "overview": "DITR identifies this as an LE option after a DFT. Applicants should ask which previous papers receive credit and which stage they join. Production planning, garment quality and product development are useful field comparisons, not a confirmed list of remaining exams.",
+    "studyAreas": [
+      "Building on garment-production foundations",
+      "Product development",
+      "Production planning",
+      "Quality coordination"
+    ],
+    "careerPaths": [
+      "Apparel operations",
+      "Sample or production coordination after confirmed training"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2+DFT."
+  },
+  "fashion-technology-bsc-jd": {
+    "overview": "DITR prints BSC-JD but does not expand JD on the table. If the institute confirms a jewellery or accessory specialisation, NIFT's accessory-design programme is a useful comparison for studying materials, users, form and making.",
+    "studyAreas": [
+      "Comparison only: accessory materials",
+      "Form and function",
+      "Product development",
+      "Prototypes and presentation"
+    ],
+    "careerPaths": [
+      "Accessory design support if that award is confirmed",
+      "Product development assistance"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Chennai: fashion and lifestyle accessories",
+        "url": "https://nift.ac.in/chennai/academics/programmes/undergraduate/fashion-and-lifestyle-accessory",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "fashion-technology-pgdft": {
+    "overview": "The postgraduate diploma is listed for graduates and is separate from the MSc and lateral-entry rows. Related technical work connects the product brief to the sequence, quality checks and resources used to make an apparel product.",
+    "studyAreas": [
+      "Apparel development",
+      "Manufacturing coordination",
+      "Quality assurance",
+      "Production planning"
+    ],
+    "careerPaths": [
+      "Apparel production planning",
+      "Quality coordination",
+      "Fashion product support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists Graduate in any stream or equivalent."
+  },
+  "fashion-technology-msc-ft": {
+    "overview": "DITR's table lists an MSc-level option but publishes no module list for this entry. To compare programmes, look for how they handle manufacturing decisions, production quality and development of an apparel product, rather than assuming a research project is included.",
+    "studyAreas": [
+      "Manufacturing systems",
+      "Apparel product engineering",
+      "Quality management",
+      "Production and sourcing decisions"
+    ],
+    "careerPaths": [
+      "Apparel manufacturing coordination",
+      "Product development",
+      "Quality management support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists Graduate in any stream or equivalent."
+  },
+  "fashion-technology-msc-ft-le": {
+    "overview": "This is the separately listed graduate lateral-entry option requiring a PGDFT. The published three-year length differs from the one-year standard MSc row; do not infer a shorter pathway or automatic credit transfer.",
+    "studyAreas": [
+      "Apparel production systems",
+      "Product-development management",
+      "Manufacturing quality",
+      "Review of prior postgraduate study"
+    ],
+    "careerPaths": [
+      "Apparel production and product-development work, depending on the award and credits confirmed"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT Jodhpur: apparel production",
+        "url": "https://www.nift.ac.in/jodhpur/academics/programmes/undergraduate/apparel-production",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists PGDFT after Graduation."
+  },
+  "fashion-technology-bsc-id": {
+    "overview": "BSC-ID appears under fashion without a spelled-out qualification. DITR also has a separate interior-designing family. If ID means interior design, compare how those routes address space, furniture and material rather than assuming the two awards are identical.",
+    "studyAreas": [
+      "Conditional interior-design comparison: spatial planning",
+      "User needs and circulation",
+      "Materials",
+      "Furniture and layout"
+    ],
+    "careerPaths": [
+      "Interior studio or documentation roles only if the specialisation is confirmed"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "CEPT University: bachelor's degree in interior design",
+        "url": "https://cept.ac.in/programs/bachelors-in-interior-design",
+        "scope": "reference"
+      },
+      {
+        "title": "National Institute of Design: furniture and interior design",
+        "url": "https://www.nid.edu/academics/programmes/bachelor-of-design-bdes/furniture-and-interior-design-bdes.html",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "fashion-technology-bsc-td": {
+    "overview": "The table lists BSC-TD but does not expand TD. If DITR confirms a textile-design award, NIFT's textile curriculum offers a meaningful comparison: designing for fabrics involves colour, structure, pattern and the intended use of the finished material.",
+    "studyAreas": [
+      "Conditional textile-design comparison: colour and pattern",
+      "Weaving and print",
+      "Surface development",
+      "Textiles for apparel and interiors"
+    ],
+    "careerPaths": [
+      "Textile design or sampling support if the award is confirmed"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT: textile design",
+        "url": "https://nift.ac.in/academics/programmes/undergraduate/textile-design",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 4 years.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "fashion-technology-dtd": {
+    "overview": "DITR lists DTD separately from BSC-TD and shows an unusual four-year duration; the programme's full name and precise stream requirement remain unclear. If it is textile design, look for hands-on work with fabric structure, print and surface samples.",
+    "studyAreas": [
+      "Conditional textile-design comparison: fabric structure",
+      "Colour and printed surfaces",
+      "Sampling",
+      "Applications in garments or home textiles"
+    ],
+    "careerPaths": [
+      "Textile sampling or production support if the specialisation is confirmed"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT: textile design",
+        "url": "https://nift.ac.in/academics/programmes/undergraduate/textile-design",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 4 years.",
+    "referenceEligibility": "DITR lists 10+2 (stream wording unclear in source)."
+  },
+  "fashion-technology-bsc-td-le": {
+    "overview": "This is the separately listed LE route after DTD. The published row does not establish which semester entrants join or whether credits transfer. If the institute confirms a textile pathway, compare its advanced textile work with the applicant's prior diploma.",
+    "studyAreas": [
+      "Conditional textile-design comparison: fabric development",
+      "Print and surface work",
+      "Portfolio samples",
+      "Credit alignment to previous study"
+    ],
+    "careerPaths": [
+      "Textile design or product-development support subject to the confirmed qualification"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fashion-technology/",
+        "title": "DITR: Fashion Technology",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIFT: textile design",
+        "url": "https://nift.ac.in/academics/programmes/undergraduate/textile-design",
+        "scope": "reference"
+      }
+    ],
+    "note": "DITR's table gives a code, entry wording and duration, not a full programme guide. Confirm the award name, teaching plan and any transfer credits. External design curricula are examples only.",
+    "referenceDuration": "DITR lists 4 years.",
+    "referenceEligibility": "DITR lists 10+2+DTD."
+  },
+  "fire-safety-management-diploma-fire-safety-management": {
+    "overview": "This diploma focuses on prevention and preparedness rather than general industrial management. A typical safety-office task is to record a fire-risk observation and track the corrective action with the responsible team.",
+    "studyAreas": [
+      "Fire prevention",
+      "Protective systems awareness",
+      "Emergency planning",
+      "Documenting inspections and corrective actions"
+    ],
+    "careerPaths": [
+      "Fire prevention support",
+      "Facilities safety coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Fire Service College: fire engineering",
+        "url": "https://nfscnagpur.nic.in/show_content.php?lang=1&level=1&lid=169&ls_id=236",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "fire-safety-management-diploma-industrial-safety-management": {
+    "overview": "DITR lists a diploma for industrial safety. The main question is how to identify workplace hazards and choose a control at the source, before relying on worker instructions or protective equipment alone.",
+    "studyAreas": [
+      "Industrial hazard identification",
+      "Comparing preventive controls",
+      "Workplace inspections",
+      "Recording and reviewing risks"
+    ],
+    "careerPaths": [
+      "Industrial safety support",
+      "Workplace inspection assistance"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "DGFASLI: advanced industrial safety",
+        "url": "https://dgfasli.gov.in/en/adis-page",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "fire-safety-management-diploma-occupational-safety-health": {
+    "overview": "This option emphasises workers' health as well as incident prevention. Study can be compared by how a course treats workplace exposure, risk assessment, prevention and the review of controls over time.",
+    "studyAreas": [
+      "Occupational hazards",
+      "Industrial hygiene awareness",
+      "Risk assessment",
+      "Monitoring preventive controls"
+    ],
+    "careerPaths": [
+      "Occupational safety support",
+      "Workplace health and safety coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "DGFASLI: advanced industrial safety",
+        "url": "https://dgfasli.gov.in/en/adis-page",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  },
+  "fire-safety-management-pg-diploma-fire-safety-management": {
+    "overview": "The graduate-entry fire-safety option is distinct from the Class 12-entry diploma. Reference topics include examining a site's fire-prevention arrangements and planning how different teams coordinate an emergency response.",
+    "studyAreas": [
+      "Fire-risk assessment",
+      "Protection and prevention planning",
+      "Emergency coordination",
+      "Reviewing safety arrangements"
+    ],
+    "careerPaths": [
+      "Fire prevention planning support",
+      "Facilities safety coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Fire Service College: fire engineering",
+        "url": "https://nfscnagpur.nic.in/show_content.php?lang=1&level=1&lid=169&ls_id=236",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists Graduation or equivalent."
+  },
+  "fire-safety-management-pg-diploma-industrial-safety-management": {
+    "overview": "This postgraduate option addresses safety management in industrial workplaces. One comparison point is whether learners only identify individual hazards or also assess controls and follow through on corrective actions across a site.",
+    "studyAreas": [
+      "Industrial risk management",
+      "Control selection",
+      "Inspection and audit records",
+      "Corrective-action review"
+    ],
+    "careerPaths": [
+      "Industrial safety coordination",
+      "Workplace risk and audit support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "DGFASLI: advanced industrial safety",
+        "url": "https://dgfasli.gov.in/en/adis-page",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists Graduation or equivalent."
+  },
+  "fire-safety-management-mba-fire-industrial-management": {
+    "overview": "The MBA row combines management with fire and industrial safety. Compared with a technical diploma, relevant questions include who owns a risk, how safety resources are prioritised and how management checks that controls work.",
+    "studyAreas": [
+      "Workplace risk governance",
+      "Emergency planning and responsibilities",
+      "Choosing and reviewing risk controls",
+      "Communicating corrective actions"
+    ],
+    "careerPaths": [
+      "Safety programme coordination",
+      "Facilities or industrial safety administration with experience"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "title": "DITR: Fire & Safety Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Fire Service College: fire engineering",
+        "url": "https://nfscnagpur.nic.in/show_content.php?lang=1&level=1&lid=169&ls_id=236",
+        "scope": "reference"
+      },
+      {
+        "title": "DGFASLI: advanced industrial safety",
+        "url": "https://dgfasli.gov.in/en/adis-page",
+        "scope": "reference"
+      },
+      {
+        "title": "ILO: controlling risks at work",
+        "url": "https://www.ilo.org/topics-and-sectors/occupational-safety-and-health-guide-labour-inspectors-and-other/how-can-occupational-safety-and-health-be-managed/controlling-risks",
+        "scope": "reference"
+      }
+    ],
+    "note": "The named industry and public training references are not proof of DITR course recognition, statutory safety-officer eligibility, or appointment by a fire service.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists Graduation or equivalent."
+  },
+  "hotel-management-dhmctt": {
+    "overview": "DITR's diploma row offers a shorter starting point than its bachelor's routes. NCHMCT describes distinct hotel teams for reception, housekeeping, food preparation and food service; applicants can ask how much time the diploma gives each.",
+    "studyAreas": [
+      "Guest reception",
+      "Accommodation operations",
+      "Food production",
+      "Food and beverage service"
+    ],
+    "careerPaths": [
+      "Front office assistance",
+      "Restaurant service",
+      "Accommodation operations"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "NCHMCT: front office operations",
+        "url": "https://www.nchm.gov.in/admission/diploma-front-office-operation",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "hotel-management-bsc-hmctt": {
+    "overview": "The standard B.Sc. row is separate from the lateral-entry option. A national hospitality degree combines core operational areas with subjects such as accounting and facility planning, connecting the guest experience to the business behind it.",
+    "studyAreas": [
+      "Rooms operations",
+      "Food production and service",
+      "Hotel accountancy",
+      "Facility and quality management"
+    ],
+    "careerPaths": [
+      "Hotel operations",
+      "Guest services",
+      "Department coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "hotel-management-bba-hm": {
+    "overview": "This is the business-administration route in the hotel catalogue. A prospective student should compare management topics, such as staffing and accounting, with the time spent learning how a front office or restaurant operates.",
+    "studyAreas": [
+      "Hotel accounting",
+      "People management",
+      "Service operations",
+      "Hospitality sales and marketing"
+    ],
+    "careerPaths": [
+      "Hotel administration",
+      "Guest service coordination",
+      "Hospitality sales support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "IGNOU: marketing management",
+        "url": "https://www.ignou.ac.in/schools/programme/MBAMM",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 in any stream or equivalent."
+  },
+  "hotel-management-bsc-hmctt-le": {
+    "overview": "DITR lists this shorter bachelor's route for applicants with specified prior hotel diplomas. Compare the actual credited subjects with the standard B.Sc.; the table does not identify an entry semester or guarantee transfer from other awards.",
+    "studyAreas": [
+      "Prior diploma and credit mapping",
+      "Accommodation operations",
+      "Food and beverage management",
+      "Hotel accounting and facilities"
+    ],
+    "careerPaths": [
+      "Hotel operations or department coordination following confirmed credit transfer"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists 10+2 + DHMCT/DHML."
+  },
+  "hotel-management-pgdhmctt": {
+    "overview": "DITR has a distinct postgraduate diploma, not simply the first year of its MSc. The entry row mentions graduates and a specified NCHMCT diploma pathway. A useful comparison is how an advanced course connects service issues with management decisions.",
+    "studyAreas": [
+      "Management of guest services",
+      "Hotel human resources",
+      "Service marketing",
+      "Coordinating hotel departments"
+    ],
+    "careerPaths": [
+      "Hospitality operations support",
+      "Service or personnel coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "NCHMCT: MSc hospitality administration",
+        "url": "https://www.nchm.gov.in/admission/msc-hospitality-administration",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists Graduation in any stream or equivalent or 10+2+3 year diploma from NCHMCT."
+  },
+  "hotel-management-msc-hmctt": {
+    "overview": "This is DITR's standard MSc row in hotel management. At NCHMCT, the comparable postgraduate field includes specialisation and research into real hospitality businesses; these are comparison points, not a DITR dissertation promise.",
+    "studyAreas": [
+      "Hospitality management",
+      "Human resource planning",
+      "Sales and marketing",
+      "Research into hospitality operations"
+    ],
+    "careerPaths": [
+      "Hospitality management support",
+      "Hotel sales or HR",
+      "Hospitality research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: MSc hospitality administration",
+        "url": "https://www.nchm.gov.in/admission/msc-hospitality-administration",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists Graduation in any stream or 10+2+3 year diploma from NCHMCT.",
+    "referenceTopics": [
+      {
+        "period": "NCHMCT MSc comparison: semester III (not a DITR term)",
+        "subjects": [
+          "Human resource management or sales and marketing specialisation"
+        ]
+      }
+    ]
+  },
+  "hotel-management-msc-hmctt-le": {
+    "overview": "This MSc lateral route lists postgraduate hotel diplomas after graduation as the entry pathway. Clarify which earlier modules are credited and which research or specialist components, if any, remain.",
+    "studyAreas": [
+      "Postgraduate credit mapping",
+      "Hospitality management research",
+      "People management",
+      "Hospitality sales strategy"
+    ],
+    "careerPaths": [
+      "Hospitality management or research after the final award is confirmed"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: MSc hospitality administration",
+        "url": "https://www.nchm.gov.in/admission/msc-hospitality-administration",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists PGDHMCTT/PGDHMT after graduation.",
+    "referenceTopics": [
+      {
+        "period": "NCHMCT MSc comparison: semester III (not a DITR term)",
+        "subjects": [
+          "Human resource management or sales and marketing specialisation"
+        ]
+      }
+    ]
+  },
+  "hotel-management-mba-hm": {
+    "overview": "The MBA is the business-focused graduate option in the hotel group. Management decisions here include coordinating workforce needs with service standards, or comparing potential markets with the hotel's operational capacity.",
+    "studyAreas": [
+      "Human resource planning",
+      "Hospitality marketing",
+      "Financial decisions in hotel operations",
+      "Service management"
+    ],
+    "careerPaths": [
+      "Hotel administration",
+      "Hotel sales or HR coordination",
+      "Hospitality operations management with experience"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/hotel-management/",
+        "title": "DITR: Hotel Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "NCHMCT: MSc hospitality administration",
+        "url": "https://www.nchm.gov.in/admission/msc-hospitality-administration",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 2 years.",
+    "referenceEligibility": "DITR lists graduates; its alternative route is shown only as ‘10+2+3 year’ without identifying the award. Ask the institute to confirm eligibility before applying.",
+    "referenceTopics": [
+      {
+        "period": "NCHMCT MSc comparison: semester III (not a DITR term)",
+        "subjects": [
+          "Human resource management or sales and marketing specialisation"
+        ]
+      }
+    ]
+  },
+  "business-management-dem": {
+    "overview": "The export and international marketing diploma concerns reaching overseas buyers and delivering what is sold. IIFT's related programme distinguishes selecting an international market from handling the documents, transport and finance behind a shipment.",
+    "studyAreas": [
+      "Overseas market selection",
+      "Export documentation",
+      "Trade logistics",
+      "Export-import finance"
+    ],
+    "careerPaths": [
+      "Export documentation support",
+      "Trade operations",
+      "International marketing support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "Indian Institute of Foreign Trade: export-import management",
+        "url": "https://iift.ac.in/programme/certificate-program-in-export-import-management",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2."
+  },
+  "business-management-dsm": {
+    "overview": "The sales and marketing diploma concerns understanding buyers and converting that knowledge into a sales plan. IGNOU's marketing curriculum is a useful comparator for the distinction between research, selling and managing customer relationships.",
+    "studyAreas": [
+      "Market research",
+      "Buyer behaviour",
+      "Selling and distribution",
+      "Marketing communication"
+    ],
+    "careerPaths": [
+      "Sales coordination",
+      "Marketing support",
+      "Customer relationship roles"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: marketing management",
+        "url": "https://www.ignou.ac.in/schools/programme/MBAMM",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2."
+  },
+  "business-management-dfm": {
+    "overview": "This diploma brings accounting and financial management together. Recording a transaction or preparing accounts supplies the information later used to assess budgets and financial decisions.",
+    "studyAreas": [
+      "Bookkeeping and financial statements",
+      "Budgeting",
+      "Understanding business finance",
+      "Interpreting accounting information"
+    ],
+    "careerPaths": [
+      "Accounts support",
+      "Finance administration",
+      "Budgeting support"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: financial management",
+        "url": "https://www.ignou.ac.in/schools/programme/MBAFM",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2."
+  },
+  "business-management-dhm": {
+    "overview": "DITR lists this short hotel-management diploma under business management. It is a separate listing from its DHMCTT hotel-family row; the catalogue does not establish that the two awards are equivalent.",
+    "studyAreas": [
+      "Reception and guest services",
+      "Food and beverage operations",
+      "Accommodation operations",
+      "Basic hotel accounting"
+    ],
+    "careerPaths": [
+      "Guest services",
+      "Hotel operations assistance",
+      "Hospitality administration"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      },
+      {
+        "title": "NCHMCT: front office operations",
+        "url": "https://www.nchm.gov.in/admission/diploma-front-office-operation",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2."
+  },
+  "business-management-dtm": {
+    "overview": "The tourism diploma is the shorter route in the business group. A travel organisation combines knowledge about destinations with practical service work such as planning visits and coordinating suppliers.",
+    "studyAreas": [
+      "Destination knowledge",
+      "Tour planning",
+      "Travel agency operations",
+      "Visitor communication"
+    ],
+    "careerPaths": [
+      "Travel desk assistance",
+      "Tour operations support",
+      "Visitor services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 1 year.",
+    "referenceEligibility": "DITR lists 10+2.",
+    "referenceTopics": [
+      {
+        "period": "IITTM BBA example: first semester",
+        "subjects": [
+          "Introduction to tourism",
+          "Principles of management",
+          "Indian history and communication"
+        ]
+      },
+      {
+        "period": "IITTM BBA example: second semester",
+        "subjects": [
+          "Accounting",
+          "Hospitality and geography",
+          "Environment and events"
+        ]
+      }
+    ]
+  },
+  "business-management-tourism": {
+    "overview": "The BBA in tourism is an undergraduate business route rather than a short tour-planning diploma. IITTM's separate BBA curriculum shows how tourism operations build on management, accounting, geography and communication.",
+    "studyAreas": [
+      "Principles of management",
+      "Tourism geography",
+      "Travel agency and tour operations",
+      "Accounts and communication"
+    ],
+    "careerPaths": [
+      "Travel business administration",
+      "Tour coordination",
+      "Destination services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "Indian Institute of Tourism and Travel Management: tourism and travel BBA syllabus",
+        "url": "https://iittm.ac.in/images/pdf/BBA%20%28T%26T%29%20Syllabus%20-%202024-27%20IITTM%20-JNU.pdf",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent.",
+    "referenceTopics": [
+      {
+        "period": "IITTM BBA example: first semester",
+        "subjects": [
+          "Introduction to tourism",
+          "Principles of management",
+          "Indian history and communication"
+        ]
+      },
+      {
+        "period": "IITTM BBA example: second semester",
+        "subjects": [
+          "Accounting",
+          "Hospitality and geography",
+          "Environment and events"
+        ]
+      }
+    ]
+  },
+  "business-management-pharmaceuticals": {
+    "overview": "This BBA option applies business study to the pharmaceutical sector. NIPER's management department illustrates the distinction between marketing or distribution and the regulated work of preparing or dispensing medicines.",
+    "studyAreas": [
+      "Pharmaceutical markets",
+      "Sales and distribution",
+      "Business operations",
+      "Market research"
+    ],
+    "careerPaths": [
+      "Pharmaceutical sales support",
+      "Market research",
+      "Distribution coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: Business Management",
+        "scope": "DITR"
+      },
+      {
+        "title": "NIPER: pharmaceutical management",
+        "url": "https://www.niper.gov.in/departments/pharmaceutical-management",
+        "scope": "reference"
+      }
+    ],
+    "note": "Study examples and possible fields of work are provided for comparison. They do not establish DITR's semester syllabus, affiliations, current intake or placement.",
+    "referenceDuration": "DITR lists 3 years.",
+    "referenceEligibility": "DITR lists 10+2 or equivalent."
+  }
+}

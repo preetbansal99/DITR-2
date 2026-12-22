@@ -1,0 +1,19 @@
+# DITR-2 Educaare reference (new design)
+
+The original v19 guidance below is retained as historical context, not a constraint that overrides the new visual brief. DITR-2 uses Educaare reference structure: charcoal #12161A, warm ivory #FAF7EF, crimson #CF102D, body #3B3B3B, white, and Roboto Condensed/Roboto typography where locally available. Preserve original DITR factual content, official logo, routes and learning safeguards.
+
+# DITR design and implementation rules
+
+**Design stance:** editorial programme prospectus. Make it easy to go from institute → field → individual course → official source. The institute guide and the student learning area share one DITR identity. Programme discovery, study and admissions remain separate actions; do not invent student authentication, enrolment, clinic training, or a payment flow.
+
+- **Reference evidence:** `qa/REFERENCE-DESIGN.md` records the observed AI High School routes, style values and interactions. Apply the structural blueprint; do not adopt its identity, assets, text, faculty, results, schedules or testimonials. `source/build.py` defines all shared templates and component composition.
+- **Hierarchy:** Home has 11 ordered sections; mix immersive photography with quiet typographic sections. Eight primary navigation destinations, including Student learning at `/learn/`. Five DITR disciplines, then actual course listings; journal indexed independently by topic. Keep a separate contact, admissions and two legal views.
+- **Typography:** Jost regular uppercase display, Inter body, Martian Mono index labels; all served locally. Hero display 88px desktop, 68px tablet, 40px base compact; 0.92 line height. Body type remains readable, not decorative.
+- **Surfaces:** cobalt `#0d6adc`, deep navy `#010916`, paper `#f7f7f7`, cool pale `#eef1f5`. One strong surface or image rather than stacked boilerplate cards. Desktop gutters ~20px; breakpoints at 810px and 1200px. Programme index uses a rule-separated table and image-on-hover. Keep supplementary content usable without hover.
+- **Motion:** hero art scale 1.08→1 over 2.4s, heading stagger with 48px lift and soft focus. Supporting copy 0.8s after 0.5s, CTAs 0.8s after 0.65s. Ease `cubic-bezier(.22,1,.36,1)`. Compact headings show immediately. Sticky method cards and drag gallery have flat/reduced-motion alternatives. No scroll hijacking or compulsory cursor effects.
+- **Truthful content:** `source/ditr-content.json` keeps original source URLs and course tables; `source/ditr-content-enriched.json` paraphrases available course/journal texts. Keep unverified and missing facts out of the page. Numbers count archive entries only. The original generated illustrations are illustrative, not verified people or facilities.
+- **Test:** keyboard menu and tabs, mobile menu, filters, related stories, official links, reduced motion, all route families at 375/390/768/810/1024/1440px. Keep the enquiry local-only unless an independently approved backend is introduced. Build and self-host commands: see `README.md`.
+
+## Programme UI refinement (v19)
+- The institute programme directory is a compact cobalt header with five real field links, followed by a searchable index of native collapsible groups and compact rows. Field pages reuse the same presentation. Every entry exists as a direct static link; options follow their parent where possible. The count is catalogue entries, not unique qualifications. Search automatically opens matching groups; clearing restores the previous disclosure state. Filters only appear with JS; native browsing remains.
+- Course guides share the DITR cobalt cover, breadcrumb, compact on-page navigation and readable ruled editorial chapters. Keep previously published fees separate from current admissions terms, outside-reference facts labelled, and all old #section-* anchors. Scope visual changes to programmes; preserve marketing and student-player animation systems.

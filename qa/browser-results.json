@@ -1,0 +1,169 @@
+{
+  "total": 40,
+  "passed": 40,
+  "routesChecked": 217,
+  "results": [
+    {
+      "check": "Hero renders and local fonts load",
+      "pass": true
+    },
+    {
+      "check": "Menu opens seven visible links",
+      "pass": true
+    },
+    {
+      "check": "Menu Escape returns focus",
+      "pass": true
+    },
+    {
+      "check": "Field guide opens",
+      "pass": true
+    },
+    {
+      "check": "Field guide closes",
+      "pass": true
+    },
+    {
+      "check": "Gallery next moves cards",
+      "pass": true
+    },
+    {
+      "check": "Audience + next selects proper text",
+      "pass": true
+    },
+    {
+      "check": "FAQ expands",
+      "pass": true
+    },
+    {
+      "check": "Observed counters settle to factual values",
+      "pass": true
+    },
+    {
+      "check": "Incoming field links preselect correctly",
+      "pass": true
+    },
+    {
+      "check": "Private checklist shows user input locally",
+      "pass": true
+    },
+    {
+      "check": "Every indexed course has one distinct clickable entry",
+      "pass": true
+    },
+    {
+      "check": "Original official wordmark decodes in the header and footer",
+      "pass": true
+    },
+    {
+      "check": "DMLT abbreviation finds its course",
+      "pass": true
+    },
+    {
+      "check": "Course finder filters by text",
+      "pass": true
+    },
+    {
+      "check": "Course finder filters by discipline",
+      "pass": true
+    },
+    {
+      "check": "Clear empty state",
+      "pass": true
+    },
+    {
+      "check": "Real DMLT curriculum periods available",
+      "pass": true
+    },
+    {
+      "check": "Curriculum expands to real source topics",
+      "pass": true
+    },
+    {
+      "check": "Journal category filters articles",
+      "pass": true
+    },
+    {
+      "check": "Article has related links",
+      "pass": true
+    },
+    {
+      "check": "Article direct route loads",
+      "pass": true
+    },
+    {
+      "check": "Visitors can open a named specialisation from its parent course",
+      "pass": true
+    },
+    {
+      "check": "Specialisation has eight documented second-year subjects",
+      "pass": true
+    },
+    {
+      "check": "Historical MBA URL resolves to its course",
+      "pass": true
+    },
+    {
+      "check": "Conflicting historical GNM duration is flagged",
+      "pass": true
+    },
+    {
+      "check": "Official D.Pharm artwork renders",
+      "pass": true
+    },
+    {
+      "check": "Verified office contact channels render",
+      "pass": true
+    },
+    {
+      "check": "Published facilities are listed conditionally",
+      "pass": true
+    },
+    {
+      "check": "Legal document switch works",
+      "pass": true
+    },
+    {
+      "check": "All 217 directory paths resolve with one heading",
+      "pass": true
+    },
+    {
+      "check": "No horizontal overflow on any route at 1440px",
+      "pass": true
+    },
+    {
+      "check": "Representative route families fit 375px",
+      "pass": true
+    },
+    {
+      "check": "Representative route families fit 390px",
+      "pass": true
+    },
+    {
+      "check": "Representative route families fit 768px",
+      "pass": true
+    },
+    {
+      "check": "Representative route families fit 810px",
+      "pass": true
+    },
+    {
+      "check": "Representative route families fit 1024px",
+      "pass": true
+    },
+    {
+      "check": "Mobile menu navigates and dismisses",
+      "pass": true
+    },
+    {
+      "check": "Reduced motion disables animation",
+      "pass": true
+    },
+    {
+      "check": "No browser console errors, page errors or 4xx resource responses",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "errors": []
+}

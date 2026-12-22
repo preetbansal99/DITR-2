@@ -1,0 +1,335 @@
+{
+  "bachelor-of-arts-ba": {
+    "questions": [
+      {
+        "question": "Which subjects can I combine in a distance BA?",
+        "answer": "DITR’s BA guide lists Hindi, English, Political Science, Economics, Sociology and Mathematics. It does not confirm that any three can be combined in a current intake. Ask the awarding university for its subject-combination table before choosing electives."
+      },
+      {
+        "question": "How do I check who will issue the BA degree?",
+        "answer": "Match the university, BA programme, admission session and mode in the UGC Distance Education Bureau list. DITR’s listing is not an admission letter or proof that its Delhi office awards the degree."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Bachelor of Arts",
+        "url": "https://ditrindia.com/bachelor-of-arts-ba/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      },
+      {
+        "title": "UGC DEB: checking ODL and online admissions",
+        "url": "https://deb.ugc.ac.in/FAQ",
+        "scope": "National student guidance; not a DITR appointment or recognition."
+      }
+    ]
+  },
+  "bachelor-of-arts-in-journalism-and-mass-communication": {
+    "questions": [
+      {
+        "question": "Can I study the journalism BA entirely from home?",
+        "answer": "The listing sits under Distance Courses, but its own course description refers to full-time attendance. Neither confirms a fully online intake. Ask for the university’s written mode, practical-work schedule and exam locations before applying."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: BA Journalism and Mass Communication",
+        "url": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "bachelor-of-library-and-information-science-blis": {
+    "questions": [
+      {
+        "question": "Can I start BLIS straight after Class 12?",
+        "answer": "Do not assume so from the word ‘Bachelor’. IGNOU’s BLIS, for example, requires a prior bachelor’s degree; its entry routes also consider marks, a library-science diploma or relevant experience. Check the awarding university’s own route and admission session."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Bachelor of Library and Information Science",
+        "url": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU BLIS",
+        "url": "https://www.ignou.ac.in/schools/programme/BLIS",
+        "scope": "An example of one university's BLIS eligibility; not DITR's requirements."
+      }
+    ]
+  },
+  "bachelor-of-business-administration-bba": {
+    "questions": [
+      {
+        "question": "Would a BBA suit me better than B.Com?",
+        "answer": "DITR’s BBA guide focuses on managing a business: marketing, organisational behaviour, budgeting and business law. Its B.Com guide emphasises accounting, audit and taxation. Compare the actual university papers in each programme rather than choosing by the name alone."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Bachelor of Business Administration",
+        "url": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "DITR: Bachelor of Commerce",
+        "url": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+        "scope": "First-party subject outline used for the course comparison."
+      }
+    ]
+  },
+  "bachelor-of-commerce-b-com": {
+    "questions": [
+      {
+        "question": "Do I need Class 12 Commerce for this B.Com?",
+        "answer": "The DITR B.Com guide lists Class 12 Commerce. That describes its published guide, not a rule for all distance B.Com degrees or a confirmed current intake. Ask the awarding university whether your stream and subjects are accepted for the exact programme."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Bachelor of Commerce",
+        "url": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "bachelor-of-commerce-honors": {
+    "questions": [
+      {
+        "question": "How does B.Com (Honours) differ from the general B.Com listed here?",
+        "answer": "DITR’s Honours guide lists economics, accountancy, statistics and indirect tax. Ask for the university’s Honours paper list, credit total and exact award title; a listing for general B.Com does not establish recognition for the Honours route."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Bachelor of Commerce (Honours)",
+        "url": "https://ditrindia.com/bachelor-of-commerce-honors/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "master-of-business-administration": {
+    "questions": [
+      {
+        "question": "Is the distance MBA the same as a classroom or an online MBA?",
+        "answer": "The modes are distinct. Verify the awarding university, MBA title, mode and admission session in the UGC DEB directory. Its equivalence provisions apply to awards meeting the stated conditions; a course catalogue or university logo alone does not establish those conditions."
+      },
+      {
+        "question": "How can I confirm the MBA specialisation before I pay?",
+        "answer": "DITR publishes example curriculum and specialisation tables. Get the current university prospectus naming your specialisation, fee period, examinations and degree title, then confirm the university accepts the application directly."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Master of Business Administration",
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      },
+      {
+        "title": "UGC DEB: checking ODL and online admissions",
+        "url": "https://deb.ugc.ac.in/FAQ",
+        "scope": "National student guidance; not a DITR appointment or recognition."
+      },
+      {
+        "title": "DITR MBA curriculum page",
+        "url": "https://ditrindia.com/mba/",
+        "scope": "Historic first-party curriculum description, not evidence of an active distance intake."
+      }
+    ]
+  },
+  "master-of-arts-ma": {
+    "questions": [
+      {
+        "question": "Does enrolling in ‘MA’ let me take any specialisation?",
+        "answer": "Not necessarily. The catalogue names subjects such as Hindi, English, History, Economics and Political Science. Ask for the exact MA title and subject prerequisites for the intake, then match the subject and mode to the university’s recognised offering."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Master of Arts",
+        "url": "https://ditrindia.com/master-of-arts-ma/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "master-of-library-and-information-science-mlis": {
+    "questions": [
+      {
+        "question": "Will a BA or B.Com alone qualify me for MLIS?",
+        "answer": "Not for every university. For example, IGNOU’s MLIS requires a BLIS or equivalent library qualification. If you hold a different degree, obtain the awarding university’s written equivalence decision instead of assuming any bachelor’s degree qualifies."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Master of Library and Information Science",
+        "url": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU MLIS",
+        "url": "https://www.ignou.ac.in/schools/programme/MLIS",
+        "scope": "An example of one university's postgraduate library degree; not a DITR partner claim."
+      }
+    ]
+  },
+  "master-of-arts-in-home-science": {
+    "questions": [
+      {
+        "question": "How much practical attendance does the Home Science MA require?",
+        "answer": "DITR’s description mentions food preservation, storage and quality management but does not establish the current supervised practical schedule or its location. Ask the university for compulsory practical days, exam venues and any additional charges before choosing distance study."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA Home Science",
+        "url": "https://ditrindia.com/master-of-arts-in-home-science/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "ma-in-journalism-and-mass-communication": {
+    "questions": [
+      {
+        "question": "Is the journalism MA only written assignments?",
+        "answer": "Not necessarily. IGNOU’s programme, for example, has print, audiovisual and digital-media practicals. Ask the university offering your intake what projects you submit, what equipment you need and whether any work is assessed in person."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA Journalism and Mass Communication",
+        "url": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU MA Journalism and Mass Communication",
+        "url": "https://www.ignou.ac.in/schools/programme/MAJMC",
+        "scope": "University programme example; its practical units do not prove DITR curriculum or facilities."
+      }
+    ]
+  },
+  "master-of-commerce-m-com": {
+    "questions": [
+      {
+        "question": "Do I need a B.Com to enter an M.Com?",
+        "answer": "It depends on the university. IGNOU’s ODL M.Com accepts graduation in any discipline. That does not establish entry to a DITR-listed route; match the awarding university’s current eligibility to your transcript."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Master of Commerce",
+        "url": "https://ditrindia.com/master-of-commerce-m-com/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU M.Com (ODL)",
+        "url": "https://www.ignou.ac.in/schools/programme/MCOM",
+        "scope": "University example only; not a DITR award or offer."
+      }
+    ]
+  },
+  "master-of-arts-in-public-administration": {
+    "questions": [
+      {
+        "question": "What would I study in Public Administration, rather than an MBA?",
+        "answer": "Public Administration examines how government institutions and policy work. For example, IGNOU lists State, Society and Public Administration and Public Policy and Analysis, whereas DITR’s MBA guide focuses on running organisations. Use the awarding university’s syllabus for the exact papers."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA Public Administration",
+        "url": "https://ditrindia.com/master-of-arts-in-public-administration/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU MA Public Administration",
+        "url": "https://www.ignou.ac.in/schools/programme/MPA",
+        "scope": "University syllabus example only; not a joint programme or a hiring qualification."
+      },
+      {
+        "title": "DITR MBA curriculum page",
+        "url": "https://ditrindia.com/mba/",
+        "scope": "Historic first-party curriculum description, not evidence of an active distance intake."
+      }
+    ]
+  },
+  "master-of-arts-in-buddhist-studies": {
+    "questions": [
+      {
+        "question": "Does Buddhist Studies focus on religion, languages or research?",
+        "answer": "DITR’s guide describes Buddhist history, canonical writings, ethics and research. It does not establish a particular language prerequisite or dissertation for a current intake. Ask the university which texts and languages are taught and how final work is assessed."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA Buddhist Studies",
+        "url": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "UGC DEB programme list",
+        "url": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "scope": "Check exact higher educational institution, title, mode and academic session."
+      }
+    ]
+  },
+  "master-of-arts-in-education": {
+    "questions": [
+      {
+        "question": "Is an MA in Education the same as a B.Ed for a teaching job?",
+        "answer": "No. An MA in Education is an academic master’s; for example, IGNOU’s programme includes education research and a dissertation. Do not assume it replaces a teacher-training qualification. Check the specific teaching post’s requirements and the applicable NCTE notification."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA Education",
+        "url": "https://ditrindia.com/master-of-arts-in-education/",
+        "scope": "First-party catalogue description, not proof of current university or centre authorisation."
+      },
+      {
+        "title": "IGNOU MA Education (ODL)",
+        "url": "https://www.ignou.ac.in/schools/programme/MAEDU",
+        "scope": "Example of academic programme and dissertation; no link to DITR is implied."
+      },
+      {
+        "title": "NCTE: minimum qualifications of teachers",
+        "url": "https://web.ncte.gov.in/page/minimum-qualifications-of-teachers",
+        "scope": "Teacher qualification notification index; check the vacancy-specific and current rules."
+      }
+    ]
+  }
+}

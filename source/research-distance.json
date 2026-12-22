@@ -1,0 +1,1189 @@
+{
+  "bachelor-of-arts-ba": {
+    "overview": "Students choose among six electives. Language work emphasises reading and writing; subjects such as politics, economics and sociology develop different ways of examining society.",
+    "studyAreas": [
+      "Hindi",
+      "English",
+      "Political science",
+      "Economics",
+      "Sociology",
+      "Mathematics"
+    ],
+    "careerPaths": [
+      "Editorial and content work",
+      "Sales and business support",
+      "Further study in a chosen arts subject"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-arts-ba/",
+        "title": "DITR: Bachelor of Arts (BA)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years; maximum completion period listed as 6 years",
+    "referenceEligibility": "Class 12 or equivalent",
+    "referenceTopics": [
+      {
+        "period": "Listed BA electives (no year order published)",
+        "subjects": [
+          "Hindi",
+          "English",
+          "Political science",
+          "Economics",
+          "Sociology",
+          "Mathematics"
+        ]
+      }
+    ]
+  },
+  "bachelor-of-arts-in-journalism-and-mass-communication": {
+    "overview": "The archived DITR introduction connects reporting and media writing to communication inside organisations. Subharti’s reference programme also discusses how news and visual media reach an audience.",
+    "studyAreas": [
+      "Reporting",
+      "Media writing",
+      "Mass communication",
+      "Public relations"
+    ],
+    "careerPaths": [
+      "Feature writing and reporting",
+      "Copy and video editing",
+      "Media production"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-arts-in-journalism-and-mass-communication/",
+        "title": "DITR: Bachelor of Arts in Journalism and Mass Communication",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://subhartidde.com/programme/bachelor-of-arts-jmc",
+        "title": "Subharti Directorate of Distance Education: BA in Journalism and Mass Communication (reference programme)",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "Subharti reference: 3 years, with up to 6 years for completion; not a DITR admission term.",
+    "referenceEligibility": "Subharti reference: Class 12 or equivalent; DITR-specific requirements remain unverified.",
+    "note": "Duration and entry requirements not recovered from the programme page."
+  },
+  "bachelor-of-library-and-information-science-blis": {
+    "overview": "Library staff need to make an item findable as well as preserve it. This overview connects indexing and information organisation with the management of physical and digital collections.",
+    "studyAreas": [
+      "Indexing",
+      "Information organisation",
+      "Collection preservation",
+      "Library databases"
+    ],
+    "careerPaths": [
+      "Library assistance",
+      "Records management",
+      "Reference and collection services"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-library-and-information-science-blis/",
+        "title": "DITR: Bachelor of Library and Information Science (BLIS)",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.ignou.ac.in/schools/programme/BLIS",
+        "title": "IGNOU: Bachelor of Library and Information Science (reference programme)",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "IGNOU reference: 1–2 years. The DITR page contradicts itself on length.",
+    "referenceEligibility": "Graduation from a recognised university",
+    "note": "The introduction describes four years, but the duration section states one to two; no definitive duration shown."
+  },
+  "bachelor-of-business-administration-bba": {
+    "overview": "The course relates management decisions to costs, demand and how people behave in organisations. Listed areas range from budgeting and business law to marketing and strategic planning.",
+    "studyAreas": [
+      "Strategic planning",
+      "Managerial economics",
+      "Budgeting and costing",
+      "Business law",
+      "Marketing"
+    ],
+    "careerPaths": [
+      "Business development and sales",
+      "Marketing operations",
+      "Human resources"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-business-administration-bba/",
+        "title": "DITR: Bachelor of Business Administration (BBA)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years; maximum completion period listed as 6 years",
+    "referenceEligibility": "Class 12 or equivalent"
+  },
+  "bachelor-of-commerce-b-com": {
+    "overview": "Learn how organisations record transactions, examine accounts and understand economic and tax decisions. This is DITR’s distance-category entry, distinct from its traditional B.Com guide.",
+    "studyAreas": [
+      "Accounting",
+      "Auditing",
+      "Taxation",
+      "Economics",
+      "Business administration"
+    ],
+    "careerPaths": [
+      "Banking operations",
+      "Insurance and finance",
+      "Tax and accounts work"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-commerce-b-com/",
+        "title": "DITR: Bachelor of Commerce (B.Com)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years; maximum completion period listed as 6 years",
+    "referenceEligibility": "Class 12 with Commerce"
+  },
+  "bachelor-of-commerce-honors": {
+    "overview": "The honours overview puts more emphasis on using statistics and business arithmetic alongside accounting, commerce and indirect tax.",
+    "studyAreas": [
+      "Accounting",
+      "Economics",
+      "Statistics",
+      "Indirect taxation",
+      "Business arithmetic"
+    ],
+    "careerPaths": [
+      "Accounting and financial services",
+      "Banking and insurance",
+      "Taxation"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/bachelor-of-commerce-honors/",
+        "title": "DITR: Bachelor of Commerce (Honors)",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years; maximum completion period listed as 6 years",
+    "referenceEligibility": "Class 12 with Commerce"
+  },
+  "master-of-business-administration": {
+    "overview": "The MBA curriculum begins with management, finance, people, markets and quantitative decisions before students study a specialisation. Nine Year 2 subject tables were located; international business is named separately but has no comparable table.",
+    "studyAreas": [
+      "Management practice",
+      "Marketing and finance",
+      "Operations",
+      "Research and quantitative decision-making",
+      "Strategy"
+    ],
+    "careerPaths": [
+      "Business operations",
+      "Marketing and people management",
+      "Management analysis"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: Master of Business Administration",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA curriculum and year-by-year specialisation tables",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s MBA curriculum lists a 2-year minimum; the maximum differs between DITR pages (4 or 5 years).",
+    "referenceEligibility": "Graduation in any discipline, according to DITR’s MBA curriculum table.",
+    "note": "The exact MBA curriculum table and distance overview disagree on the maximum completion period. Nine specialisations have a separate curriculum table; International Business is listed in DITR’s business-management table. No current intake has been confirmed.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA curriculum",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      }
+    ]
+  },
+  "master-of-arts-ma": {
+    "overview": "Graduate-level discussion and analysis are organised around a selected subject. The distance MA guide lists seven elective choices across languages, humanities, social science and mathematics.",
+    "studyAreas": [
+      "Hindi",
+      "English",
+      "History",
+      "Sociology",
+      "Economics",
+      "Mathematics",
+      "Political science"
+    ],
+    "careerPaths": [
+      "Publishing and content work",
+      "Social research",
+      "Further subject-specific graduate study"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-arts-ma/",
+        "title": "DITR: Master of Arts (MA)",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/ma/",
+        "title": "DITR: MA",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "The DITR traditional MA guide references graduation in a relevant subject. The distance page has a wording error; confirm the distance entry criteria.",
+    "note": "The general MA eligibility paragraph names MA in Education instead; check the requirement for the intended subject.",
+    "referenceTopics": [
+      {
+        "period": "Listed MA electives (no year order published)",
+        "subjects": [
+          "Hindi",
+          "English",
+          "History",
+          "Sociology",
+          "Economics",
+          "Mathematics",
+          "Political science"
+        ]
+      }
+    ]
+  },
+  "master-of-library-and-information-science-mlis": {
+    "overview": "This distance-category guide discusses designing systems to organise information and make collections accessible. It connects that work to the administration of libraries and preservation of knowledge.",
+    "studyAreas": [
+      "Knowledge organisation",
+      "Library administration",
+      "Preservation",
+      "Information analysis"
+    ],
+    "careerPaths": [
+      "Academic or specialist libraries",
+      "Reference services",
+      "Information architecture"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-library-and-information-science-mlis/",
+        "title": "DITR: Master of Library and Information Science (MLIS)",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: grouped information-technology options",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.ignou.ac.in/schools/programme/MLIS",
+        "title": "IGNOU: Master of Library and Information Science (reference programme)",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "1 year; maximum completion period listed as 2 years",
+    "referenceEligibility": "IGNOU reference: a BLIS degree or equivalent; not confirmation of DITR admission terms.",
+    "note": "The distance page lists general graduation, while the grouped IT page specifies a library-science degree. Confirm the exact pathway before applying."
+  },
+  "master-of-arts-in-home-science": {
+    "overview": "DITR describes how food and plant products are prepared, preserved and assessed for quality. It places these topics alongside sustainable household and resource choices.",
+    "studyAreas": [
+      "Food preservation",
+      "Quality management",
+      "Plant storage",
+      "Sustainable living"
+    ],
+    "careerPaths": [
+      "Food production and preservation",
+      "Resource management",
+      "Teaching and research (subject to qualifications)"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-arts-in-home-science/",
+        "title": "DITR: Master of Arts in Home Science",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "Graduation from a recognised university"
+  },
+  "ma-in-journalism-and-mass-communication": {
+    "overview": "Compare print, audio-visual and internet reporting, and learn how editing, writing and photography affect the way a story is understood.",
+    "studyAreas": [
+      "Reporting and writing",
+      "Editing",
+      "Photography",
+      "Print, broadcast and digital media"
+    ],
+    "careerPaths": [
+      "Journalism and broadcast production",
+      "Public relations",
+      "Digital content and social media"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/ma-in-journalism-and-mass-communication/",
+        "title": "DITR: MA in Journalism and Mass Communication",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "Graduation from a recognised university",
+    "note": "The guide mentions a percentage in the introduction but not the formal eligibility section. No universal percentage or entrance-test rule is asserted."
+  },
+  "master-of-commerce-m-com": {
+    "overview": "DITR lists M.Com as a distance option. For a concrete example of the subject mix, IGNOU’s distance M.Com starts with business environment, organisational behaviour, management accounting and managerial economics. This is a separate university curriculum, not DITR’s syllabus.",
+    "studyAreas": [
+      "Organisational behaviour",
+      "Business environment",
+      "Management accounting",
+      "Managerial economics"
+    ],
+    "careerPaths": [
+      "Accounting and financial analysis",
+      "Banking",
+      "Commerce research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-commerce-m-com/",
+        "title": "DITR: Master of Commerce (M.Com)",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.ignou.ac.in/schools/programme/Mcom",
+        "title": "IGNOU: Master of Commerce (reference programme)",
+        "scope": "reference"
+      },
+      {
+        "url": "https://ditrindia.com/m-com/",
+        "title": "DITR: M.Com",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "IGNOU reference: 24–48 months; DITR distance-course terms not verified.",
+    "referenceEligibility": "IGNOU reference: graduation in any discipline; DITR distance-course terms not verified.",
+    "note": "Only the distance catalogue title and hierarchy were recovered; do not infer a duration, syllabus, or entry requirements from the traditional M.Com page.",
+    "referenceTopics": [
+      {
+        "period": "Reference only · IGNOU semester 1 examples",
+        "subjects": [
+          "Organisational behaviour",
+          "Business environment",
+          "Accounting for management decisions",
+          "Managerial economics"
+        ]
+      }
+    ]
+  },
+  "master-of-arts-in-public-administration": {
+    "overview": "Studies how public institutions organise work, make decisions and address social issues. The overview connects administrative research with communication, leadership and public-service problem-solving.",
+    "studyAreas": [
+      "Government institutions",
+      "Public administration",
+      "Research and communication"
+    ],
+    "careerPaths": [
+      "Administrative work",
+      "Management analysis",
+      "Public-sector research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-arts-in-public-administration/",
+        "title": "DITR: Master of Arts in Public Administration",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "Graduation from a recognised university"
+  },
+  "master-of-arts-in-buddhist-studies": {
+    "overview": "Examines Buddhist traditions through their history, canonical texts and contemporary practices. Methods include historical and literary analysis as well as studying communities in context.",
+    "studyAreas": [
+      "Buddhist texts and history",
+      "Ethics",
+      "Literary analysis",
+      "Ethnographic research"
+    ],
+    "careerPaths": [
+      "Historical and religious-studies research",
+      "Translation",
+      "Teaching (separate qualifications may apply)"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-arts-in-buddhist-studies/",
+        "title": "DITR: Master of Arts in Buddhist Studies",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "Graduation from a recognised university",
+    "note": "One sentence calls this an undergraduate course, contradicting the title and graduation prerequisite; degree level is not inferred from that sentence."
+  },
+  "master-of-arts-in-education": {
+    "overview": "The programme overview brings educational research together with pedagogy, teaching methods and educational technology. It also discusses leadership in educational settings.",
+    "studyAreas": [
+      "Pedagogy",
+      "Teaching strategies",
+      "Educational technology",
+      "Education research"
+    ],
+    "careerPaths": [
+      "Education programme administration",
+      "Teacher development",
+      "Education research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/master-of-arts-in-education/",
+        "title": "DITR: Master of Arts in Education",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years; maximum completion period listed as 4 years",
+    "referenceEligibility": "Graduation from a recognised university",
+    "note": "This is an academic MA; no automatic teaching licence or appointment is implied."
+  },
+  "ba": {
+    "overview": "The traditional BA guide describes a major plus supporting subjects, with emphasis on reasoning, writing and presentation. Possible disciplines extend from history and languages to philosophy, psychology and media.",
+    "studyAreas": [
+      "Languages and literature",
+      "History and politics",
+      "Philosophy and psychology",
+      "Media and communication"
+    ],
+    "careerPaths": [
+      "Publishing and media",
+      "Communications and public relations",
+      "Non-profit and community work"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/ba/",
+        "title": "DITR: BA",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years (6 semesters)",
+    "referenceEligibility": "Class 12 or equivalent, any stream"
+  },
+  "b-com": {
+    "overview": "This traditional course guide connects commercial decisions with management, business analysis and entrepreneurial thinking. It points to postgraduate commerce and professional study as distinct next steps.",
+    "studyAreas": [
+      "Commercial decision-making",
+      "Management",
+      "Business analysis"
+    ],
+    "careerPaths": [
+      "Commerce and business operations",
+      "Financial services",
+      "Accounting or further professional study"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/b-com/",
+        "title": "DITR: B.Com",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "3 years (typically 6 semesters)",
+    "referenceEligibility": "Class 12 or equivalent"
+  },
+  "ma": {
+    "overview": "The traditional MA combines specialist reading, seminars and research methods. The DITR guide gives examples in literature, history, social science and philosophy; thesis requirements depend on the awarding institution.",
+    "studyAreas": [
+      "Literature and languages",
+      "Social sciences",
+      "Research methods",
+      "Electives"
+    ],
+    "careerPaths": [
+      "Subject research",
+      "Publishing and translation",
+      "Policy analysis"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/ma/",
+        "title": "DITR: MA",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years (4 semesters)",
+    "referenceEligibility": "Graduation in a relevant or allied subject"
+  },
+  "m-com": {
+    "overview": "The traditional M.Com guide links advanced business accounts and tax to managerial economics, corporate law and financial decision-making. Some pathways add research projects.",
+    "studyAreas": [
+      "Advanced accounting",
+      "Managerial economics",
+      "Financial management",
+      "Taxation",
+      "Business law"
+    ],
+    "careerPaths": [
+      "Financial analysis",
+      "Accounting and taxation",
+      "Banking"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/m-com/",
+        "title": "DITR: M.Com",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "2 years (4 semesters)",
+    "referenceEligibility": "Bachelor’s degree; commerce or a related background is indicated"
+  },
+  "mlisc": {
+    "overview": "Study the organisation of knowledge through metadata and classification, its discovery in databases and its use in digital libraries. Research methods and a major project appear in DITR’s general guide.",
+    "studyAreas": [
+      "Classification and metadata",
+      "Information retrieval",
+      "Digital libraries",
+      "Library management",
+      "Research methods"
+    ],
+    "careerPaths": [
+      "Digital library services",
+      "Information retrieval and reference",
+      "Library administration"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mlisc/",
+        "title": "DITR: MLISC",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/information-techonology/",
+        "title": "DITR: grouped information-technology options",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://www.ignou.ac.in/schools/programme/MLIS",
+        "title": "IGNOU: Master of Library and Information Science (reference programme)",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "DITR’s general guide gives 2 years as a campus example and 1–2 for some distance options. IGNOU’s separate distance programme lists 1–2 years.",
+    "referenceEligibility": "Forms of entry differ: DITR’s grouped table specifies B.Lib/BLISc; IGNOU independently requires a BLIS or equivalent.",
+    "note": "The guide describes different regular and distance lengths and admits a broader set of graduates than the grouped table, which specifies B.Lib/BLISc. Confirm the intended pathway."
+  },
+  "pdjmc": {
+    "overview": "The diploma guide follows a story through reporting, editing and publication in print, broadcast and digital media. It also describes media production and communication work in public relations.",
+    "studyAreas": [
+      "Reporting and editing",
+      "Broadcast and online journalism",
+      "Multimedia production",
+      "Public relations"
+    ],
+    "careerPaths": [
+      "Reporting and editing",
+      "Broadcast production",
+      "Public relations and digital communications"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/pdjmc/",
+        "title": "DITR: PDJMC",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "1 year (typically 2 semesters in the guide)",
+    "referenceEligibility": "Bachelor’s degree in any discipline"
+  },
+  "master-of-business-administration-human-resource-management": {
+    "overview": "How should an organisation plan its workforce and reward its staff? DITR’s specialist work connects those decisions with industrial relations, organisational change and staff development.",
+    "studyAreas": [
+      "Workforce planning",
+      "Labour relations",
+      "Organisational change",
+      "Training and development",
+      "Performance and pay",
+      "Personnel management"
+    ],
+    "careerPaths": [
+      "HR operations",
+      "Training and development",
+      "Compensation and benefits"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Human Resource Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Human Resource Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Workforce planning",
+          "Labour relations",
+          "Organisational change",
+          "Training and development",
+          "Performance and pay",
+          "Personnel management"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-marketing-management": {
+    "overview": "The marketing table links customer research to decisions about products, brands, sales and advertising. It distinguishes services and rural markets from international marketing.",
+    "studyAreas": [
+      "Advertising and sales",
+      "Services marketing",
+      "Customer research",
+      "International markets",
+      "Rural markets",
+      "Product and brand strategy"
+    ],
+    "careerPaths": [
+      "Brand and product marketing",
+      "Sales operations",
+      "Market research"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Marketing Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Marketing Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Advertising and sales",
+          "Services marketing",
+          "Customer research",
+          "International markets",
+          "Rural markets",
+          "Product and brand strategy"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-operations-management": {
+    "overview": "Focuses on how materials and products move through a business, from production planning and quality decisions to logistics and supply-chain coordination.",
+    "studyAreas": [
+      "Production planning",
+      "Quality management",
+      "Logistics",
+      "Supply chains",
+      "Technology and innovation",
+      "Materials management"
+    ],
+    "careerPaths": [
+      "Production planning",
+      "Supply-chain operations",
+      "Quality coordination"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Operations Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Operations Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Production planning",
+          "Quality management",
+          "Logistics",
+          "Supply chains",
+          "Technology and innovation",
+          "Materials management"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-finance-management": {
+    "overview": "The specialist table connects investment and portfolio decisions with corporate restructuring, cross-border finance, insurance risks and tax planning.",
+    "studyAreas": [
+      "Investment and portfolio analysis",
+      "Corporate restructuring",
+      "Financial services",
+      "International finance",
+      "Insurance risk",
+      "Tax planning"
+    ],
+    "careerPaths": [
+      "Investment analysis",
+      "Corporate finance operations",
+      "Risk management"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Finance Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Finance Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Investment and portfolio analysis",
+          "Corporate restructuring",
+          "Financial services",
+          "International finance",
+          "Insurance risk",
+          "Tax planning"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-retail-management": {
+    "overview": "Looks at running stores and shopping centres, building retail brands and coordinating stock and customer relationships across a retail business.",
+    "studyAreas": [
+      "Store and mall operations",
+      "Risk management",
+      "Retail logistics",
+      "Customer relationships",
+      "Retail branding",
+      "Retail strategy"
+    ],
+    "careerPaths": [
+      "Retail operations",
+      "Customer relationship management",
+      "Retail logistics"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Retail Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Retail Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Store and mall operations",
+          "Risk management",
+          "Retail logistics",
+          "Customer relationships",
+          "Retail branding",
+          "Retail strategy"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-hospital-and-healthcare-management": {
+    "overview": "Studies the organisation of a hospital rather than clinical diagnosis. The specialist table covers planning, records, support services, health policy and the legal setting of hospital operations.",
+    "studyAreas": [
+      "Hospital records",
+      "Facilities planning",
+      "Health policy",
+      "Clinical service administration",
+      "Support-service operations",
+      "Hospital law"
+    ],
+    "careerPaths": [
+      "Hospital administration",
+      "Records operations",
+      "Support-services planning"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Hospital and Healthcare Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Hospital and Healthcare Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Hospital records",
+          "Facilities planning",
+          "Health policy",
+          "Clinical service administration",
+          "Support-service operations",
+          "Hospital law"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-tourism-travel-and-hospitality-management": {
+    "overview": "The tourism pathway links hospitality operations to international travel, tourism products and the legal and business environment for visitor services.",
+    "studyAreas": [
+      "Hospitality operations",
+      "International tourism",
+      "Hospitality law",
+      "Tourism principles",
+      "Tourism products",
+      "Tourism business environment"
+    ],
+    "careerPaths": [
+      "Tourism operations",
+      "Hospitality administration",
+      "Tourism product development"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Tourism, Travel and Hospitality Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Tourism, Travel and Hospitality Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Hospitality operations",
+          "International tourism",
+          "Hospitality law",
+          "Tourism principles",
+          "Tourism products",
+          "Tourism business environment"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-information-technology-management": {
+    "overview": "Connects cloud computing, e-commerce and software engineering to managing projects. This pathway covers both information systems and the organisation of software work.",
+    "studyAreas": [
+      "Cloud computing",
+      "E-commerce",
+      "Software engineering",
+      "Project fundamentals",
+      "Project tools"
+    ],
+    "careerPaths": [
+      "IT project coordination",
+      "E-commerce operations",
+      "Information-systems management"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Information Technology Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Information Technology Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Cloud computing",
+          "E-commerce",
+          "Software engineering",
+          "Project fundamentals",
+          "Project tools"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-project-management": {
+    "overview": "Focuses on shaping a project proposal, evaluating its feasibility and then managing the work through delivery. The specialist list includes agile methods and software for project planning.",
+    "studyAreas": [
+      "Project formulation and appraisal",
+      "Agile project delivery",
+      "Planning software",
+      "Proposal writing",
+      "Project fundamentals"
+    ],
+    "careerPaths": [
+      "Project coordination",
+      "Project appraisal",
+      "Delivery planning"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA · Project Management",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/master-of-business-administration/",
+        "title": "DITR: distance MBA overview",
+        "scope": "DITR"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "The career areas are possible directions suggested by the published subjects, not promised placements. Admission conditions belong to the parent MBA, not a separately admitted degree.",
+    "referenceTopics": [
+      {
+        "period": "Year 1 · common MBA topics",
+        "subjects": [
+          "How businesses are managed",
+          "Organisational behaviour",
+          "Financial management and accounting",
+          "Business environment",
+          "Marketing and human resources",
+          "Quantitative decision methods",
+          "Managerial economics",
+          "Operations",
+          "Communication and research methods"
+        ]
+      },
+      {
+        "period": "Year 2 · selected subjects from DITR’s Project Management table",
+        "subjects": [
+          "Business law",
+          "Management information systems",
+          "Project formulation and appraisal",
+          "Agile project delivery",
+          "Planning software",
+          "Proposal writing",
+          "Project fundamentals"
+        ]
+      }
+    ]
+  },
+  "master-of-business-administration-international-business": {
+    "overview": "DITR names International Business as an MBA option but does not supply a separate Year 2 subject table for it. IIFT’s MBA (IB) provides a comparison: international finance, trade documentation, marketing, sourcing and logistics.",
+    "studyAreas": [
+      "Trade documentation",
+      "International marketing",
+      "Global finance",
+      "Cross-border logistics and sourcing"
+    ],
+    "careerPaths": [
+      "Trade operations",
+      "International marketing",
+      "Global sourcing"
+    ],
+    "sources": [
+      {
+        "url": "https://ditrindia.com/business-management/",
+        "title": "DITR: MBA · International Business",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://ditrindia.com/mba/",
+        "title": "DITR: MBA curriculum and year-by-year specialisation tables",
+        "scope": "DITR"
+      },
+      {
+        "url": "https://iift.ac.in/uploads/manage-files/2026/06/brochure.pdf#page=5",
+        "title": "Indian Institute of Foreign Trade: MBA (International Business), course structure, p. 5 (reference only)",
+        "scope": "reference"
+      }
+    ],
+    "referenceDuration": "DITR’s general MBA curriculum lists a 2-year minimum; no separate duration is specified for this pathway.",
+    "referenceEligibility": "The DITR MBA curriculum specifies graduation in any stream; no pathway-specific threshold is confirmed.",
+    "note": "DITR lists this specialisation, but its source MBA curriculum has no International Business Year 2 table. Specialist study areas and career directions are illustrative, drawn from IIFT’s separate curriculum; they are not advertised as DITR modules or placements.",
+    "referenceTopics": [
+      {
+        "period": "Reference only · IIFT MBA (International Business), selected topics",
+        "subjects": [
+          "Trade documentation",
+          "International marketing",
+          "Global finance",
+          "Cross-border logistics and sourcing"
+        ]
+      }
+    ]
+  }
+}

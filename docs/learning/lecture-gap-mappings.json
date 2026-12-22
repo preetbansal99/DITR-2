@@ -1,0 +1,1957 @@
+{
+  "before": {
+    "bmlt": 82,
+    "law": 16
+  },
+  "after": {
+    "bmlt": 177,
+    "law": 21
+  },
+  "added": [
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "21",
+      "title": "Medical Devices Rules: classification, licences, manufacture and sale",
+      "source": "PW Pharma",
+      "url": "https://www.youtube.com/watch?v=UbIabOR2VfI",
+      "details": "India MDR 2017 syllabus overview; check current amendments in the official reading."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "20",
+      "title": "Disaster Management Act and its institutions",
+      "source": "SPM & Research with Dr Rock Britto",
+      "url": "https://www.youtube.com/watch?v=hY1eo21wX_0",
+      "details": "Addresses the 2005 Act and 2025 amendment, authorities, powers and penalties."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "12",
+      "title": "CDSCO and DCGI roles",
+      "source": "Dr. Prashant Aragade",
+      "url": "https://www.youtube.com/watch?v=jtoXPV8qa14",
+      "details": "Short overview of CDSCO responsibilities; pair with the IPC video and official reading."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "12",
+      "title": "What the Indian Pharmacopoeia Commission does",
+      "source": "Indian Pharmacopoeia Commission",
+      "url": "https://www.youtube.com/watch?v=Qu0MT3e5gJc",
+      "details": "Official short explainer on pharmacopoeial and reference standards, not a full chapter."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "1",
+      "title": "Innate and adaptive immunity",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=lK__8p6J5iQ&t=2264s",
+      "details": "Comparison starts at 37:44; not all unit outcomes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "2",
+      "title": "Types of antigens",
+      "source": "MLT Education Point",
+      "url": "https://www.youtube.com/watch?v=8TIADgNnL8s",
+      "details": "Definitions and types; pair with the antibody lesson."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "2",
+      "title": "Antibody structure and classes",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=Oo6VVU5Of6g&t=2041s",
+      "details": "Structure and major antibody classes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "3",
+      "title": "Antigen presentation and cellular immunity",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=W1ULiNfAFw0",
+      "details": "Cellular immunity concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "3",
+      "title": "HLA, MHC and graft rejection",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=XF1ygr4R92Q",
+      "details": "Histocompatibility and clinical context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "5",
+      "title": "Parasites and host relationships",
+      "source": "Dr. Lokender Kumar",
+      "url": "https://www.youtube.com/watch?v=Jetp2iGMaj0",
+      "details": "Introductory host and parasite concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "3",
+      "title": "Classification of anticancer medicines",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=T9EugxK8clk",
+      "details": "Introduces major anticancer medicine classes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "3",
+      "title": "Alkylating medicines in cancer care",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=J8oHmZbGqBs",
+      "details": "Mechanism of one drug class, not the entire unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "4",
+      "title": "Immunosuppressant medicine classes",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=MdWVNt_yxpg",
+      "details": "Covers immunosuppressants within the mixed therapeutic classes unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "5",
+      "title": "Vaccines and active immunity",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=z_ClWEGoC2w",
+      "details": "Vaccine classes and active immunity; antisera are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "4",
+      "title": "CT scanner instrumentation",
+      "source": "NPTEL-NOC IIT Madras",
+      "url": "https://www.youtube.com/watch?v=ZEWM1Si26Iw",
+      "details": "CT scanner components and imaging principles."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "4",
+      "title": "How PET imaging works",
+      "source": "National Institute of Biomedical Imaging and Bioengineering",
+      "url": "https://www.youtube.com/watch?v=GHLBcCv4rqk",
+      "details": "Short overview of PET and its clinical use."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "5",
+      "title": "MRI signal and relaxation",
+      "source": "NPTEL-NOC IIT Madras",
+      "url": "https://www.youtube.com/watch?v=Logf8qqEWYw",
+      "details": "MRI physics; pair with ultrasound and Doppler."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "5",
+      "title": "Ultrasound physics and imaging artefacts",
+      "source": "Tata Memorial Hospital Radiology Department",
+      "url": "https://www.youtube.com/watch?v=YSULDfazw3A",
+      "details": "Ultrasound physics introduction."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "5",
+      "title": "Doppler ultrasound modes",
+      "source": "Radiology Education by Joseph W. Owen, MD",
+      "url": "https://www.youtube.com/watch?v=IAiIHRQkwZs",
+      "details": "Overview of clinical Doppler modes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "1",
+      "title": "Transcription and mRNA processing in Hindi",
+      "source": "Khan Academy India - Hindi medium",
+      "url": "https://www.youtube.com/watch?v=3oKJr7lleag",
+      "details": "Foundational explanation of gene expression."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "1",
+      "title": "Transcription and mRNA processing in English",
+      "source": "Khan Academy",
+      "url": "https://www.youtube.com/watch?v=JQIwwJqF5D0",
+      "details": "English alternative focused on basic gene expression."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "5",
+      "title": "Nucleic acids: DNA and RNA",
+      "source": "Khan Academy India - English",
+      "url": "https://www.youtube.com/watch?v=Ma7qaBsF-H4",
+      "details": "Foundations of DNA and RNA structure, not a diagnostic procedure."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Pathology I",
+      "unit": "5",
+      "title": "How cancer spreads: lung cancer example",
+      "source": "Khan Academy Medicine",
+      "url": "https://www.youtube.com/watch?v=1jLifFl9HLA",
+      "details": "Clinical overview of metastasis; additional cancer biology outcomes are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Clinical Biochemistry",
+      "unit": "5",
+      "title": "Acid–base balance and arterial blood gases",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=Le6jEg9htQ4",
+      "details": "Compensation, with clinical case examples from 20:12."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Clinical Biochemistry",
+      "unit": "5",
+      "title": "Mixed acid–base disorders and blood gas interpretation",
+      "source": "Yashoda Hospitals",
+      "url": "https://www.youtube.com/watch?v=fKvWwVCp7Js",
+      "details": "Advanced case interpretation supplement."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Hospital Infection Management",
+      "unit": "3",
+      "title": "Healthcare-associated infection surveillance",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=Wz1eO4HMe98&t=2407s",
+      "details": "Surveillance section starts around 40:07."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Hospital Infection Management",
+      "unit": "3",
+      "title": "Using antimicrobial resistance surveillance data",
+      "source": "Indian Council of Medical Research",
+      "url": "https://www.youtube.com/watch?v=jFP_0d4WfM8",
+      "details": "Overview of the Indian surveillance network, reporting and trends."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Hospital Infection Management",
+      "unit": "4",
+      "title": "The core elements of antimicrobial stewardship",
+      "source": "Christian Medical College, Vellore",
+      "url": "https://www.youtube.com/watch?v=KWXAcyyXA2s",
+      "details": "Programme strategy and stewardship concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Hospital Infection Management",
+      "unit": "5",
+      "title": "Core components of infection prevention and control programmes",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=LZapz2L6J1Q",
+      "details": "Programme components at national and facility levels."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "1",
+      "title": "Health education methods and evaluation",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=whU1oG1qqUs",
+      "details": "Individual, group and mass methods; planning and evaluation."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "2",
+      "title": "Communication models, feedback and listening",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=qhwYX1k5prc",
+      "details": "Principles and active listening."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "2",
+      "title": "Communication barriers and mass media",
+      "source": "DigiNerve",
+      "url": "https://www.youtube.com/watch?v=mhf54oxw17U",
+      "details": "Communication types and barriers."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "3",
+      "title": "eSanjeevani and telemedicine in India",
+      "source": "Sansad TV",
+      "url": "https://www.youtube.com/watch?v=TQtKDGdGtu8",
+      "details": "Hindi discussion with AIIMS and NITI Aayog experts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "AI and ML-Based Diagnostic Assessments",
+      "unit": "4",
+      "title": "Ethics of AI in healthcare",
+      "source": "National Board of Examinations in Medical Sciences",
+      "url": "https://www.youtube.com/watch?v=IiUERjiAXtQ",
+      "details": "Ethics module for clinical AI."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "AI and ML-Based Diagnostic Assessments",
+      "unit": "4",
+      "title": "Indian regulation and legal questions in healthcare AI",
+      "source": "National Board of Examinations in Medical Sciences",
+      "url": "https://www.youtube.com/watch?v=Ib9Bc1yNyE0",
+      "details": "India-specific FAQ; not legal advice."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "AI and ML-Based Diagnostic Assessments",
+      "unit": "4",
+      "title": "Privacy and trust in clinical AI",
+      "source": "National Board of Examinations in Medical Sciences",
+      "url": "https://www.youtube.com/watch?v=wi4DbR8M89Q",
+      "details": "Governance and privacy concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Haematology and Blood Banking II",
+      "unit": "2",
+      "title": "Haemostasis and haemophilia",
+      "source": "MLT Education Point",
+      "url": "https://www.youtube.com/watch?v=6iRGt8mkF08",
+      "details": "Hindi lecture on clotting and haemophilia; platelet disorders need separate coverage."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "7",
+      "title": "Poisons Act 1919: D.Pharm Chapter 7",
+      "source": "GDC D. Pharm",
+      "url": "https://www.youtube.com/watch?v=25FtbAeoBc8",
+      "details": "ER-2020 law revision and MCQs; use the official Act and rules for current requirements."
+    },
+    {
+      "group": "bmlt",
+      "stage": "8",
+      "subject": "Clinical Endocrinology and Toxicology",
+      "unit": "3",
+      "title": "Hormonal assessment in male infertility",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=Gz_RwDOQZeE",
+      "details": "Clinical assessment of male infertility."
+    },
+    {
+      "group": "bmlt",
+      "stage": "8",
+      "subject": "Clinical Endocrinology and Toxicology",
+      "unit": "3",
+      "title": "FSH, LH and estradiol in infertility assessment",
+      "source": "Dr Abha Majumdar, IVF Specialist",
+      "url": "https://www.youtube.com/watch?v=61q5Si0lfAg",
+      "details": "A clinical example in female infertility, not the entire topic."
+    },
+    {
+      "group": "bmlt",
+      "stage": "8",
+      "subject": "Clinical Endocrinology and Toxicology",
+      "unit": "5",
+      "title": "Introduction to clinical toxicology screening",
+      "source": "Ahmad Khaldun Ismail · Emergency Medicine Seminar Series",
+      "url": "https://www.youtube.com/watch?v=N-nDaxChigQ",
+      "details": "Clinical screening and signs; not guidance for self-treatment."
+    },
+    {
+      "group": "bmlt",
+      "stage": "8",
+      "subject": "Clinical Enzymology and Automation",
+      "unit": "2",
+      "title": "Coenzymes and enzyme kinetics",
+      "source": "PW MedEd",
+      "url": "https://www.youtube.com/watch?v=13xdceZeZYI",
+      "details": "Coenzymes and factors affecting enzyme activity; kinetics at around 1:06:00."
+    },
+    {
+      "group": "bmlt",
+      "stage": "8",
+      "subject": "Clinical Enzymology and Automation",
+      "unit": "2",
+      "title": "International unit and katal in enzyme activity",
+      "source": "Awesome Biochemistry",
+      "url": "https://www.youtube.com/watch?v=wUw8Sp_pag8",
+      "details": "Explains units of activity; assay interpretation is separate."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "12",
+      "title": "Chapter 12: Roles of CDSCO and IPC",
+      "source": "Mind Nurture",
+      "url": "https://www.youtube.com/watch?v=YqNRKkU6HgI",
+      "details": "Syllabus-oriented chapter covering both bodies."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "15",
+      "title": "Chapter 15: Blood banks and pharmacy law",
+      "source": "Pharmacy India Live",
+      "url": "https://www.youtube.com/watch?v=0yRnzx7u6SM",
+      "details": "D.Pharm chapter overview; use the official reading for licensing details."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "3",
+      "title": "Cell-cycle specificity of anticancer medicines",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=DelTYHjpHow",
+      "details": "Classification by phase of the cell cycle."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "3",
+      "title": "Methotrexate and antimetabolites",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=3TSqJZAY58s",
+      "details": "Focuses on one antimetabolite."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "3",
+      "title": "Purine analogues",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=dSHZKbmIHig",
+      "details": "A separate antimetabolite class."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "4",
+      "title": "Medicines used for skin and mucous membranes",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=jYkuRveV5aw",
+      "details": "One part of the mixed therapeutic classes unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "4",
+      "title": "Clinical pharmacology of chelating agents",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=g_5_kG05JrY",
+      "details": "A complementary therapeutic class."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Essentials of Medical Pharmacology",
+      "unit": "5",
+      "title": "Passive immunisation and preformed antibodies",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=LYc6QvZjpMA&t=423s",
+      "details": "Complements the vaccine lecture; not a complete antisera catalogue."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "5",
+      "title": "The clinical role of fine-needle aspiration cytology",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=eieUsHXhRW0&t=524s",
+      "details": "Diagnostic context; exfoliative cytology still needs separate coverage."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Pathology I",
+      "unit": "5",
+      "title": "Cancer mechanisms: oncogenes, tumour suppressors and DNA repair",
+      "source": "Khan Academy India - English",
+      "url": "https://www.youtube.com/watch?v=FfT_22TuLc8",
+      "details": "Cancer mechanisms; pair with the metastasis lectures."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Pathology I",
+      "unit": "5",
+      "title": "Metastasis: how cancer spreads",
+      "source": "National Cancer Institute",
+      "url": "https://www.youtube.com/watch?v=fQwar_-QdiQ",
+      "details": "Clinical overview of cancer spread."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Biochemistry II",
+      "unit": "3",
+      "title": "Molarity: units and calculations",
+      "source": "Khan Academy",
+      "url": "https://www.youtube.com/watch?v=L-Uhyjt8t10",
+      "details": "Concentration calculations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Biochemistry II",
+      "unit": "3",
+      "title": "Mole fraction, molarity and molality",
+      "source": "Khan Academy India - English",
+      "url": "https://www.youtube.com/watch?v=QIVB_uOwrH8",
+      "details": "Worked example for common concentration terms."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Biochemistry II",
+      "unit": "3",
+      "title": "Dilution maths: concentration and volume",
+      "source": "Khan Academy",
+      "url": "https://www.youtube.com/watch?v=6hls5wncscU",
+      "details": "Basic dilution arithmetic with practice problems."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "3",
+      "title": "Working with files and folders in Windows",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=wFv_mIozZYs",
+      "details": "File Explorer, moving files and creating shortcuts; the interface shown is older."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "3",
+      "title": "Aspiration and exfoliative cytology",
+      "source": "Dr Devesh Mishra",
+      "url": "https://www.youtube.com/watch?v=glNiBO2duXI",
+      "details": "Introductory lecture on both categories."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "5",
+      "title": "Overview of aspiration and exfoliative cytology",
+      "source": "Dr Devesh Mishra",
+      "url": "https://www.youtube.com/watch?v=glNiBO2duXI",
+      "details": "Introduces both kinds of cytology; not a practical skills sign-off."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "5",
+      "title": "Immunocytochemistry in cancer care",
+      "source": "Sir Ganga Ram Hospital",
+      "url": "https://www.youtube.com/watch?v=izOYt4wKftA",
+      "details": "Clinical applications rather than laboratory training."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "5",
+      "title": "Digital cytopathology, automation and quality control",
+      "source": "Dr. Aleks Digital Pathology & AI",
+      "url": "https://www.youtube.com/watch?v=D26FL8Yl-cs&t=661s",
+      "details": "Digital cytopathology section begins at 11:01."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Haematology and Blood Banking II",
+      "unit": "1",
+      "title": "Acute leukaemias: classification and features",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=tUinvH7rWX8",
+      "details": "Acute leukaemia classification and clinical presentation."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Haematology and Blood Banking II",
+      "unit": "1",
+      "title": "Acute and chronic leukaemia overview",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=al8C_mXtC-I",
+      "details": "Includes ALL, CML, CLL and APL."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Haematology and Blood Banking II",
+      "unit": "2",
+      "title": "Platelet disorders: low counts and impaired function",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=es5pw-j5flE",
+      "details": "Includes quantitative and qualitative disorders."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Haematology and Blood Banking II",
+      "unit": "2",
+      "title": "Platelet disorders, haemophilia and von Willebrand disease",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=8EK270fsLIk&t=1408s",
+      "details": "Platelet disorders at 23:28; haemophilia follows."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "3",
+      "title": "Autonomic pharmacology: adrenergic medicines",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=whxIs2s1F84",
+      "details": "Receptors, agonists and antagonists."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "3",
+      "title": "Cholinergic transmission and medicines",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=zLyOlbpvKvw",
+      "details": "Introduces cholinergic mechanisms."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "3",
+      "title": "Anticholinergic medicine classes",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=nHPLPG0cRCQ",
+      "details": "Mechanism and clinical uses."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "5",
+      "title": "Opioid analgesic classes and receptors",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=n2mIYfpIR1Y",
+      "details": "Classification and receptor pharmacology."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "5",
+      "title": "Opioid mechanisms, effects and clinical risks",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=LUmK7xecnNc",
+      "details": "Clinical pharmacology; not personal treatment advice."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "1",
+      "title": "Natural history of disease and levels of prevention",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=3A2ti_1FFiA",
+      "details": "Stages and prevention models."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "1",
+      "title": "Social and family determinants of health",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=eGRewkAV_rE",
+      "details": "Determinants and socioeconomic context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "2",
+      "title": "India’s health-service delivery system",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=cpQ6IN4NI-Q",
+      "details": "Primary care, the three-tier system and community participation."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "2",
+      "title": "District health administration and frontline workers",
+      "source": "Nursing Wallah by PW",
+      "url": "https://www.youtube.com/watch?v=T_zZe55Y1fw",
+      "details": "ASHA, sub-centres, primary care and urban staff."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "3",
+      "title": "India’s national health programmes",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=SFmwQVL0SaM",
+      "details": "Programmes for communicable and noncommunicable conditions; check current government guidance for changes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "5",
+      "title": "Environmental health hazards and water contamination",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=6E3LTUwVRLs",
+      "details": "Water, air and other environmental hazards."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "5",
+      "title": "Preventing contamination of drinking-water sources",
+      "source": "SPM & Research with Dr Rock Britto",
+      "url": "https://www.youtube.com/watch?v=A-OpZLYlU1I",
+      "details": "Water safety and prevention."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "6",
+      "title": "Health education and behaviour change",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=7d3jBP7ssGQ",
+      "details": "Individual, group and mass approaches."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "7",
+      "title": "Descriptive biostatistics: charts and averages",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=Dab320lI1Lw",
+      "details": "Mean, median and mode, with worked examples."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Community Medicine",
+      "unit": "7",
+      "title": "Descriptive biostatistics: range and standard deviation",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=I787AHGA4a4",
+      "details": "Measures of dispersion."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "15",
+      "title": "Blood bank requirements and functions",
+      "source": "Mind Nurture",
+      "url": "https://www.youtube.com/watch?v=o_0sCMpXSSE",
+      "details": "Matches both syllabus headings; pair with current statutory sources."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "4",
+      "title": "Virus structure and classification",
+      "source": "Khan Academy India - English",
+      "url": "https://www.youtube.com/watch?v=TD2BoppiUt4",
+      "details": "Introductory classification; not a whole unit or laboratory training."
+    },
+    {
+      "group": "law",
+      "stage": "2",
+      "subject": "Pharmacy Law & Ethics",
+      "unit": "12",
+      "title": "CDSCO and IPC: chapter revision",
+      "source": "Noteskarts",
+      "url": "https://www.youtube.com/watch?v=nf0aW9JtEbk",
+      "details": "Publisher numbers this Chapter 13; it matches PCI ER-2020 Chapter 12 by topic."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "1",
+      "title": "Computer fundamentals: hardware, software and input devices",
+      "source": "NIOS Senior Secondary Courses",
+      "url": "https://www.youtube.com/watch?v=XZb1uzSGOmU",
+      "details": "Introductory computer concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "2",
+      "title": "Windows desktop, applications and window controls",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=_jvp61NwGT8",
+      "details": "Modern Windows equivalent; the JIS syllabus names Windows 98 SE."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "Microsoft Word: getting started",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=j-ZAVHk5SaU",
+      "details": "Word processing foundations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "Excel workbooks and navigation",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=lgIWIPDJuPo",
+      "details": "Spreadsheet foundations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "Excel formulas and cell references",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=xc14gFFyiTw",
+      "details": "Spreadsheet formulas."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "PowerPoint: the ribbon, layouts and slide views",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=k6pg4nZS6fA",
+      "details": "Presentation foundations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "1",
+      "title": "Introduction to centrifugation principles",
+      "source": "NPTEL · IIT Roorkee",
+      "url": "https://nptel.ac.in/courses/102107028/lesson/7237",
+      "details": "Physical separation principles."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "1",
+      "title": "Centrifugation: basic concepts, part 2",
+      "source": "NPTEL · IIT Roorkee",
+      "url": "https://nptel.ac.in/courses/102107028/lesson/7238",
+      "details": "Continues the basic concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "2",
+      "title": "Chromatography: basic concepts",
+      "source": "NPTEL · IIT Roorkee",
+      "url": "https://nptel.ac.in/courses/102107028/lesson/7224",
+      "details": "Analytical separation principles."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "2",
+      "title": "Diagnostic HPLC and haemoglobin patterns",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=L3Ku_-yfHlI&t=1096s",
+      "details": "Clinical pattern review at 18:16."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "3",
+      "title": "Electrophoresis: basic concepts",
+      "source": "NPTEL · IIT Roorkee",
+      "url": "https://nptel.ac.in/courses/102107028/lesson/7231",
+      "details": "Analytical separation foundations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "3",
+      "title": "Plasma protein electrophoresis and pattern interpretation",
+      "source": "Tripura Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=7Ah28ltFa-w&t=1067s",
+      "details": "Clinical interpretation at 17:47."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "4",
+      "title": "Radioisotope instrumentation: basic concepts",
+      "source": "NPTEL · IIT Roorkee",
+      "url": "https://nptel.ac.in/courses/102107028/lesson/7218",
+      "details": "Introductory measurement concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "6",
+      "title": "Clinical applications of immunocytochemistry",
+      "source": "Sir Ganga Ram Hospital",
+      "url": "https://www.youtube.com/watch?v=izOYt4wKftA",
+      "details": "Clinical applications and tumour markers."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "6",
+      "title": "Digital cytopathology and automation",
+      "source": "Dr. Aleks Digital Pathology & AI",
+      "url": "https://www.youtube.com/watch?v=D26FL8Yl-cs&t=661s",
+      "details": "Automation and quality control segment."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Metabolic and Technical Biochemistry",
+      "unit": "4",
+      "title": "Introduction to cell signalling",
+      "source": "PW IIT JAM & CUET PG",
+      "url": "https://www.youtube.com/watch?v=UHzuL7uteFE",
+      "details": "Basic cell communication concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Metabolic and Technical Biochemistry",
+      "unit": "4",
+      "title": "Clinical metabolomics and biomarkers",
+      "source": "US FDA Grand Rounds",
+      "url": "https://www.youtube.com/watch?v=XH0ulGZK3Uk",
+      "details": "Clinical context, not a metabolic regulation overview."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Biomedical Waste Management",
+      "unit": "4",
+      "title": "Biomedical waste safety for healthcare workers",
+      "source": "AIIMS Jodhpur",
+      "url": "https://www.youtube.com/watch?v=RP6Q0kLFLSA",
+      "details": "Staff awareness and safety coordination."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "1",
+      "title": "Amyloid in tissue sections",
+      "source": "Pathology Mini Tutorials",
+      "url": "https://www.youtube.com/watch?v=Tde0cVX9OSA",
+      "details": "Microscopic examples of amyloid deposits."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "1",
+      "title": "Special stains for connective tissue",
+      "source": "Dr Devesh Mishra",
+      "url": "https://www.youtube.com/watch?v=MqbzmfmPnS4",
+      "details": "Connective tissue stains; see syllabus separately for carbohydrate stains."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "2",
+      "title": "Special stains for pigments and minerals",
+      "source": "Dr Devesh Mishra",
+      "url": "https://www.youtube.com/watch?v=bGZz1ic1Ark",
+      "details": "Pigments and mineral deposits; not complete lipid coverage."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "3",
+      "title": "Normal bone marrow histology",
+      "source": "Dr G Bhanu Prakash Animated Medical Videos",
+      "url": "https://www.youtube.com/watch?v=h3rwN1OkQTA",
+      "details": "Specialised tissue overview; nucleic acid topics are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "3",
+      "title": "Nervous tissue histology",
+      "source": "The Noted Anatomist",
+      "url": "https://www.youtube.com/watch?v=0U5J_unEM-Q&t=1974s",
+      "details": "Nervous tissue section begins at 32:54."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "5",
+      "title": "Quality control in histopathology",
+      "source": "Pathology School",
+      "url": "https://www.youtube.com/watch?v=r5gpDaLaqm4",
+      "details": "Postgraduate quality teaching; not complete immunohistochemistry coverage."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "6",
+      "title": "Histology and cytology artefacts",
+      "source": "Pathweb Teacher",
+      "url": "https://www.youtube.com/watch?v=_5cpecdLExA",
+      "details": "Helps recognise section artefacts; microtomy practice is separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "4",
+      "title": "What cord-blood banking is",
+      "source": "Kauvery Hospital Tamil",
+      "url": "https://www.youtube.com/watch?v=FqtYGGyemFA",
+      "details": "Covers the cord-blood banking subtopic, not isotope measurement."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "2",
+      "title": "Digital imaging and liquid-based cytology equipment",
+      "source": "British Association for Cytopathology",
+      "url": "https://www.youtube.com/watch?v=-_AnKCSN76Y",
+      "details": "Equipment and clinical context, not complete specimen preparation."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "4",
+      "title": "Normal cell appearances in Pap cytology",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=C3aoO5w0bFU&t=651s",
+      "details": "Normal slide appearances, not a staining protocol."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Diagnostic Cytology",
+      "unit": "4",
+      "title": "Reporting categories for serous fluid cytology",
+      "source": "International Academy of Cytology",
+      "url": "https://www.youtube.com/watch?v=t83_mX-mkyQ",
+      "details": "Clinical reporting examples."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "1",
+      "title": "Effective communication: meaning and context",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=cQruENyLNYI",
+      "details": "Foundations of professional communication."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "1",
+      "title": "Non-verbal communication",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=GgIi7EkEc-M",
+      "details": "Introduces non-verbal cues."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "1",
+      "title": "Communication barriers: language and perception",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=CQ6D_bxZyxg",
+      "details": "Barriers in professional communication."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "3",
+      "title": "Report writing: types and structure",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=Xp2PVO3do34",
+      "details": "Professional report writing."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "3",
+      "title": "Writing a CV and tailoring an application",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=_1xYOJV6x-w",
+      "details": "Professional application writing."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "3",
+      "title": "Presentation preparation and delivery",
+      "source": "Soft Skills",
+      "url": "https://www.youtube.com/watch?v=ZeTkR7r3G38",
+      "details": "Preparation, delivery and closing."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "4",
+      "title": "Healthcare role-play speaking examples",
+      "source": "Official OET",
+      "url": "https://www.youtube.com/watch?v=5EBaXOcqouk",
+      "details": "Two healthcare communication demonstrations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "4",
+      "title": "Group discussion: purpose, format and assessment",
+      "source": "NPTEL",
+      "url": "https://www.youtube.com/watch?v=UcEq_RsCyxY",
+      "details": "Group discussion principles."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "4",
+      "title": "Worked example of a group discussion",
+      "source": "MBA Wallah",
+      "url": "https://www.youtube.com/watch?v=gXId9M2w5LU",
+      "details": "Demonstrates turn-taking and counterpoints in an MBA example."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "1",
+      "title": "The four types of hypersensitivity",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=5WcgDsD4Rfc",
+      "details": "Clinical hypersensitivity concepts; the immunological tests need separate study."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "2",
+      "title": "Autoimmunity, immune tolerance and clinical markers",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=iJUR20DlPNk",
+      "details": "Clinical examples and selected biomarkers, not all markers."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "3",
+      "title": "Immunisation schedules and vaccine types",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=AkkZ7349hXQ",
+      "details": "Classroom comparison of Indian schedules from 2025; verify current guidance separately."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "3",
+      "title": "Childhood immunisation: safety and schedule overview",
+      "source": "AIIMS Telemedicine",
+      "url": "https://www.youtube.com/watch?v=PwBTrk3NPeM",
+      "details": "Public health overview by an AIIMS clinician."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "5",
+      "title": "Dengue and chikungunya: clinical overview",
+      "source": "Yashoda Hospitals",
+      "url": "https://www.youtube.com/watch?v=R0FEIphvZx0",
+      "details": "Two examples of mosquito-borne viral illness."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "5",
+      "title": "Viral hepatitis: types and prevention",
+      "source": "Apollo Hospitals Chennai",
+      "url": "https://www.youtube.com/watch?v=8ECCDhVcufQ",
+      "details": "Public-health overview, not every viral group in the unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "6",
+      "title": "HPV-related cancers",
+      "source": "University of California Television",
+      "url": "https://www.youtube.com/watch?v=Oh2-ACeIRag",
+      "details": "Clinical overview of one important cancer-associated virus."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "4",
+      "title": "How nuclear medicine is used clinically",
+      "source": "Sir H. N. Reliance Foundation Hospital",
+      "url": "https://www.youtube.com/watch?v=_ME83c2HoFc",
+      "details": "Patient-facing overview of diagnostic radioisotopes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "5",
+      "title": "Immunoassay principles and misleading results",
+      "source": "Mindray India",
+      "url": "https://www.youtube.com/watch?v=Rb9I1E4vJbI",
+      "details": "Vendor-hosted clinical teaching about interpretation and assay limitations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Basic Biomedical Instrumentation",
+      "unit": "5",
+      "title": "Interpreting thyroid immunoassay results",
+      "source": "Mindray India",
+      "url": "https://www.youtube.com/watch?v=I-dc_6PlkWg",
+      "details": "Vendor-hosted clinical example, not a lab procedure."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Biomedical Waste Management",
+      "unit": "2",
+      "title": "Biomedical waste management: course overview",
+      "source": "EMPC–IGNOU",
+      "url": "https://www.youtube.com/watch?v=XAmDHj1aXAs",
+      "details": "MEV-005 introduction; hospital-level planning is separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Biomedical Waste Management",
+      "unit": "2",
+      "title": "Indian biomedical waste policy and compliance",
+      "source": "Sansad TV",
+      "url": "https://www.youtube.com/watch?v=ZAd4Nvd_c-4",
+      "details": "Hindi policy discussion; check current rules for changes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "General Microbiology I",
+      "unit": "1",
+      "title": "History of microbiology in Hindi",
+      "source": "MLT Education Point",
+      "url": "https://www.youtube.com/watch?v=5kr27D6hD2A",
+      "details": "History and introductory scope."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "General Microbiology I",
+      "unit": "3",
+      "title": "Bacterial cell structures and their functions",
+      "source": "Paramedical Vigyan",
+      "url": "https://www.youtube.com/watch?v=QAUhINC2hbc",
+      "details": "Basic bacterial cell anatomy."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "General Microbiology I",
+      "unit": "4",
+      "title": "Laboratory safety culture and incident awareness",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.youtube.com/watch?v=VnQR0WnRxdo",
+      "details": "Safety culture; supervised training is separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "1",
+      "title": "Laboratory safety culture and incident awareness",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.youtube.com/watch?v=VnQR0WnRxdo",
+      "details": "Safety governance; laboratory organisation and quality systems are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "2",
+      "title": "Windows 98 SE desktop and system tools",
+      "source": "Feda",
+      "url": "https://www.youtube.com/watch?v=3Ubj1hOEuk8",
+      "details": "Shows the legacy version named in the syllabus; not a full lesson."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "Formatting text in Microsoft Word",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=ViGf0RKbCyA",
+      "details": "Word processing and formatting."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "4",
+      "title": "Organising PowerPoint slides",
+      "source": "LearnFree",
+      "url": "https://www.youtube.com/watch?v=TZfcVbKJs1E",
+      "details": "Structuring a slide deck."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "1",
+      "title": "Bacterial structure and functions",
+      "source": "Osmosis from Elsevier",
+      "url": "https://www.youtube.com/watch?v=b15Hy3jCPDs",
+      "details": "Foundational cell anatomy, not a clinical workflow."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "2",
+      "title": "Clinical overview of group A strep",
+      "source": "Children’s Hospital of Philadelphia",
+      "url": "https://www.youtube.com/watch?v=0HLkvYZp6HI",
+      "details": "One Gram-positive example; public health context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "2",
+      "title": "Pneumococcal disease in adults",
+      "source": "Children’s Hospital of Philadelphia",
+      "url": "https://www.youtube.com/watch?v=uuWN25DMCzE",
+      "details": "A second Gram-positive example; US clinical context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "3",
+      "title": "E. coli: clinical fast facts",
+      "source": "Mayo Clinic",
+      "url": "https://www.youtube.com/watch?v=T1g8onOSbag",
+      "details": "One example and its health impact; not the full unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "3",
+      "title": "Salmonella and food safety",
+      "source": "Mayo Clinic",
+      "url": "https://www.youtube.com/watch?v=NZQBBAL0dm8",
+      "details": "Prevention and patient-facing education."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "3",
+      "title": "Cholera: public health overview",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=xXaY-uoUffU",
+      "details": "Public-health concept and prevention."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "4",
+      "title": "Tuberculosis: public health overview",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=WiQmLO-Fk-U",
+      "details": "A mycobacterial example and public health context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "4",
+      "title": "Syphilis: public health overview",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=38NwStNALIA",
+      "details": "A spirochaete example and prevention overview."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "5",
+      "title": "Healthcare-associated infections and patient safety",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.youtube.com/watch?v=wIaZHl1dU_w",
+      "details": "Patient safety context, not diagnostic laboratory training."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Clinical Microbiology",
+      "unit": "5",
+      "title": "Antimicrobial resistance and public health",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=ELRw0jRiJe0",
+      "details": "Public health context."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "4",
+      "title": "Healthcare-associated infections and patient safety",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.youtube.com/watch?v=wIaZHl1dU_w",
+      "details": "Overview of healthcare infections; specimen techniques are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "6",
+      "title": "Classroom introduction to medically relevant bacteria",
+      "source": "Osmosis from Elsevier",
+      "url": "https://www.youtube.com/watch?v=b15Hy3jCPDs",
+      "details": "Foundational structure, not every clinical organism."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Subject–verb agreement and sentence correction",
+      "source": "NPTEL · English Language for Competitive Exams",
+      "url": "https://www.youtube.com/watch?v=7CYZYYDYQdI",
+      "details": "Grammar and worked examples."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Tenses and usage",
+      "source": "NPTEL · Business English, IIT Madras",
+      "url": "https://www.youtube.com/watch?v=NcARmsFmVuU",
+      "details": "Tenses and practice exercises."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Modifiers and active and passive voice",
+      "source": "NPTEL · English Language for Competitive Exams",
+      "url": "https://www.youtube.com/watch?v=uDAUfKh0BOY",
+      "details": "Additional grammar topics."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Synonyms, word meanings and easily confused words",
+      "source": "NPTEL · English Language for Competitive Exams",
+      "url": "https://www.youtube.com/watch?v=mgLlPJkxmFU",
+      "details": "Vocabulary foundations."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Reading comprehension for scientific passages",
+      "source": "NPTEL · English Language for Competitive Exams",
+      "url": "https://www.youtube.com/watch?v=2h1Oaifi8mw",
+      "details": "Science-focused reading practice."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "3",
+      "title": "Writing effective proposals",
+      "source": "IIT Roorkee July 2018",
+      "url": "https://www.youtube.com/watch?v=3BxW3pjwNEw",
+      "details": "Professional proposal writing."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "General Microbiology I",
+      "unit": "5",
+      "title": "Cleaning versus disinfection in healthcare",
+      "source": "Centers for Disease Control and Prevention",
+      "url": "https://www.youtube.com/watch?v=dIuRI9OpjnY",
+      "details": "Basic distinctions for infection prevention; not a complete antisepsis unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Clinical Biochemistry",
+      "unit": "5",
+      "title": "Acid–base disorders and physiological buffers",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=O1OyBTJSGsM",
+      "details": "Buffers, including bicarbonate, haemoglobin and phosphate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "1",
+      "title": "Health counselling in practice",
+      "source": "India Health Action Trust",
+      "url": "https://www.youtube.com/watch?v=0gVBWEGeDhY",
+      "details": "Role-play models listening, empathy and questioning."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "Health Education and Health Communication",
+      "unit": "3",
+      "title": "Digital public health infrastructure in India",
+      "source": "EICTA IIT Kanpur",
+      "url": "https://www.youtube.com/watch?v=lpsen1Ox27s",
+      "details": "CoWIN and the Ayushman Bharat Digital Mission."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Basic and Clinical Pharmacology",
+      "unit": "3",
+      "title": "Overview of neuromuscular block",
+      "source": "Solution-Pharmacy",
+      "url": "https://www.youtube.com/watch?v=dd-l3F_HZis",
+      "details": "Clinical pharmacology summary, not personal treatment guidance."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Virology, Mycology and Applied Microbiology",
+      "unit": "6",
+      "title": "Viral hepatitis and liver cancer",
+      "source": "National Cancer Institute",
+      "url": "https://www.youtube.com/watch?v=KFkRrZRh85E",
+      "details": "Cancer association in addition to HPV."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Fundamentals of Computer Science",
+      "unit": "1",
+      "title": "Computer applications in healthcare and education",
+      "source": "PW Nursing College Prep",
+      "url": "https://www.youtube.com/watch?v=JuoiE67-HWU&t=693s",
+      "details": "Relevant segment starts at 11:33."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "3",
+      "title": "Précis writing: a worked example",
+      "source": "Nihir Shah",
+      "url": "https://www.youtube.com/watch?v=sHyWsyoj9kg",
+      "details": "Summarising and writing a précis."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "1",
+      "title": "Why laboratory quality management matters",
+      "source": "World Health Organization",
+      "url": "https://www.youtube.com/watch?v=WqBsVYxbuag",
+      "details": "Governance principles and patient outcomes."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "1",
+      "title": "Quality indicators for clinical laboratories",
+      "source": "Mindray India",
+      "url": "https://www.youtube.com/watch?v=Sog0eKejOKc",
+      "details": "Vendor-hosted discussion of the ICMR framework, quality indicators and data management."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "2",
+      "title": "Human microbiota and host–microbe relationships",
+      "source": "Dr. Vanessa",
+      "url": "https://www.youtube.com/watch?v=HLNT19yBFIA",
+      "details": "Mutualism, commensalism and opportunistic infections."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "2",
+      "title": "Normal flora and human health",
+      "source": "Alila Medical Media",
+      "url": "https://www.youtube.com/watch?v=Wmrlpa1XyMI",
+      "details": "Introductory clinical animation."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "5",
+      "title": "How antibiotics work",
+      "source": "eBug Website",
+      "url": "https://www.youtube.com/watch?v=X1GT2bKgci8",
+      "details": "Public Health England classroom animation on antibiotic action."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "5",
+      "title": "Why antibiotic resistance matters",
+      "source": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=znnp-Ivj2ek",
+      "details": "Public-health and biological concepts, not test methods."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Cell and Tissue Culture Techniques",
+      "unit": "1",
+      "title": "Henrietta Lacks and the history of immortal cell lines",
+      "source": "TED-Ed",
+      "url": "https://www.youtube.com/watch?v=22lGbAVWhro",
+      "details": "Historical introduction, scientific uses and ethics."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Cell and Tissue Culture Techniques",
+      "unit": "2",
+      "title": "Comparing 2D and 3D cell models",
+      "source": "University of Vermont 4-H",
+      "url": "https://www.youtube.com/watch?v=LBpQHMrLMCA",
+      "details": "Compares research formats and limitations; does not teach scale-up."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Cell and Tissue Culture Techniques",
+      "unit": "3",
+      "title": "Why cell line identity matters",
+      "source": "Biocompare",
+      "url": "https://www.youtube.com/watch?v=6ZGLGUeFev0",
+      "details": "Misidentification and reproducibility; preservation remains separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Cell and Tissue Culture Techniques",
+      "unit": "4",
+      "title": "Reversible cell injury and cell death",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=t03QxqDVT5g&t=826s",
+      "details": "Biology underlying viability; does not cover assay methods."
+    },
+    {
+      "group": "bmlt",
+      "stage": "4",
+      "subject": "Cell and Tissue Culture Techniques",
+      "unit": "5",
+      "title": "3D tumour models and personalised research",
+      "source": "Wellcome Sanger Institute",
+      "url": "https://www.youtube.com/watch?v=DH9m-4bRYOc",
+      "details": "Explains clinical research uses and how they differ from 2D models."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "4",
+      "title": "Equipment for digital and liquid-based cytology",
+      "source": "British Association for Cytopathology",
+      "url": "https://www.youtube.com/watch?v=-_AnKCSN76Y",
+      "details": "Equipment context and digital imaging; not full preparation training."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Biomedical Waste Management",
+      "unit": "3",
+      "title": "Biomedical waste records and traceability",
+      "source": "SPM & Research with Dr Rock Britto",
+      "url": "https://www.youtube.com/watch?v=TY0d6TWHwpc",
+      "details": "Barcodes and electronic records; treatment options need a separate lesson."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "2",
+      "title": "Understanding CML genetic test results",
+      "source": "CML Support Group UK",
+      "url": "https://www.youtube.com/watch?v=E-mpQLUap-Y",
+      "details": "Patient-facing application of PCR and FISH results; does not teach lab methods."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Histopathology II",
+      "unit": "5",
+      "title": "Why immunohistochemistry is used in cancer care",
+      "source": "Sri Shankara Cancer Hospital & Research Centre",
+      "url": "https://www.youtube.com/watch?v=5vcHj5ubf9I",
+      "details": "Clinical example to accompany the quality-control lesson."
+    },
+    {
+      "group": "bmlt",
+      "stage": "2",
+      "subject": "Biochemistry II",
+      "unit": "4",
+      "title": "Serum and plasma: key differences in Hindi",
+      "source": "Paramedical Vigyan",
+      "url": "https://www.youtube.com/watch?v=8Kxla9hLJkM",
+      "details": "Conceptual distinction between blood specimens; other sample types and handling are separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "3",
+      "title": "Chromosomes and karyotypes",
+      "source": "Amoeba Sisters",
+      "url": "https://www.youtube.com/watch?v=c57rjL-30rs",
+      "details": "Explains chromosome assessment conceptually; blotting is separate."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "4",
+      "title": "Antigen–antibody reactions and precipitation concepts",
+      "source": "MLT Education Point",
+      "url": "https://www.youtube.com/watch?v=JfayRkKFpAI",
+      "details": "Hindi classroom explanation of precipitation; other test concepts remain unverified."
+    },
+    {
+      "group": "bmlt",
+      "stage": "5",
+      "subject": "Histopathology I",
+      "unit": "5",
+      "title": "Exfoliative cytology, Pap screening and effusion interpretation",
+      "source": "Santiniketan Medical College",
+      "url": "https://www.youtube.com/watch?v=C3aoO5w0bFU&t=26s",
+      "details": "Exfoliative cytology begins at 00:26; also covers normal morphology and reporting concepts."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "2",
+      "title": "What a PCR test can tell a blood cancer patient",
+      "source": "Blood Cancer United",
+      "url": "https://www.youtube.com/watch?v=fUJ7_-Wzg0I",
+      "details": "Patient-oriented clinical significance, not a laboratory method lesson."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "3",
+      "title": "What a FISH test can tell a blood cancer patient",
+      "source": "Blood Cancer United",
+      "url": "https://www.youtube.com/watch?v=rflUBscYOWA",
+      "details": "Complements karyotype concepts; does not teach laboratory methods."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Diagnostic Molecular Biology",
+      "unit": "4",
+      "title": "Flow cytometry in blood cancer care",
+      "source": "Blood Cancer United",
+      "url": "https://www.youtube.com/watch?v=8n2f4oa15x0",
+      "details": "Addresses flow cytometry as one topic listed in the unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "6",
+      "subject": "Modern Biomedical Instrumentations",
+      "unit": "5",
+      "title": "MRI hardware and coil roles",
+      "source": "NPTEL-NOC IIT Madras",
+      "url": "https://www.youtube.com/watch?v=zqUl9eJmq8Q",
+      "details": "Instrumentation follow-up to MRI physics."
+    },
+    {
+      "group": "bmlt",
+      "stage": "3",
+      "subject": "General Microbiology II",
+      "unit": "3",
+      "title": "Laboratory equipment management and safety",
+      "source": "LabsforLifeProject",
+      "url": "https://www.youtube.com/watch?v=FLWTYPGWnq0",
+      "details": "Equipment requirements, maintenance governance and safety features; not device-by-device practical instruction."
+    },
+    {
+      "group": "bmlt",
+      "stage": "7",
+      "subject": "Bacteriology, Immunology and Parasitology",
+      "unit": "6",
+      "title": "Clinical parasitology example: recognising roundworm infection",
+      "source": "Dr. Victor Proença · IBAP Cursos",
+      "url": "https://www.youtube.com/watch?v=eL0DWEb6ev4",
+      "details": "Portuguese clinical lecture with an English description. Covers stool-test findings for one infection, not the whole diagnostics unit."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Sentence rearrangement practice",
+      "source": "SSC Wallah",
+      "url": "https://www.youtube.com/watch?v=Dt4_z-XJs6k",
+      "details": "Practice for the syllabus grammar subtopic."
+    },
+    {
+      "group": "bmlt",
+      "stage": "1",
+      "subject": "Communication for Professionals",
+      "unit": "2",
+      "title": "Synonyms and antonyms practice",
+      "source": "SSC Wallah",
+      "url": "https://www.youtube.com/watch?v=6MLH6b1EX-4",
+      "details": "Practice for the syllabus vocabulary subtopic."
+    }
+  ],
+  "missing": {
+    "bmlt": [],
+    "law": []
+  },
+  "uniqueVideos": 186
+}

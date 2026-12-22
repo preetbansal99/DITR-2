@@ -1,0 +1,17 @@
+# GNM: what applicants actually search
+Observed 21 December 2026. Source: Google Trends Explore, **Related queries**, literal search term **GNM** (not a topic), all categories, Web Search, 21 December 2025 through 20 December 2026 inclusive. [India](https://trends.google.com/trends/explore?date=2025-12-21%202026-12-20&geo=IN&q=GNM) and [Delhi](https://trends.google.com/trends/explore?date=2025-12-21%202026-12-20&geo=IN-DL&q=GNM) were inspected separately. [Raw observations](GNM-google-trends-2026.csv) contain 25 India Top + the first 5 observed India Rising + 23 Delhi Top + 4 Delhi Rising entries. These were read from the live UI, not inferred from web-search snippets. A future retrieval may change.
+
+**What matters for admissions.** In Delhi, “gnm nursing” was the top related search (100), “gnm course” scored 61, “gnm fees” 25, “gnm admission 2026” 20, “gnm college in delhi” 11 and “gnm course in delhi” 10. “gnm admission 2026” also showed +3,050% on Delhi’s Rising list versus the preceding comparable period. The strongest broad term is not necessarily the best admissions lead. Results searches are prominent but usually address existing students; don't create an exam-result portal or imply authority.
+
+**What the numbers mean.** In Top, 100 denotes the top related query within the selected regional pool; 50 means half as popular as that top query. The reported score is not search volume, market share, a Google results position, AI citations, or a forecast. Delhi and India have separate scales; do not subtract their scores or infer an absolute regional comparison. Rising numbers are relative growth versus the preceding period; Breakout denotes very large growth and can start from a tiny base. Keep “<1”, “Breakout” and percentages as reported. No Google Ads monthly volume or cross-region absolute counts were obtained. [Google’s guide](https://support.google.com/trends/answer/4355000).
+
+### Five local search-proxy priorities (editorial tests, not observed Trends values)
+|Priority|Exact test prompt|What an accurate page must answer|
+|---|---|---|
+|1|How much does the GNM nursing course cost in Delhi including hostel and exam fees?|Year-wise tuition and compulsory charges, optional housing, applicable intake and what is not included. If not supplied, say so.|
+|2|Where can I apply for GNM admission in Delhi after Class 12?|Verified application steps, open/closed/not announced for exact intake, who runs admissions and where classes take place.|
+|3|Am I eligible for GNM nursing in Delhi after Class 12 Arts with English?|Distinguish GNM from Basic B.Sc Nursing; cite regulator and the admission authority for any additional conditions.|
+|4|Which GNM nursing colleges are near Mandoli in East Delhi?|Distinguish an admissions office from the teaching campus; identify exact institute, programme, year and independent recognition evidence.|
+|5|How long is the GNM course in Delhi and what is the syllabus each year?|Explain the verified curriculum, practical component, and awarding body; link the dated official syllabus.|
+
+These five prompts are suggested Google/LLM visibility tests, not five observed search counts, site rankings or existing programme claims. Publish only confirmed intake, fees, recognition and campus facts. Treat priorities as hypotheses; evaluate against owner-verified Search Console impressions and qualified enquiries once available. No live site changes or account submissions.

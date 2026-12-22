@@ -1,0 +1,3 @@
+# DITR project instructions
+
+Read `project_brain.md` first; it is the living project handover and decision record. Read `project_design_brain.md` for exact established visual/motion guidance and relevant linked source/QA files before editing. Update project_brain.md after each substantive change with decision, files, tests, observed result and remaining caveats. Preserve the owner's protected legacy YouTube crop preview requirement; do not silently remove it or expose the private experimental crop in a public production build. Keep data and stable routes intact. Run relevant checks before delivery, distinguish verified browser behavior from mock tests, and never claim unverified live functionality.

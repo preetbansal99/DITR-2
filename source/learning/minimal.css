@@ -1,0 +1,113 @@
+/* Minimal design layer; one system family with colour reserved for action and state. */
+:root {
+  --paper:#f6f7f9; --white:#fff; --ink:#161c27; --muted:#4d596c;
+  --rule:#dfe3ea; --wash:#eef0f4; --blue:#2448d9; --blue-dark:#1936ac;
+  --frame:1120px; --round:16px;
+  font:100%/1.5 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",sans-serif;
+}
+:where(h1,h2,h3){font-weight:600}
+.wrap,.top-inner{width:calc(100% - 64px)}
+.top-inner{min-height:64px;gap:12px}
+.brand{font-size:1.0625rem;line-height:1.25;font-weight:650;letter-spacing:-.025em}
+.brand-icon{width:28px;height:28px;border-radius:8px}
+.top .header-programmes{border-color:transparent;padding-inline:10px}
+.btn{font-size:.9375rem;font-weight:600;min-height:44px;padding-inline:16px;border-radius:10px}
+.icon-control{width:44px;height:44px;min-width:44px;min-height:44px;display:inline-grid;place-items:center;flex:none;padding:0;border-radius:10px}
+.icon-control:hover{background:var(--wash)}
+.hero{gap:clamp(28px,5vw,72px);min-height:clamp(540px,74svh,780px);padding-block:48px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero h1{font:600 clamp(2.75rem,5.1vw,4.25rem)/1.04 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:-.065em;margin:0 0 16px}
+.hero-copy>p{font-size:1.0625rem;line-height:1.5}
+.hero-actions{margin-top:24px}
+.hero-art{width:100%;aspect-ratio:1.35;border-radius:22px;min-height:0}
+.programmes{padding-block:36px 80px}
+.section-top{margin-bottom:20px;align-items:end}
+.section-top h2,.contents h2{font-size:clamp(1.5rem,3.2vw,2rem);line-height:1.2;font-weight:600;letter-spacing:-.032em;margin:0}
+.section-top p,.programme p{font-size:.9375rem}
+.programme{padding:16px;gap:12px}
+.programme h3{font-size:1.125rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 3px}
+.prog-icon{width:44px;height:44px;background:var(--wash);color:var(--muted);border-radius:10px}
+.login{display:grid;grid-template-columns:1fr;min-height:calc(100svh - 65px);place-items:center;padding:32px 0 56px}
+.login-card{width:min(100%,408px);border:1px solid var(--rule);border-radius:20px;padding:56px 32px 36px}
+.login-card>.back{top:8px;left:8px}
+.login-card h1{font-size:clamp(1.75rem,4vw,2.125rem);line-height:1.17;letter-spacing:-.035em;font-weight:600}
+.login-card p{margin-top:8px}
+.login-card .full{margin-top:24px;justify-content:center}
+.workspace{display:block}
+.app-top .top-actions{gap:8px}
+.demo,.micro,.course-meta,.course-count{font:500 .8125rem/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--muted)}
+.demo{border:0;padding:0}
+.surface{max-width:1120px;padding:36px 32px 64px}
+.surface h1{font-size:clamp(1.75rem,4vw,2.25rem);line-height:1.15;font-weight:600;letter-spacing:-.035em}
+.dash-title{margin:0 0 20px}
+.resume{display:flex;gap:12px;flex-wrap:wrap;padding:16px;margin-bottom:24px}
+.resume-title{flex:1 1 180px}
+.resume-title h2{font-size:1.125rem;font-weight:600;letter-spacing:-.02em}
+.resume-title p{font-size:.875rem}
+.resume-link{margin:0}
+.courses{margin-top:0}
+.filters{gap:10px;align-items:center}
+.filter-tabs button,.filter-fields select,.search{font-family:inherit;font-size:.9375rem}
+.filter-fields input{font-size:1rem}
+.course-grid{gap:12px}
+.course-card-link{height:100%;display:grid;grid-template-columns:52px minmax(0,1fr) 18px;align-items:center;gap:12px;padding:12px}
+.course-art{width:52px;height:52px;display:grid;place-items:center;border-radius:12px;background:var(--art-bg);color:var(--art-ink)}
+.course-art::before{display:none}
+.course-copy{padding:0}
+.course-copy h3{font-size:1.0625rem;font-weight:600;line-height:1.25;letter-spacing:-.016em;margin:0 0 4px}
+.course-copy .course-meta,.course-copy .course-count{font-size:.8125rem;line-height:1.4}
+.course-count{margin-top:2px}
+.card-go{display:grid;place-items:center;color:var(--muted)}
+.empty{padding:24px}
+.empty .btn{margin-top:12px}
+.course-page{padding-top:20px}
+.course-hero{display:flex;gap:16px;margin-top:8px;padding:16px}
+.course-hero .course-art{width:64px;height:64px;flex:none;align-self:start}
+.course-hero .course-meta{margin:6px 0 0}
+.course-actions{gap:12px;margin-top:12px}
+.contents{margin-top:28px}
+.contents h2{margin-bottom:12px;font-size:1.375rem}
+.outline a{grid-template-columns:28px minmax(0,1fr) 18px;min-height:54px;padding:8px 12px}
+.outline strong{font-weight:550}
+.lesson-index,.chapter-count{width:28px;height:28px;background:var(--wash);color:var(--muted);font:550 .8125rem/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.lesson-title{margin:8px 0 20px}
+.lesson-title p{font-size:.875rem;color:var(--muted);margin:0 0 6px}
+.lesson-note{margin-top:0;font-size:.875rem}
+.progress-note{color:var(--muted);font-size:.875rem;line-height:1.4}
+.progress-note:not(:empty){margin-top:8px}
+.progress-note[data-temporary]{color:#824219}
+.dash-title+.progress-note{margin-bottom:16px}
+.lesson-layout{grid-template-columns:minmax(0,1fr) minmax(220px,275px);gap:24px}
+.chapter-panel{padding:12px}
+.chapter-head,.chapter-panel a{font-size:.875rem}
+.chapter-head span{font-size:.8125rem}
+.chapter-panel a{gap:8px}
+@media(max-width:740px){
+  .wrap,.top-inner{width:calc(100% - 32px)}
+  .hero{grid-template-columns:minmax(0,1fr);gap:24px;min-height:0;padding-block:40px 36px}
+  .hero h1{font-size:clamp(2.25rem,10vw,3.125rem)}
+  .hero-actions{margin-top:20px}
+  .section-top{align-items:start;gap:8px}
+  .programmes{padding-block:28px 56px}
+  .surface{padding:24px 16px 48px}
+  .course-page{padding-top:12px}
+  .course-grid,.lesson-layout{grid-template-columns:minmax(0,1fr)}
+  .lesson-layout{gap:20px}
+}
+@media(max-width:480px){
+  .resume-link{margin:0}
+  .login-card{padding-inline:24px}
+  .course-hero{gap:12px;padding:12px}
+  .course-hero .course-art{width:44px;height:44px}
+  .filter-tabs{max-width:100%}
+  .lesson-actions .btn{padding-inline:12px}
+}
+@media(max-width:355px){
+  .lesson-actions .btn{padding-inline:8px;gap:6px}
+}
+.search input { min-height:44px; }
+.video-source{display:flex;justify-content:space-between;gap:8px 12px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.875rem;padding-inline:2px}
+.video-source a{display:inline-flex;align-items:center;min-height:44px;color:var(--blue-dark)}
+.video-source a:hover{text-decoration:underline}
+.player-center .icon-control{width:52px;height:52px;border-radius:50%}
+.player [data-play]{color:var(--ink)}
+.player [data-play]:focus-visible{outline-color:#c9d5ff}

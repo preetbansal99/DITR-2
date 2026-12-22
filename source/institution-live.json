@@ -1,0 +1,137 @@
+{
+  "checkedOn": "2026-12-21",
+  "scope": "Public institute information only; deliberately excludes individual students, staff personal data, application submissions, payment details, and client-side secrets.",
+  "collectionMethod": "First-party pages surfaced by a public search index, compared with the owner’s previously captured catalogue. Checked on the date above. This is not a fresh full-site mirror. Relative crawl ages are the labels shown by the search provider at review time.",
+  "identity": {
+    "name": "Delhi Institute of Technology & Research",
+    "shortName": "DITR India",
+    "source": "https://ditrindia.com/contact-us/",
+    "nameNote": "The contact page supplies the full formal display name; homepage marketing prose uses inconsistent expansions."
+  },
+  "contact": {
+    "sourceUrl": "https://ditrindia.com/contact-us/",
+    "indexedAgeAtReview": "3 months",
+    "corroboratingUrl": "https://ditrindia.com/admission-open-2026-27-at-ditr-india-apply-now-for-career-focused-programs/",
+    "address": "D-70, School Block, Nathu Colony, Delhi 110093, India",
+    "city": "Delhi",
+    "postalCode": "110093",
+    "addressNote": "The common street/block and postcode agree. The contact section references Jagatpuri railway crossing and Sahadara; the map text uses the flyover and Mandoli, and the footer uses Nand Nagri. These are landmark descriptions for this contact listing, not evidence of three campuses.",
+    "phones": [
+      {
+        "label": "Main",
+        "display": "+91 98838 38324",
+        "href": "tel:+919883838324"
+      },
+      {
+        "label": "Landline",
+        "display": "011 4074 0817",
+        "href": "tel:+911140740817"
+      },
+      {
+        "label": "Alternate",
+        "display": "+91 98838 38325",
+        "href": "tel:+919883838325"
+      },
+      {
+        "label": "Alternate",
+        "display": "+91 98838 38326",
+        "href": "tel:+919883838326"
+      },
+      {
+        "label": "Alternate",
+        "display": "+91 98838 38329",
+        "href": "tel:+919883838329"
+      }
+    ],
+    "emails": [
+      {
+        "label": "Admissions",
+        "email": "admission@ditrindia.com"
+      },
+      {
+        "label": "General enquiries",
+        "email": "info@ditrindia.com"
+      },
+      {
+        "label": "Office",
+        "email": "ditrdelhi@gmail.com"
+      }
+    ],
+    "notes": "All these are published under the institution’s own contact heading, not inferred from personal profiles. No contact channel was tested and no hours were found."
+  },
+  "mission": {
+    "sourceUrl": "https://ditrindia.com/",
+    "indexedAgeAtReview": "1 month",
+    "summary": "DITR describes its aim as making practical skills and flexible study accessible to students and working professionals."
+  },
+  "facilities": {
+    "sourceUrl": "https://ditrindia.com/",
+    "indexedAgeAtReview": "1 month",
+    "status": "Listed by DITR; individual programme access, availability, hours and capacity not verified.",
+    "items": [
+      "Classrooms with teaching aids",
+      "Labs for practical sessions",
+      "Local student transport",
+      "E-learning and digital study materials",
+      "Skills workshops",
+      "Campus canteen",
+      "Career guidance and placement support"
+    ],
+    "exclude": "Do not imply every programme includes each facility, invent a placement rate, guarantee access or outcomes, or use the site’s membership, course-volume, faculty-quality or safety superlatives."
+  },
+  "admissions": {
+    "sourceUrl": "https://ditrindia.com/apply-for-admission/",
+    "processSource": "https://ditrindia.com/admission-open-2026-top-b-pharma-colleges-in-delhi-d-pharma-colleges-in-delhi/",
+    "contextSource": "https://ditrindia.com/admission-open-2026-27-at-ditr-india-apply-now-for-career-focused-programs/",
+    "steps": [
+      "Check requirements for the chosen programme with the admissions office.",
+      "Apply using the institute’s form and provide the documents it requests.",
+      "The institute describes application review followed, for eligible applicants, by counselling and course selection."
+    ],
+    "limits": "These steps paraphrase the official 2026 guide. No opening, current seat count, fee, processing time, guaranteed admission, working online form, or electronic document collection was verified."
+  },
+  "journal": {
+    "sourceUrl": "https://ditrindia.com/blog/",
+    "catalogueReference": "ditr-content.json#journal",
+    "note": "The earlier, more recent saved directory lists 30 articles. The older indexed blog version independently displays articles dated September 16, September 8, September 4 and August 22, 2026. These are publication dates, not current institute policies or announcements."
+  },
+  "historyAndAffiliation": {
+    "sourceUrl": "https://ditrindia.com/affliation/",
+    "indexedAgeAtReview": "2 months",
+    "status": "Publisher’s historical claims only; omit accreditation assertions from public marketing without a dated current regulator record.",
+    "governanceClaim": "The institute’s page identifies Aryans Educational & Welfare Society (AEWS) as its governing society. Not independently verified.",
+    "listedNames": [
+      "Mewar University",
+      "NIMS University Jaipur Rajasthan",
+      "Janardan Rai Nagar Rajasthan Vidyapeeth University",
+      "The Institution of Civil Engineers (India)",
+      "Sam Higginbotom Institute of Technology (spelling on source)",
+      "Institution of Mechanical Engineering",
+      "National Center for Internship and Studies"
+    ],
+    "notEstablished": [
+      "Founded year",
+      "Founding team",
+      "Currently recognised partner, approved course or qualification",
+      "Current ISO certification",
+      "Intake or placement results"
+    ]
+  },
+  "sourceLimitations": {
+    "aboutPlaceholderExamples": [
+      "https://ditrindia.com/about-us-1/",
+      "https://ditrindia.com/about-us-3/"
+    ],
+    "omitFromSite": "Template lorem ipsum, example profiles, student names and testimonials, uncorroborated ranking numbers and accreditation marks.",
+    "priorIndex": "https://github.com/preetbansal99/Ditr-data/blob/main/ditr_data/index.json",
+    "legalPathsFromPreviousSitemap": [
+      "https://ditrindia.com/lp-term-conditions/",
+      "https://ditrindia.com/privacy-policy-2/",
+      "https://ditrindia.com/privacy-policy/",
+      "https://ditrindia.com/term_conditions/",
+      "https://ditrindia.com/terms-condition/"
+    ],
+    "legalStatus": "The earlier sitemap enumerates these five routes, but no policy body, privacy terms or refunds were verified. Do not represent any as current adopted policies.",
+    "directRetrieval": "Direct search-client opens of the homepage, contact, /component/about-us/, /privacy-policy/, /terms-condition/, and /wp-sitemap.xml were unavailable at review time. No alternate private access attempted; indexed content is distinguished from live inspection."
+  }
+}

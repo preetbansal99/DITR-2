@@ -1,0 +1,536 @@
+{
+  "llb": {
+    "questions": [
+      {
+        "question": "Can I start a three-year LL.B. immediately after Class 12?",
+        "answer": "Not on the route DITR describes: its three-year LL.B. requires a previous degree. If you have just finished school, compare the five-year integrated BA LL.B. instead."
+      },
+      {
+        "question": "Does a law course listing prove I can enrol as an advocate?",
+        "answer": "No. Ask for the awarding university, the college and exact programme, then check the relevant Bar Council of India recognition before enrolling."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: LLB",
+        "url": "https://ditrindia.com/llb/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: five-year BA LL.B.",
+        "url": "https://ditrindia.com/ba-llb/",
+        "scope": "DITR"
+      },
+      {
+        "title": "Bar Council of India: approval and recognition under Rule 14",
+        "url": "https://www.barcouncilofindia.org/info/fee-struct-66up97",
+        "scope": "reference"
+      }
+    ]
+  },
+  "ba-llb": {
+    "questions": [
+      {
+        "question": "Is BA LL.B. two separate degrees I apply to one after the other?",
+        "answer": "It is an integrated five-year route after Class 12, not a separate BA followed by admission to a three-year LL.B. DITR describes ten semesters combining arts and law, including political science, contracts and constitutional law."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: BA LLB",
+        "url": "https://ditrindia.com/ba-llb/",
+        "scope": "DITR"
+      },
+      {
+        "title": "University of Delhi: Integrated Law Course",
+        "url": "https://ilc.lawfaculty.du.ac.in/ilc/?ILC_Centres=&login=",
+        "scope": "reference"
+      }
+    ]
+  },
+  "b-ed-or-bachelor-of-education": {
+    "questions": [
+      {
+        "question": "What does B.Ed. add if I already know the subject I want to teach?",
+        "answer": "The focus shifts from knowing a subject to teaching it: planning a lesson, choosing a method, observing learners and adapting instruction. DITR lists child development, subject pedagogy and workshops. Ask how school placement and supervised teaching are arranged for your batch."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: B.Ed or Bachelor of Education",
+        "url": "https://ditrindia.com/b-ed-or-bachelor-of-education/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "junior-basic-training-or-jbt": {
+    "questions": [
+      {
+        "question": "Is Junior Basic Training aimed at primary or secondary teaching?",
+        "answer": "DITR describes a two-year, Class 12-entry route focused on younger pupils: language, primary mathematics, environmental studies and child development. For a specific teaching vacancy, compare its qualification requirements with the actual award; the JBT label alone is not enough."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Junior Basic Training or JBT",
+        "url": "https://ditrindia.com/junior-basic-training-or-jbt/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "basic-training-certificate-btc": {
+    "questions": [
+      {
+        "question": "Can I apply for BTC after Class 12, or do I need a degree?",
+        "answer": "DITR’s BTC page calls the course graduate-level but lists Class 12 science under eligibility. It agrees on a two-year primary-teacher training course, not on an unambiguous entry rule. Ask for the current prospectus naming the state, award and entry qualification before applying."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Basic Training Certificate (BTC)",
+        "url": "https://ditrindia.com/basic-training-certificate-btc/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "diet": {
+    "questions": [
+      {
+        "question": "Is DIET a qualification or a place where I can study D.El.Ed.?",
+        "answer": "DIET stands for District Institute of Education and Training. It is an institution, not an award. For example, SCERT Delhi lists its R.K. Puram DIET as offering a two-year D.El.Ed. That does not establish that DITR is a government DIET or offers the same seats."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: DIET",
+        "url": "https://ditrindia.com/diet/",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: DIET R.K. Puram",
+        "url": "https://scert.delhi.gov.in/scert/diet-rk-puram",
+        "scope": "reference"
+      }
+    ]
+  },
+  "d-el-ed": {
+    "questions": [
+      {
+        "question": "Does D.El.Ed. involve teaching in a school, or only written exams?",
+        "answer": "Delhi SCERT’s elementary teacher-education programme includes school experience as well as coursework. DITR’s guide describes a two-year diploma with child development and maths pedagogy. Ask the centre which school hosts the placement and how your teaching is assessed."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: D.El.Ed.",
+        "url": "https://ditrindia.com/d-el-ed/",
+        "scope": "DITR"
+      },
+      {
+        "title": "SCERT Delhi: elementary teacher education and school experience",
+        "url": "https://scert.delhi.gov.in/scert/two-year-diploma-elementary-teacher-education-1",
+        "scope": "reference"
+      }
+    ]
+  },
+  "ba": {
+    "questions": [
+      {
+        "question": "Can a science or commerce student choose a BA after Class 12?",
+        "answer": "Yes, according to DITR’s general BA guide, which lists all three Class 12 streams. It gives examples such as history, languages and psychology. Check the subject combination for the university you intend to join; examples in a guide are not a list of available seats."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: BA",
+        "url": "https://ditrindia.com/ba/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "b-com": {
+    "questions": [
+      {
+        "question": "What does a B.Com cover besides bookkeeping?",
+        "answer": "DITR’s B.Com outline includes economics, business law, finance and management alongside accounting. It presents a three-year undergraduate route after Class 12. For tax or audit interests, compare the detailed papers and practical assignments before selecting a programme."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: B.Com",
+        "url": "https://ditrindia.com/b-com/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "ma": {
+    "questions": [
+      {
+        "question": "Must my bachelor’s degree be in exactly the same subject as my MA?",
+        "answer": "DITR’s MA guide refers to a relevant or allied undergraduate subject, not a universal right to change disciplines. Identify the proposed subject, such as English or history, and compare your transcript with the awarding university’s subject-specific requirements."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MA",
+        "url": "https://ditrindia.com/ma/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "m-com": {
+    "questions": [
+      {
+        "question": "Can a graduate without a B.Com apply for an M.Com?",
+        "answer": "DITR’s M.Com guide describes graduation as the entry level and identifies B.Com as preferred, not the only degree named in the summary. An applicant from another discipline should check required commerce papers and marks. The guide describes two years of postgraduate study."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: M.Com",
+        "url": "https://ditrindia.com/m-com/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "business-management": {
+    "questions": [
+      {
+        "question": "Should I compare the management diploma, BBA and MBA as options straight after school?",
+        "answer": "No. DITR lists Class 12 entry for its one-year export, sales and finance diplomas and its three-year BBA options; its two-year MBA row starts after graduation. Pick the qualification level first, then compare the specialism."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Business Management",
+        "url": "https://ditrindia.com/business-management/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "hotel-management": {
+    "questions": [
+      {
+        "question": "What is the difference between the hotel diploma and the B.Sc. after Class 12?",
+        "answer": "DITR’s table lists a one-year DHMCTT diploma and a three-year B.Sc. route, both after Class 12. Compare practical hours across food production, service, front office and housekeeping rather than choosing by title alone; those are the operational areas in NCHMCT’s own B.Sc. curriculum."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Hotel Management",
+        "url": "https://ditrindia.com/hotel-management/",
+        "scope": "DITR"
+      },
+      {
+        "title": "NCHMCT: hospitality and hotel administration",
+        "url": "https://nchm.gov.in/admission/bsc-hospitality-and-hotel-administration-generic",
+        "scope": "reference"
+      }
+    ]
+  },
+  "airline-hosipitality": {
+    "questions": [
+      {
+        "question": "Is an airline and hospitality course pilot training?",
+        "answer": "DITR lists tourism and hospitality qualifications at diploma, bachelor’s and postgraduate-diploma level, not a pilot licence. Airline customer-service work can involve assisting passengers at a terminal; if that is your goal, compare the service curriculum and practical experience, not flight hours."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Airline & Hospitality",
+        "url": "https://ditrindia.com/airline-hosipitality/",
+        "scope": "DITR"
+      },
+      {
+        "title": "National Qualifications Register: airline customer service",
+        "url": "https://www.nqr.gov.in/qualifications/2644",
+        "scope": "reference"
+      }
+    ]
+  },
+  "fire-safety-management": {
+    "questions": [
+      {
+        "question": "Is a diploma in fire safety the same as one in industrial safety?",
+        "answer": "DITR lists separate diplomas: fire safety, industrial safety, and occupational safety and health. Fire prevention is narrower than control of workplace hazards generally. The published table lists one year after Class 12 for these diploma routes; a specific safety-officer post can have different qualification requirements."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Fire & Safety Management",
+        "url": "https://ditrindia.com/fire-safety-management/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "engineering": {
+    "questions": [
+      {
+        "question": "Can I start polytechnic after Class 10, and how is that different from B.Tech lateral entry?",
+        "answer": "DITR lists a three-year engineering diploma after Class 10. Its B.Tech table separately lists four years after Class 12 with physics, chemistry and mathematics, or entry to semester three after a three-year diploma. Check eligible diploma branches and the awarding institution before relying on lateral entry."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Engineering programme table",
+        "url": "https://ditrindia.com/engineering/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "information-techonology": {
+    "questions": [
+      {
+        "question": "After Class 12, how do the DIT and BCA options differ from PGDCA?",
+        "answer": "DITR’s IT table places the one-year IT diploma and three-year BCA after Class 12; PGDCA is listed after graduation. If you want a degree rather than a diploma, compare the BCA curriculum and lab work instead of treating the three names as equivalent."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Information Technology programme table",
+        "url": "https://ditrindia.com/information-techonology/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdca": {
+    "questions": [
+      {
+        "question": "What practical programming does the PGDCA subject list include?",
+        "answer": "DITR pairs theory with practical work in databases, data structures using C, object-oriented programming and web programming. The detailed listing gives graduation as the entry level, one year as the minimum and two years as the maximum completion window."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PGDCA programme and Year I subjects",
+        "url": "https://ditrindia.com/pgdca/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "bca-bachelor-in-computer-applications": {
+    "questions": [
+      {
+        "question": "Does BCA move beyond introductory coding?",
+        "answer": "DITR’s published sequence moves from C/C++ and database labs to algorithms, operating systems, networking and a final project. The IT table lists Class 12 entry. Ask which tools are used in current labs: software named in the published outline may be dated."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: BCA programme and three-year subject tables",
+        "url": "https://ditrindia.com/bca-bachelor-in-computer-applications/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: IT programme entry table",
+        "url": "https://ditrindia.com/information-techonology/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "bsc-cs": {
+    "questions": [
+      {
+        "question": "Is the B.Sc. Computer Science listing one year or three years?",
+        "answer": "DITR’s IT table says one year, while its dedicated B.Sc. CS guide describes a typical three-year, six-semester degree. These are not interchangeable. Before applying, get the awarding university’s semester scheme and written duration for your entry route."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: B.Sc. Computer Science overview",
+        "url": "https://ditrindia.com/bsc-cs/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: Information Technology programme table",
+        "url": "https://ditrindia.com/information-techonology/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "mca": {
+    "questions": [
+      {
+        "question": "Why do the MCA pages show two different durations?",
+        "answer": "DITR’s general IT table lists three years; its dedicated MCA guide describes a typical two-year, four-semester course. Neither establishes the length for a particular intake. Ask for the university’s current scheme and any mathematics or bridge-course requirements for your degree."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MCA programme overview",
+        "url": "https://ditrindia.com/mca/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: Information Technology programme table",
+        "url": "https://ditrindia.com/information-techonology/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "msc-cs": {
+    "questions": [
+      {
+        "question": "How does the focus of M.Sc. Computer Science differ from MCA?",
+        "answer": "DITR’s M.Sc. guide emphasises advanced algorithms, data analysis and research or project work. Its MCA guide centres on building software applications. Both involve computing; compare the electives, mathematical prerequisites and final project rather than assuming the titles lead to different jobs."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: M.Sc. Computer Science overview",
+        "url": "https://ditrindia.com/msc-cs/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: MCA overview for comparison",
+        "url": "https://ditrindia.com/mca/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pdjmc": {
+    "questions": [
+      {
+        "question": "What would I actually produce in a journalism and mass communication diploma?",
+        "answer": "DITR’s PDJMC guide describes reporting and editing for print, broadcast and digital media. Useful examples to ask about are a reported article, edited audio or video story and multimedia portfolio. The guide describes graduate entry and a typical one-year duration; it does not confirm a particular newsroom placement."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PDJMC",
+        "url": "https://ditrindia.com/pdjmc/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdca-course": {
+    "questions": [
+      {
+        "question": "Are the PGDCA overview and the PGDCA subject list two different qualifications?",
+        "answer": "Both DITR pages describe the Post Graduate Diploma in Computer Applications. The overview introduces the field; the detailed listing sets out subjects, practical work and completion limits. They are not evidence of two separate awards or of automatic admission to MCA."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PGDCA course guide",
+        "url": "https://ditrindia.com/pgdca-course/",
+        "scope": "DITR"
+      },
+      {
+        "title": "DITR: PGDCA programme and Year I subjects",
+        "url": "https://ditrindia.com/pgdca/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "mlisc": {
+    "questions": [
+      {
+        "question": "Do I need a BLIS before applying for MLISc?",
+        "answer": "DITR’s grouped table specifies B.Lib or BLISc, while its general MLISc article describes broader routes. IGNOU, as a separate example, requires BLIS or equivalent. If you hold another degree, obtain written eligibility for the exact university and mode rather than assuming any graduate qualifies."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: MLISC",
+        "url": "https://ditrindia.com/mlisc/",
+        "scope": "DITR"
+      },
+      {
+        "title": "IGNOU: Master of Library and Information Science (reference programme)",
+        "url": "https://www.ignou.ac.in/schools/programme/MLIS",
+        "scope": "reference"
+      }
+    ]
+  },
+  "fashion-technology": {
+    "questions": [
+      {
+        "question": "What do DFT, BSC-FT and BSC-FT-LE mean for choosing an entry route?",
+        "answer": "DITR’s table lists DFT and BSC-FT after Class 12, but BSC-FT-LE also asks for DFT. It does not establish automatic transfer credits, and several codes lack full award titles. Request the exact award name and the semester you would enter before choosing lateral entry."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Fashion Technology",
+        "url": "https://ditrindia.com/fashion-technology/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "interior-designing": {
+    "questions": [
+      {
+        "question": "Which interior-design routes are listed after Class 10 versus Class 12?",
+        "answer": "DITR’s table labels an 18-month Class 10 option “Trading Certificate.” After Class 12 it lists a one-year certificate, two-year diploma and three-year B.Sc. Verify the first certificate’s exact title with its issuer; it is not the same listing as the Class 12 certificate."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Interior Designing",
+        "url": "https://ditrindia.com/interior-designing/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "chcwm": {
+    "questions": [
+      {
+        "question": "Can I study healthcare waste management after Class 12, and is it a clinical course?",
+        "answer": "DITR’s certificate page lists Class 12 entry and a completion window of six months to one year. The focus is how organisations manage healthcare waste, training and environmental responsibilities. It is not training to diagnose or treat patients."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: Certificate in Health Care Waste Management",
+        "url": "https://ditrindia.com/chcwm/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdipr": {
+    "questions": [
+      {
+        "question": "What kinds of intellectual property does the PGDIPR cover?",
+        "answer": "DITR’s subject table separates patents and industrial designs from copyright, trade marks and geographical indications, then lists project work. A brand name and a technical invention raise different questions; this diploma is a way to study those distinctions, not a law-practice qualification."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PG Diploma in Intellectual Property Rights: subject table",
+        "url": "https://ditrindia.com/pgdipr/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdppm": {
+    "questions": [
+      {
+        "question": "Is pharmaceutical production management the same as training to work as a pharmacist?",
+        "answer": "No. DITR describes a postgraduate management diploma for science graduates focused on production planning, regulatory responsibilities, people and distribution. It lists one to three years to complete. Do not treat this management award as a qualification for pharmacist registration."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PG Diploma in Pharmaceutical Production Management",
+        "url": "https://ditrindia.com/pgdppm/",
+        "scope": "DITR"
+      }
+    ]
+  },
+  "pgdhhm": {
+    "questions": [
+      {
+        "question": "Does a nursing, pharmacy or management graduate need hospital experience for PGDHHM?",
+        "answer": "DITR lists three years of hospital experience for nursing and pharmacy graduates, and five for MBA holders or holders of specified postgraduate management diplomas. It lists a separate medical/dental graduate route. Check the wording against your qualification and ask what proof of experience is accepted."
+      }
+    ],
+    "evidence": [
+      {
+        "title": "DITR: PG Diploma in Hospital Health Management",
+        "url": "https://ditrindia.com/pgdhhm/",
+        "scope": "DITR"
+      }
+    ]
+  }
+}

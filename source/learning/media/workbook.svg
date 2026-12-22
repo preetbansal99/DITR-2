@@ -1,0 +1,144 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 650 480" width="650" height="480" role="img" aria-labelledby="workbook-title workbook-desc">
+  <title id="workbook-title">Nursing study workbook</title>
+  <desc id="workbook-desc">A spiral workbook with a blue medical cross and pulse line, layered over a lilac notebook on a dotted drafting surface.</desc>
+  <defs>
+    <linearGradient id="surface" x2=".85" y2="1">
+      <stop stop-color="#f2f4fc"/><stop offset=".66" stop-color="#e6eaf8"/><stop offset="1" stop-color="#e6e3fb"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#fcfdff"/><stop offset="1" stop-color="#f6f8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="13" height="13">
+      <circle cx="6.5" cy="6.5" r=".93" fill="#8594c9" opacity=".47"/>
+    </pattern>
+    <pattern id="ruled" patternUnits="userSpaceOnUse" width="23" height="21">
+      <path d="M0 20.5H23" stroke="#96a6cf" stroke-opacity=".4"/>
+    </pattern>
+    <pattern id="squares" patternUnits="userSpaceOnUse" width="11" height="11">
+      <path d="M0 11V0H11" stroke="#acbcec" stroke-width=".76" fill="none"/>
+    </pattern>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(36)">
+      <path d="M.5 0V4" stroke="#264ae0" stroke-opacity=".67"/>
+    </pattern>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9facd2"/><stop offset=".2" stop-color="#f5f8ff"/><stop offset=".73" stop-color="#7583aa"/><stop offset="1" stop-color="#4c5679"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".96" y2=".9">
+      <stop stop-color="#e7ecfb"/><stop offset=".22" stop-color="#fdfdff"/><stop offset=".72" stop-color="#f7f9ff"/><stop offset="1" stop-color="#e9eefc"/>
+    </linearGradient>
+    <linearGradient id="violet" x1=".3" y1="0" x2=".9" y2="1">
+      <stop stop-color="#d7d9ff"/><stop offset="1" stop-color="#b3bcf6"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x1=".3" y1="0" x2=".72" y2="1">
+      <stop stop-color="#4977ff"/><stop offset=".54" stop-color="#2e5cf0"/><stop offset="1" stop-color="#2145ca"/>
+    </linearGradient>
+    <linearGradient id="blueedge" x2="1" y2="0">
+      <stop stop-color="#1438b1"/><stop offset=".19" stop-color="#3f6bfb"/><stop offset="1" stop-color="#193cb6"/>
+    </linearGradient>
+    <filter id="soft" x="-.55" y="-.55" width="2.2" height="2.25" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+    <filter id="tight" x="-.45" y="-.45" width="2" height="2.25" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <g id="register" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <path d="M-6 0H6M0-6V6"/>
+    </g>
+    <g id="ring">
+      <circle cx="17" cy="1" r="4.8" fill="#c2cbe9"/>
+      <circle cx="17" cy="0" r="3.75" fill="#455588"/>
+      <path d="M-5 7C-13-5 7-7 17 1" fill="none" stroke="#101d4b" stroke-width="5" stroke-linecap="round" opacity=".25" transform="translate(1 2)"/>
+      <path d="M-4 6C-14-6 7-8 17 0" fill="none" stroke="#707da7" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M-4 6C-14-6 7-8 17 0" fill="none" stroke="url(#spine)" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M-5-2Q2-8 15-2" fill="none" stroke="#fff" stroke-width=".95" stroke-linecap="round"/>
+    </g>
+    <path id="cross" d="M-19-69H19Q25-69 25-63V-25H63Q69-25 69-19V19Q69 25 63 25H25V63Q25 69 19 69H-19Q-25 69-25 63V25H-63Q-69 25-69 19V-19Q-69-25-63-25H-25V-63Q-25-69-19-69Z"/>
+    <clipPath id="crossMask"><use xlink:href="#cross"/></clipPath>
+    <path id="trace" d="M-97 1H-56C-50 1-49-7-42-7S-34 1-28 1H-22L-16 11-6-38 5 35 14 1H25C30 1 33-12 43-12S56 1 62 1H97"/>
+  </defs>
+
+  <!-- Drafting board -->
+  <rect width="650" height="480" fill="url(#surface)"/>
+  <ellipse cx="320" cy="220" rx="312" ry="242" fill="url(#haze)"/>
+  <rect width="650" height="480" fill="url(#dots)"/>
+  <g fill="none" stroke="#a8b3dc" stroke-width=".9">
+    <circle cx="325" cy="240" r="202"/>
+    <circle cx="325" cy="240" r="214" stroke-dasharray="1 8" stroke-width="2"/>
+    <path d="M45 240H605M325 25V455" stroke-dasharray="3 6"/>
+    <ellipse cx="325" cy="240" rx="280" ry="102" transform="rotate(-19 325 240)"/>
+  </g>
+  <g color="#657abb">
+    <use xlink:href="#register" x="58.5" y="58.5"/><use xlink:href="#register" x="591.5" y="58.5"/>
+    <use xlink:href="#register" x="58.5" y="422.5"/><use xlink:href="#register" x="591.5" y="422.5"/>
+  </g>
+  <g fill="#456aec">
+    <circle cx="125.4" cy="209.1" r="3.5"/><circle cx="591.2" cy="155.5" r="3.5"/>
+    <circle cx="61.5" cy="340.6" r="3.3"/>
+  </g>
+
+  <!-- Notebook, ruled page and index tabs -->
+  <g transform="translate(371 239) rotate(13) translate(-130 -170)">
+    <rect x="3" y="21" width="265" height="343" rx="15" fill="#293875" opacity=".2" filter="url(#soft)"/>
+    <rect x="0" y="8" width="263" height="341" rx="13" fill="#697bcb"/>
+    <rect x="0" y="4" width="263" height="341" rx="13" stroke="#8c9fe3" fill="url(#violet)"/>
+    <path d="M245 46H274Q281 46 281 53V88Q281 94 274 94H245Z" stroke="#496ee6" fill="url(#cobalt)"/>
+    <path d="M245 101H274Q281 101 281 108V143Q281 149 274 149H245Z" stroke="#a3a8ef" fill="#c4bbff"/>
+    <path d="M245 156H274Q281 156 281 163V198Q281 204 274 204H245Z" stroke="#8aa8f1" fill="#a7c4ff"/>
+    <rect x="2" y="4" width="255" height="334" rx="10" fill="#d8ddf8" stroke="#9eadd8"/>
+    <rect x="2" y="0" width="255" height="334" rx="10" fill="#f1f4ff" stroke="#a7b3d6"/>
+    <path d="M30 31H235" stroke="#9da8cb" stroke-width="1.5"/>
+    <rect x="32" y="39" width="203" height="276" fill="url(#ruled)"/>
+    <circle cx="224" cy="18" r="3" fill="#8399ee"/><circle cx="234" cy="18" r="3" fill="#bcc8fb"/>
+  </g>
+
+  <!-- Spiral book -->
+  <g transform="translate(292 224) rotate(-13) skewX(-3) translate(-133 -172)">
+    <rect x="-10" y="18" width="290" height="347" rx="14" fill="#20346a" opacity=".28" filter="url(#soft)"/>
+    <rect x="1" y="15" width="273" height="348" rx="12" fill="#172857" opacity=".26" filter="url(#tight)"/>
+    <rect x="1" y="12" width="268" height="347" rx="10" fill="url(#blueedge)"/>
+    <rect x="2" y="8" width="264" height="346" rx="10" fill="#dce1f3" stroke="#7484ae"/>
+    <path d="M9 352H255Q264 352 264 342V22M12 349H253Q262 349 262 340V22" fill="none" stroke="#99a6c8" stroke-width=".8"/>
+    <path d="M197 328H222V383L209.5 372 197 383Z" fill="url(#blueedge)"/>
+    <rect x="0" y="0" width="265" height="346" rx="10" fill="url(#paper)" stroke="#abb9df"/>
+    <rect x="1" y="1" width="263" height="344" rx="9" stroke="white" fill="none" opacity=".85"/>
+    <path d="M31 2V344" stroke="#d1d9f1"/>
+    <path d="M32 2V344" stroke="white"/>
+    <g>
+      <use xlink:href="#ring" y="22"/><use xlink:href="#ring" y="47"/><use xlink:href="#ring" y="72"/>
+      <use xlink:href="#ring" y="97"/><use xlink:href="#ring" y="122"/><use xlink:href="#ring" y="147"/>
+      <use xlink:href="#ring" y="172"/><use xlink:href="#ring" y="197"/><use xlink:href="#ring" y="222"/>
+      <use xlink:href="#ring" y="247"/><use xlink:href="#ring" y="272"/><use xlink:href="#ring" y="297"/>
+      <use xlink:href="#ring" y="322"/>
+    </g>
+    <rect x="49" y="25" width="42" height="7" rx="1.3" fill="#3059e8"/>
+    <rect x="95" y="25" width="30" height="7" rx="1.3" fill="#ccd7fd"/>
+    <rect x="206" y="25" width="40" height="7" fill="url(#hatch)"/>
+    <path d="M49 47H246" stroke="#c7cfe8"/>
+
+    <!-- The pulse overprints the cover and reverses to white inside the cross. -->
+    <g transform="translate(147.5 164)">
+      <rect x="-99" y="-99" width="198" height="198" fill="url(#squares)"/>
+      <g fill="none" stroke="#a1b5f2">
+        <circle r="89"/><circle r="81" stroke-dasharray="1 5"/>
+        <path d="M0-99V99M-99 0H99" stroke-dasharray="2.5 3"/>
+        <path d="M-99-89V-99H-89M89-99H99V-89M99 89V99H89M-89 99H-99V89" stroke-width="1.6"/>
+      </g>
+      <use xlink:href="#cross" transform="translate(1 6)" fill="#3762d8" opacity=".17" filter="url(#tight)"/>
+      <use xlink:href="#cross" transform="translate(.5 2.5)" fill="#1d3aa9"/>
+      <use xlink:href="#cross" fill="url(#cobalt)"/>
+      <use xlink:href="#cross" stroke="#426afa" fill="none" stroke-width=".8"/>
+      <use xlink:href="#trace" stroke="#2c55de" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      <use xlink:href="#trace" clip-path="url(#crossMask)" stroke="#fff" stroke-width="3.7" stroke-linejoin="round" fill="none"/>
+    </g>
+    <path d="M49 284H246" stroke="#b8c6e6"/>
+    <g fill="#a8b8dd">
+      <rect x="49" y="300" rx="1" width="101" height="4"/>
+      <rect x="49" y="310" rx="1" width="79" height="4"/>
+      <rect x="49" y="320" rx="1" width="60" height="4"/>
+    </g>
+    <g stroke="#3965eb" stroke-width="1.4" fill="none">
+      <circle cx="233" cy="311" r="12"/>
+      <path d="M228 311L232 315 239 307" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
